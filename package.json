@@ -1,0 +1,13 @@
+{
+  "name": "sign-korean-prototype",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node design-check.cjs",
+    "audio:generate": "node --env-file=.env generate-typecast-audio.mjs",
+    "assets:embed": "node embed-photo-data.mjs && node embed-audio-data.mjs"
+  },
+  "dependencies": {
+    "@neosapience/typecast-js": "^0.4.15"
+  }
+}
