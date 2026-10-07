@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';
 const proposals=JSON.parse(await fs.readFile('assets/candidates/proposals.json','utf8'));
 const selection=(await fs.readFile('reviewed-sign-selection.tsv','utf8')).trim().split('\n').map(s=>s.split('\t'));
 if(new Set(selection.map(s=>s[0])).size!==selection.length)throw Error('Duplicate photograph selected');
-const old=JSON.parse(await fs.readFile('assets/photos/sources.json','utf8')).filter(s=>!/^assets\/photos\/photo-1\d\d\.jpg$/.test(s.file));
+const old=JSON.parse(await fs.readFile('assets/photos/sources.json','utf8')).filter(s=>!/^assets\/photos\/photo-(1\d\d|2[0-4]\d)\.jpg$/.test(s.file));
 const extra=[];
 for(const [index,[id,word]] of selection.entries()){
  const p=proposals.find(p=>p.file.endsWith(id+'.jpg'));const choice=p?.choices.find(c=>c.korean===word);if(!choice)throw Error('No OCR candidate: '+id+' '+word);

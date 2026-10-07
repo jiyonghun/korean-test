@@ -9,7 +9,7 @@ const target=path.join(root,'design.html');
 const html=await fs.readFile(target,'utf8');
 const groups=vm.runInNewContext(html.match(/const realGroups=(\[[\s\S]*?\n\]);/)[1],Object.create(null),{timeout:1000});
 const extra=JSON.parse(await fs.readFile(path.join(root,'assets/photos/extra-cards.json'),'utf8'));
-if(extra.length!==100)throw Error('Expected exactly 100 additional reviewed questions.');
+if(extra.length!==150)throw Error('Expected exactly 150 additional reviewed questions.');
 groups.push(...extra);
 const levelRules=vm.runInNewContext('('+html.match(/const levelOverrides=({[^\n]*});/)[1]+')',Object.create(null),{timeout:1000});
 const selected=groups.map(g=>sources.find(p=>p.file.endsWith(`photo-${String(g[0]).padStart(2,'0')}.jpg`)));

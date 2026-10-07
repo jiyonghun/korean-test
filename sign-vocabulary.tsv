@@ -223,3 +223,26 @@
 종합버스터미널	transport	high	Bus terminal	jonghabbeoseuteomineol
 대학	public	medium	University	daehak
 범어사	stays	high	Beomeosa Temple	beomeosa
+구청	public	medium	District office	gucheong
+연구원	public	high	Research institute	yeonguwon
+자동문	public	medium	Automatic door	jadongmun
+고속도로	transport	high	Expressway	gosokdoro
+갈아타는 곳	transport	high	Transfer	garataneun got
+타는 곳	transport	medium	Boarding area	taneun got
+공항터미널	transport	high	Airport terminal	gonghangteomineol
+안동	transport	medium	Andong	andong
+강동	transport	medium	Gangdong	gangdong
+안산	transport	medium	Ansan	ansan
+신해운대	transport	high	Sinhaeundae	sinhaeundae
+지게골	transport	medium	Jigegol	jigegol
+쌍문	transport	medium	Ssangmun	ssangmun
+장산	transport	medium	Jangsan	jangsan
+수원	transport	medium	Suwon	suwon
+왕십리	transport	high	Wangsimni	wangsimni
+대구	transport	medium	Daegu	daegu
+대전	transport	medium	Daejeon	daejeon
+여관	stays	medium	Inn / guesthouse	yeogwan
+광고	shopping	medium	Advertisement	gwanggo
+마산	transport	medium	Masan	masan
+촬영	public	medium	Filming / photography	chwaryeong
+분리	public	medium	Sorting / separating	bulli
