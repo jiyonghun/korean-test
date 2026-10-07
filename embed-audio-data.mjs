@@ -1,0 +1,11 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+const root=import.meta.dirname;
+const manifest=JSON.parse(await fs.readFile(path.join(root,'assets/audio/manifest.json'),'utf8'));
+const entries=await Promise.all(manifest.entries.map(async e=>({...e,data:'data:audio/mpeg;base64,'+(await fs.readFile(path.join(root,e.file))).toString('base64')})));
+const target=path.join(root,'design.html');const html=await fs.readFile(target,'utf8');
+const block='<!-- AUDIO_DATA_START -->\n<script id="audio-data" type="application/json">'+JSON.stringify({...manifest,entries}).replaceAll('<','\\u003c')+'</script>\n<!-- AUDIO_DATA_END -->';
+const marker=/<!-- AUDIO_DATA_START -->[\s\S]*?<!-- AUDIO_DATA_END -->/;
+if(!marker.test(html))throw Error('Audio payload marker missing');
+await fs.writeFile(target,html.replace(marker,()=>block));
+console.log('Embedded',entries.length,'downloaded Soye MP3 files in standalone HTML.');
