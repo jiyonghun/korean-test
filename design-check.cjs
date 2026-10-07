@@ -39,10 +39,10 @@ function environment() {
   };
 }
 let t = environment();
-assert.equal(t.run('cards.length'), 130);
-assert.equal(t.run('additionalGroups.length'),100);
-assert.equal(t.run('new Set(cards.map(c=>c.photo.file)).size'),130);
-assert.equal(t.run('new Set(cards.map(c=>c.photo.sha256)).size'),130);
+assert.equal(t.run('cards.length'), 180);
+assert.equal(t.run('additionalGroups.length'),150);
+assert.equal(t.run('new Set(cards.map(c=>c.photo.file)).size'),180);
+assert.equal(t.run('new Set(cards.map(c=>c.photo.sha256)).size'),180);
 assert.equal(t.run('cards.every(c=>c.box.length===4&&c.box.every(Number.isFinite))'),true);
 assert.equal(t.run('cards.every(c=>c.signText.replaceAll(" ","").includes(c.korean.replaceAll(" ","")))'),true);
 assert.equal(t.run('cats.every(c => cards.some(x=>x.cat===c.id))'), true);
@@ -221,14 +221,15 @@ function jpegSize(bytes){
   throw Error('JPEG frame dimensions missing');
 }
 for(const p of photoPayload){const bytes=fs.readFileSync(path.join(__dirname,p.file));assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),p.sha256);assert.deepEqual(jpegSize(bytes),[p.width,p.height]);assert.equal(bytes.toString('base64'),p.data.split(',')[1]);}
-assert.equal(photoPayload.length,130);
+assert.equal(photoPayload.length,180);
 const reviewed=JSON.parse(fs.readFileSync(path.join(__dirname,'assets/photos/cards.json'),'utf8'));
 assert.deepEqual(reviewed.map(c=>[c.id,c.korean,c.box,c.signText]),t.data('cards.map(c=>[c.id,c.korean,c.box,c.signText])'));
 assert.deepEqual(reviewed.map(c=>c.level),t.data('cards.map(c=>c.level)'));
-assert.deepEqual(t.data("['low','medium','high'].map(l=>additionalGroups.filter(g=>g[6]===l).length)"),[35,48,17]);
+assert.deepEqual(t.data("['low','medium','high'].map(l=>additionalGroups.filter(g=>g[6]===l).length)"),[48,73,29]);
+assert.deepEqual(t.data("['low','medium','high'].map(l=>additionalGroups.slice(100).filter(g=>g[6]===l).length)"),[13,25,12]);
 const mobileHtml=fs.readFileSync(path.join(__dirname,'design-mobile.html'),'utf8');
 const mobilePhotos=JSON.parse(mobileHtml.match(/<script id="photo-data" type="application\/json">([\s\S]*?)<\/script>/)[1]);
-assert.equal(mobilePhotos.length,130);assert.equal(mobilePhotos.every(p=>p.data===p.file&&fs.existsSync(path.join(__dirname,p.file))),true);
+assert.equal(mobilePhotos.length,180);assert.equal(mobilePhotos.every(p=>p.data===p.file&&fs.existsSync(path.join(__dirname,p.file))),true);
 assert.ok(Buffer.byteLength(mobileHtml)<300000);
 t.run("handle('preview','verified_6')");
 const focusedBox=t.data('photoViewBox(currentCard(),true)');
@@ -290,11 +291,83 @@ t.run("state.session.ids=['real_1_0'];save()");
 t=environment();
 assert.equal(t.run('state.session'),null);
 assert.doesNotMatch(html, /<script[^>]+src=|<link[^>]+href=|<img[^>]+src="https?:/);
+// Free membership is fixed across filters, new sessions, progress resets and reloads.
+stored.clear();t=environment();
+assert.equal(t.run('hasFullLibrary()'),false);
+assert.equal(t.run('FREE_CARD_IDS.length'),50);
+assert.equal(t.run('freeIds.size'),50);
+assert.equal(t.run('accessibleCards().length'),50);
+assert.equal(t.run('FREE_CARD_IDS.every(canAccess)'),true);
+assert.equal(t.run('cats.every(cat=>accessibleCards().some(c=>c.cat===cat.id))'),true);
+assert.deepEqual(t.data("['low','medium','high'].map(l=>accessibleCards().filter(c=>c.level===l).length)"),[18,17,15]);
+t.run("handle('skip')");assert.match(t.view(),/50 signs, yours to learn/);
+assert.match(t.view(),/50 available \/ 180/);
+const originalFree=t.data('accessibleCards().map(c=>c.id)');
+const lockedIds=t.data('cards.filter(c=>!canAccess(c.id)).map(c=>c.id)');
+assert.equal(lockedIds.length,130);
+assert.doesNotMatch(t.run("cardList([byId['verified_200']])"),/<img|data:image|photo-200|도장/);
+assert.match(t.run("cardList([byId['verified_200']])"),/Locked/);
+for(const level of ['low','medium','high'])for(const count of [10,20,30]){
+  t.run(`state.session=null;openSessionSetup('learn',cats.map(c=>c.id));sessionDraft.level='${level}';sessionDraft.count=${count};handle('launchSession')`);
+  assert.equal(t.run('state.session.ids.every(canAccess)'),true);
+  assert.equal(t.run('state.session.ids.length'),Math.min(count,originalFree.filter(id=>t.run(`byId['${id}'].level==='${level}'`)).length));
+}
+t.run("state.session=null;preview=null;go('home')");
+for(const id of lockedIds){
+  const before=t.data('state');t.run(`handle('preview','${id}')`);
+  assert.equal(t.run('modal'),'upgrade');assert.equal(t.run('screen'),'home');
+  assert.deepEqual(t.data('state'),before);assert.equal(t.run('preview'),null);
+  assert.match(t.run("$('#overlay').innerHTML"),/\$0\.99/);
+  assert.match(t.run("$('#overlay').innerHTML"),/No charge/);
+  t.run("handle('closeModal')");
+}
+t.run("startSession(['verified_200'],'Locked only')");assert.equal(t.run('state.session'),null);assert.equal(t.run('modal'),'upgrade');
+t.run("handle('closeModal');startSession(['verified_200','verified_1'],'Mixed request')");
+assert.deepEqual(t.data('state.session.ids'),['verified_1']);
+// Historical paid progress stays saved, but cannot enter free reviews or repeat decks.
+t.run("state.progress.verified_200={status:'practice',streak:0,known:0,practice:1,date:today(),last:1};state.session=null;openSessionSetup('repeat',cats.map(c=>c.id),'home',['verified_200']);sessionDraft.level='medium'");
+assert.equal(t.run('dueCards().length'),0);assert.equal(t.run('eligibleCards().length'),0);
+assert.equal(t.run("progress('verified_200').practice"),1);
+// Old unrestricted sessions must not render, judge, enlarge or undo a paid question.
+t.run("state.session={ids:['verified_200'],index:0,face:'front',actions:[],undo:false,name:'Old session',source:'home'};preview=null;go('home');handle('continue')");
+assert.equal(t.run('screen'),'home');assert.equal(t.run('modal'),'upgrade');assert.equal(t.run('currentCard()'),null);
+const legacy=t.data('state');t.run("judge('known');handle('zoom');handle('flip');handle('listen')");assert.deepEqual(t.data('state'),legacy);
+assert.doesNotMatch(t.view(),/photo-stage/);
+t.run("handle('closeModal');state.session.index=1;state.session.undo=true;state.session.actions=[{id:'verified_200',j:'practice',before:{status:'new'},face:'front'}];undo()");
+assert.equal(t.run('state.session.index'),1);assert.equal(t.run('state.session.actions.length'),1);assert.equal(t.run('modal'),'upgrade');
+// Cancellation and storage failures do not unlock or destroy learning progress.
+t.run("handle('closeModal');go('home');handle('unlock');handle('demoPurchase')");
+assert.equal(t.run('modal'),'confirmPurchase');const beforePurchase=t.data('state');
+t.run("handle('closeModal')");assert.equal(t.run('hasFullLibrary()'),false);assert.deepEqual(t.data('state'),beforePurchase);
+t.run("handle('confirmDemoPurchase')");assert.equal(t.run('hasFullLibrary()'),false); // no confirmation, no unlock
+t.run("handle('unlock');handle('demoPurchase')");failStorage=true;t.run("handle('confirmDemoPurchase')");
+assert.deepEqual(t.data('state'),beforePurchase);assert.equal(t.run('modal'),'confirmPurchase');failStorage=false;
+t.run("handle('confirmDemoPurchase')");assert.equal(t.run('hasFullLibrary()'),true);assert.equal(t.run('accessibleCards().length'),180);
+assert.deepEqual(t.data('state.progress'),beforePurchase.progress);assert.deepEqual(t.data('state.session'),beforePurchase.session);
+assert.equal(t.run('dueCards().length'),1);
+const purchasedState=t.data('state');t.run("handle('confirmDemoPurchase')");assert.deepEqual(t.data('state'),purchasedState);
+t=environment();assert.equal(t.run('hasFullLibrary()'),true);assert.equal(t.run('accessibleCards().length'),180);
+t.run("handle('preview','verified_200')");assert.equal(t.run('screen'),'preview');assert.equal(t.run('currentCard().id'),'verified_200');assert.match(t.view(),/photo-stage/);
+for(const level of ['low','medium','high'])for(const count of [10,20,30]){
+ t.run(`state.session=null;preview=null;openSessionSetup('learn',cats.map(c=>c.id));sessionDraft.level='${level}';sessionDraft.count=${count};handle('launchSession')`);
+ assert.equal(t.run('state.session.ids.length'),count);assert.equal(t.run('new Set(state.session.ids).size'),count);
+}
+t.run("handle('settings');handle('reset');handle('confirmReset')");assert.equal(t.run('hasFullLibrary()'),true);assert.equal(t.run('Object.keys(state.progress).length'),0);
+t.run("handle('restorePurchase')");assert.match(t.run("$('#overlay').innerHTML"),/already saved/);assert.equal(t.run('hasFullLibrary()'),true);
+// Clearing local demo data is not a real cross-device purchase restoration.
+stored.clear();t=environment();t.run("handle('skip');handle('restorePurchase')");
+assert.equal(t.run('hasFullLibrary()'),false);assert.match(t.run("$('#overlay').innerHTML"),/No demo purchase/);
+t.run("handle('closeModal');handle('reset');handle('confirmReset')");assert.deepEqual(t.data('accessibleCards().map(c=>c.id)'),originalFree);
+// A locked preview returns to the requested photograph only after confirmation.
+t.run("handle('preview','verified_249');handle('demoPurchase');handle('confirmDemoPurchase')");
+assert.equal(t.run('screen'),'preview');assert.equal(t.run('currentCard().id'),'verified_249');
+console.log('PASS: fixed free 50 / premium 130; filters, sessions, preview, historical reviews, resume, undo;');
+console.log('      demo confirmation, cancel, idempotence, failed persistence rollback, reload, reset, restore.');
 console.log('PASS: real photograph cards; onboarding; meaning; judgments; undo; resume; conflict;');
 console.log('      save failure rollback; results; repeat; 1/3/7-day review; preview; reset.');
 console.log('PASS: images embedded; no external library, font or image dependencies.');
 console.log('PASS: difficulty/category filtering; 10/20/30 sessions; no duplicates;');
 console.log('      short/empty pools; option persistence; resume; conflict; setup cancel.');
 console.log('PASS: photo credits; missing audio; bundled audio playback lifecycle (mocked); attribution.');
-console.log('PASS: 130 unique JPEGs; actual dimensions/hash; reviewed target bounds; coffee-only box;');
+console.log('PASS: 180 unique JPEGs; actual dimensions/hash; reviewed target bounds; coffee-only box;');
 console.log('      detail/whole photo; zoom; meaning side; 10/20/30 unique-photo decks; migration.');
