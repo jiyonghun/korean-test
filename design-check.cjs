@@ -39,7 +39,11 @@ function environment() {
   };
 }
 let t = environment();
-assert.equal(t.run('cards.length'), 65);
+assert.equal(t.run('cards.length'), 30);
+assert.equal(t.run('new Set(cards.map(c=>c.photo.file)).size'),30);
+assert.equal(t.run('new Set(cards.map(c=>c.photo.sha256)).size'),30);
+assert.equal(t.run('cards.every(c=>c.box.length===4&&c.box.every(Number.isFinite))'),true);
+assert.equal(t.run('cards.every(c=>c.signText.replaceAll(" ","").includes(c.korean.replaceAll(" ","")))'),true);
 assert.equal(t.run('cats.every(c => cards.some(x=>x.cat===c.id))'), true);
 assert.equal(t.run('cards.every(c=>c.photo?.data&&c.photo.source&&c.photo.license)'),true);
 assert.equal(t.run('screen'), 'welcome');
@@ -52,8 +56,11 @@ t.run("handle('daily')");
 assert.equal(t.run('screen'), 'sessionSetup');
 assert.match(t.view(), /Difficulty/);
 assert.match(t.view(), /Number of signs/);
+const firstCount=t.run('Math.min(10,eligibleCards().length)');
 t.run("handle('launchSession')");
-assert.equal(t.run('state.session.ids.length'), 10);
+assert.equal(t.run('state.session.ids.length'), firstCount);
+assert.match(t.view(),/class="target-rectangle"/);
+assert.match(t.view(),/Read the blue rectangle/);
 assert.equal(t.run('face'), 'front');
 assert.doesNotMatch(t.view(), /class="meaning"/);
 t.run("handle('flip')");
@@ -70,11 +77,11 @@ assert.equal(t.run('state.session.undo'), false);
 t.run("judge('known')"); t.flush();
 t.run("handle('pause');handle('leave')");
 assert.equal(t.run('screen'), 'home');
-assert.match(t.view(), /2\/10 answered/);
+assert.match(t.view(), new RegExp('2/'+firstCount+' answered'));
 t = environment();
 t.run("handle('continue')");
 assert.equal(t.run('state.session.index'), 2);
-t.run("startSession(['real_6_0'],'Food & cafés')");
+t.run("startSession(['verified_6'],'Food & cafés')");
 assert.equal(t.run('modal'), 'conflict');
 t.run("handle('closeModal')");
 assert.equal(t.run('state.session.index'), 2);
@@ -83,29 +90,29 @@ failStorage = true;
 t.run("judge('known')");
 assert.deepEqual(t.data('state'), beforeFailure);
 failStorage = false;
-for (let i = 2; i < 10; i++) { t.run("judge('known')"); t.flush(); }
+for (let i = 2; i < firstCount; i++) { t.run("judge('known')"); t.flush(); }
 assert.equal(t.run('screen'), 'result');
-assert.match(t.view(), /You practiced 10 signs/);
-assert.equal(t.run('state.session.actions.length'), 10);
+assert.match(t.view(), new RegExp('You practiced '+firstCount+' signs'));
+assert.equal(t.run('state.session.actions.length'), firstCount);
 t.run('undo()');
 assert.equal(t.run('screen'), 'study');
-assert.equal(t.run('state.session.index'), 9);
+assert.equal(t.run('state.session.index'), firstCount-1);
 t.run("judge('known')"); t.flush();
 t.run("handle('repeat')");
 assert.equal(t.run('screen'), 'sessionSetup');
 t.run("handle('launchSession')");
-assert.deepEqual(t.data('state.session.ids'), ['real_1_0']);
+assert.deepEqual(t.data('state.session.ids'), ['verified_1']);
 t.run("judge('known')"); t.flush();
-assert.equal(t.run("progress('real_1_0').streak"), 1);
-assert.equal(t.run("progress('real_1_0').date===dateAfter(1)"), true);
-t.run("handle('finish');startSession(['real_1_0'],'Review');judge('known')"); t.flush();
-assert.equal(t.run("progress('real_1_0').date===dateAfter(3)"), true);
-t.run("handle('finish');startSession(['real_1_0'],'Review');judge('known')"); t.flush();
-assert.equal(t.run("progress('real_1_0').date===dateAfter(7)"), true);
-t.run("handle('finish');startSession(['real_1_0'],'Review');judge('practice')"); t.flush();
-assert.equal(t.run("progress('real_1_0').streak"), 0);
+assert.equal(t.run("progress('verified_1').streak"), 1);
+assert.equal(t.run("progress('verified_1').date===dateAfter(1)"), true);
+t.run("handle('finish');startSession(['verified_1'],'Review');judge('known')"); t.flush();
+assert.equal(t.run("progress('verified_1').date===dateAfter(3)"), true);
+t.run("handle('finish');startSession(['verified_1'],'Review');judge('known')"); t.flush();
+assert.equal(t.run("progress('verified_1').date===dateAfter(7)"), true);
+t.run("handle('finish');startSession(['verified_1'],'Review');judge('practice')"); t.flush();
+assert.equal(t.run("progress('verified_1').streak"), 0);
 assert.equal(t.run('dueCards().length'), 1);
-t.run("handle('finish');category='shopping';go('category');handle('preview','real_8_0');handle('flip')");
+t.run("handle('finish');category='shopping';go('category');handle('preview','verified_8');handle('flip')");
 const previewProgress = t.data('state.progress');
 t.run("judge('known');handle('closePreview')");
 assert.deepEqual(t.data('state.progress'), previewProgress);
@@ -121,19 +128,20 @@ assert.equal(t.run('cards.every(c=>signImage(c).startsWith("data:image/jpeg;base
 // Session options: all three levels, 10/20/30 counts, category filtering and shortage.
 t.run("go('home');handle('daily');handle('sessionAll');handle('sessionCount','30')");
 assert.equal(t.run('sessionDraft.categories.length'), 6);
+const lowCount=t.run('Math.min(30,eligibleCards().length)');
 t.run("handle('launchSession')");
-assert.equal(t.run('state.session.ids.length'), 30);
+assert.equal(t.run('state.session.ids.length'), lowCount);
 assert.equal(t.run('state.session.ids.every(id=>byId[id].level==="low")'), true);
-assert.equal(t.run('new Set(state.session.ids).size'), 30);
+assert.equal(t.run('new Set(state.session.ids).size'), lowCount);
 t.run("handle('pause');handle('leave')");
 t = environment();
 t.run("handle('continue')");
-assert.equal(t.run('state.session.ids.length'), 30);
+assert.equal(t.run('state.session.ids.length'), lowCount);
 assert.equal(t.run('state.session.options.count'), 30);
 t.run("handle('home');handle('daily');handle('sessionCount','20');handle('launchSession')");
 assert.equal(t.run('modal'), 'conflict');
 t.run("handle('forceStart')");
-assert.equal(t.run('state.session.ids.length'), 20);
+assert.equal(t.run('state.session.ids.length'), Math.min(20,lowCount));
 assert.equal(t.run('state.session.options.count'), 20);
 t.run("handle('home');handle('daily');handle('sessionLevel','medium')");
 assert.equal(t.run('sessionDraft.level'), 'medium');
@@ -173,7 +181,7 @@ t.run("handle('sessionLevel','high')");
 assert.equal(t.run('eligibleCards().length'), 0);
 assert.match(t.view(), /No signs match these choices/);
 // Missing recordings are explicit, not silently synthesized by another voice.
-t.run("handle('preview','real_1_0');handle('listen')");
+t.run("handle('preview','verified_1');handle('listen')");
 assert.equal(t.run('speaking'),false);
 assert.match(t.run("$('#feedback').innerHTML"),/Soye audio is not available/);
 t.run("handle('credits')");
@@ -198,6 +206,49 @@ assert.equal(t.run('speaking'),false);
 assert.equal(t.run('audioBundle.source'), 'api-page');
 assert.equal(t.run('audioBundle.generated_by'), 'codex');
 assert.doesNotMatch(source,/speechSynthesis|SpeechSynthesisUtterance/);
+// Source integrity and dimensions: catches aliases or changed files behind reviewed bounds.
+const crypto=require('node:crypto');
+const photoPayload=JSON.parse(html.match(/<script id="photo-data" type="application\/json">([\s\S]*?)<\/script>/)[1]);
+function jpegSize(bytes){
+  for(let i=2;i<bytes.length;){
+    assert.equal(bytes[i++],255);while(bytes[i]===255)i++;
+    const marker=bytes[i++];if(marker===217||marker===218)break;
+    const size=bytes.readUInt16BE(i);
+    if([192,193,194,195,197,198,199,201,202,203,205,206,207].includes(marker))return[bytes.readUInt16BE(i+5),bytes.readUInt16BE(i+3)];
+    i+=size;
+  }
+  throw Error('JPEG frame dimensions missing');
+}
+for(const p of photoPayload){const bytes=fs.readFileSync(path.join(__dirname,p.file));assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),p.sha256);assert.deepEqual(jpegSize(bytes),[p.width,p.height]);assert.equal(bytes.toString('base64'),p.data.split(',')[1]);}
+assert.equal(photoPayload.length,30);
+const reviewed=JSON.parse(fs.readFileSync(path.join(__dirname,'assets/photos/cards.json'),'utf8'));
+assert.deepEqual(reviewed.map(c=>[c.id,c.korean,c.box,c.signText]),t.data('cards.map(c=>[c.id,c.korean,c.box,c.signText])'));
+t.run("handle('preview','verified_6')");
+const focusedBox=t.data('photoViewBox(currentCard(),true)');
+assert.equal(t.run('currentCard().signText'),'스타벅스커피');
+assert.match(t.view(),/data-target="커피"/);
+t.run("handle('photoMode')");
+assert.equal(t.run('photoFocus'),false);
+assert.notDeepEqual(t.data('photoViewBox(currentCard(),photoFocus)'),focusedBox);
+assert.match(t.view(),/WHOLE PHOTO/);
+assert.match(t.view(),/data-target="커피"/);
+t.run("handle('zoom')");
+assert.match(t.run("$('#overlay').innerHTML"),/class="target-rectangle"/);
+t.run("handle('photoMode')");
+assert.equal(t.run('photoFocus'),true);
+assert.match(t.run("$('#overlay').innerHTML"),/Show whole photo/);
+t.run("handle('closeModal');handle('flip')");
+assert.match(t.view(),/class="meaning">Coffee/);
+assert.match(t.view(),/data-target="커피"/);
+for(const count of [10,20,30]){
+  t.run(`preview=null;startSession(cards.map(c=>c.id),'All verified signs','home',true,{count:${count},level:'low',categories:cats.map(c=>c.id)})`);
+  assert.equal(t.run('state.session.ids.length'),count);
+  assert.equal(t.run('new Set(state.session.ids.map(id=>byId[id].photo.sha256)).size'),count);
+}
+// A resumed pre-review session must not show retired, unverified cards.
+t.run("state.session.ids=['real_1_0'];save()");
+t=environment();
+assert.equal(t.run('state.session'),null);
 assert.doesNotMatch(html, /<script[^>]+src=|<link[^>]+href=|<img[^>]+src="https?:/);
 console.log('PASS: real photograph cards; onboarding; meaning; judgments; undo; resume; conflict;');
 console.log('      save failure rollback; results; repeat; 1/3/7-day review; preview; reset.');
@@ -205,3 +256,5 @@ console.log('PASS: images embedded; no external library, font or image dependenc
 console.log('PASS: difficulty/category filtering; 10/20/30 sessions; no duplicates;');
 console.log('      short/empty pools; option persistence; resume; conflict; setup cancel.');
 console.log('PASS: photo credits; missing audio; bundled audio playback lifecycle (mocked); attribution.');
+console.log('PASS: 30 unique JPEGs; actual dimensions/hash; reviewed target bounds; coffee-only box;');
+console.log('      detail/whole photo; zoom; meaning side; 10/20/30 unique-photo decks; migration.');
