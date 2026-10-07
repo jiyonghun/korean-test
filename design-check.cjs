@@ -13,8 +13,8 @@ function environment() {
   const nodes = new Map();
   const timers = new Map();
   let timerId = 0;
-  const element = () => ({ innerHTML: '', textContent: '', style: {}, className: '', inert: false,
-    scrollTop: 0, clientWidth: 360, addEventListener() {}, focus() {},
+  const element = () => ({ innerHTML: '', textContent: '', style: {setProperty(){}}, className: '', inert: false,offsetHeight:340,
+    scrollTop: 0, clientWidth: 360, handlers:{}, addEventListener(name,fn) {this.handlers[name]=fn}, focus() {},
     scrollIntoView() {}, setPointerCapture() {}, querySelector() { return element(); } });
   const context = vm.createContext({
     console, Date, Math, JSON, String, Number, Object, Array, Error, encodeURIComponent,
@@ -23,7 +23,7 @@ function environment() {
     setTimeout(fn) { const id = ++timerId; timers.set(id, fn); return id; },
     clearTimeout(id) { timers.delete(id); },
     document: { hidden: false, addEventListener() {}, querySelector(s) {
-      if (!nodes.has(s)) {const el=element();if(s==='#photo-data'||s==='#audio-data')el.textContent=html.match(new RegExp('<script id="'+s.slice(1)+'" type="application/json">([\\s\\S]*?)<\\/script>'))[1];nodes.set(s,el);} return nodes.get(s);
+      if (!nodes.has(s)) {const el=element();if(['#photo-data','#audio-data','#extra-card-data'].includes(s))el.textContent=html.match(new RegExp('<script id="'+s.slice(1)+'" type="application/json">([\\s\\S]*?)<\\/script>'))[1];nodes.set(s,el);} return nodes.get(s);
     } },
     window: { addEventListener() {} },
     localStorage: { getItem: key => stored.get(key) || null, setItem(key, value) {
@@ -39,9 +39,10 @@ function environment() {
   };
 }
 let t = environment();
-assert.equal(t.run('cards.length'), 30);
-assert.equal(t.run('new Set(cards.map(c=>c.photo.file)).size'),30);
-assert.equal(t.run('new Set(cards.map(c=>c.photo.sha256)).size'),30);
+assert.equal(t.run('cards.length'), 130);
+assert.equal(t.run('additionalGroups.length'),100);
+assert.equal(t.run('new Set(cards.map(c=>c.photo.file)).size'),130);
+assert.equal(t.run('new Set(cards.map(c=>c.photo.sha256)).size'),130);
 assert.equal(t.run('cards.every(c=>c.box.length===4&&c.box.every(Number.isFinite))'),true);
 assert.equal(t.run('cards.every(c=>c.signText.replaceAll(" ","").includes(c.korean.replaceAll(" ","")))'),true);
 assert.equal(t.run('cats.every(c => cards.some(x=>x.cat===c.id))'), true);
@@ -220,17 +221,22 @@ function jpegSize(bytes){
   throw Error('JPEG frame dimensions missing');
 }
 for(const p of photoPayload){const bytes=fs.readFileSync(path.join(__dirname,p.file));assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),p.sha256);assert.deepEqual(jpegSize(bytes),[p.width,p.height]);assert.equal(bytes.toString('base64'),p.data.split(',')[1]);}
-assert.equal(photoPayload.length,30);
+assert.equal(photoPayload.length,130);
 const reviewed=JSON.parse(fs.readFileSync(path.join(__dirname,'assets/photos/cards.json'),'utf8'));
 assert.deepEqual(reviewed.map(c=>[c.id,c.korean,c.box,c.signText]),t.data('cards.map(c=>[c.id,c.korean,c.box,c.signText])'));
+assert.deepEqual(reviewed.map(c=>c.level),t.data('cards.map(c=>c.level)'));
+assert.deepEqual(t.data("['low','medium','high'].map(l=>additionalGroups.filter(g=>g[6]===l).length)"),[35,48,17]);
+const mobileHtml=fs.readFileSync(path.join(__dirname,'design-mobile.html'),'utf8');
+const mobilePhotos=JSON.parse(mobileHtml.match(/<script id="photo-data" type="application\/json">([\s\S]*?)<\/script>/)[1]);
+assert.equal(mobilePhotos.length,130);assert.equal(mobilePhotos.every(p=>p.data===p.file&&fs.existsSync(path.join(__dirname,p.file))),true);
+assert.ok(Buffer.byteLength(mobileHtml)<300000);
 t.run("handle('preview','verified_6')");
 const focusedBox=t.data('photoViewBox(currentCard(),true)');
 assert.equal(t.run('currentCard().signText'),'스타벅스커피');
 assert.match(t.view(),/data-target="커피"/);
-t.run("handle('photoMode')");
 assert.equal(t.run('photoFocus'),false);
 assert.notDeepEqual(t.data('photoViewBox(currentCard(),photoFocus)'),focusedBox);
-assert.match(t.view(),/WHOLE PHOTO/);
+assert.match(t.view(),/Focus on word/);
 assert.match(t.view(),/data-target="커피"/);
 t.run("handle('zoom')");
 assert.match(t.run("$('#overlay').innerHTML"),/class="target-rectangle"/);
@@ -245,6 +251,39 @@ for(const count of [10,20,30]){
   assert.equal(t.run('state.session.ids.length'),count);
   assert.equal(t.run('new Set(state.session.ids.map(id=>byId[id].photo.sha256)).size'),count);
 }
+// Pointer gestures: horizontal answers, vertical reveals, cancellations never answer.
+t.run(`preview=null;startSession(cards.map(c=>c.id),'Gesture test','home',true,{count:10,level:'low',categories:cats.map(c=>c.id)});
+function gesture(node,points,cancel=false){const el=$(node);const target={closest:s=>node==='#info-sheet'&&s==='.sheet-grip'?{}:null};for(const [type,x,y] of points){el.handlers[type]({button:0,isPrimary:true,pointerId:7,clientX:x,clientY:y,currentTarget:el,target})}if(cancel)el.handlers.pointercancel({});}
+`);
+assert.equal(t.run('sheetHidden'),true);
+t.run(`gesture('#flashcard',[['pointerdown',180,350],['pointermove',180,260],['pointerup',180,260]])`);
+assert.equal(t.run('sheetHidden'),false);assert.equal(t.run('face'),'back');assert.equal(t.run('state.session.index'),0);
+t.run(`gesture('#info-sheet',[['pointerdown',180,450],['pointermove',180,560],['pointerup',180,560]])`);
+assert.equal(t.run('sheetHidden'),true);assert.equal(t.run('state.session.index'),0);
+t.run(`gesture('#info-sheet',[['pointerdown',200,700],['pointermove',50,700],['pointerup',50,700]])`);
+assert.equal(t.run('state.session.index'),0);
+t.run(`gesture('#flashcard',[['pointerdown',180,350],['pointermove',140,350],['pointerup',140,350]])`);
+assert.equal(t.run('state.session.index'),0);
+t.run(`gesture('#flashcard',[['pointerdown',180,350],['pointermove',280,450],['pointerup',280,450]])`);
+assert.equal(t.run('state.session.index'),0);
+t.run(`gesture('#flashcard',[['pointerdown',180,350],['pointermove',310,350]],true)`);
+assert.equal(t.run('state.session.index'),0);
+t.run(`{
+ const el=$('#flashcard'),target={closest:()=>null},e={button:0,pointerId:7,isPrimary:true,clientX:180,clientY:350,currentTarget:el,target};
+ el.handlers.pointerdown(e);el.handlers.pointerdown({...e,pointerId:8,isPrimary:false});el.handlers.pointermove({...e,clientX:310});el.handlers.pointerup({...e,clientX:310});
+}`);assert.equal(t.run('state.session.index'),0);
+t.run(`{
+ const el=$('#info-sheet'),target={closest:()=>null},e={button:0,pointerId:7,isPrimary:true,clientX:180,clientY:450,currentTarget:el,target};
+ el.handlers.pointerdown(e);el.handlers.pointermove({...e,clientY:350});el.handlers.pointerup({...e,clientY:350});
+}`);assert.equal(t.run('sheetHidden'),true);assert.equal(t.run('state.session.index'),0);
+t.run(`gesture('#flashcard',[['pointerdown',180,350],['pointermove',50,350],['pointerup',50,350]])`);
+assert.equal(t.run('state.session.index'),1);assert.equal(t.run('state.session.actions[0].j'),'practice');
+t.run(`gesture('#flashcard',[['pointerdown',180,350],['pointermove',310,350],['pointerup',310,350]])`);
+assert.equal(t.run('state.session.index'),1);t.flush();
+t.run(`gesture('#flashcard',[['pointerdown',180,350],['pointermove',310,350],['pointerup',310,350]])`);
+assert.equal(t.run('state.session.index'),2);assert.equal(t.run('state.session.actions[1].j'),'known');t.flush();
+t.run("handle('undo')");assert.equal(t.run('state.session.index'),1);
+console.log('PASS: horizontal swipe/answer; vertical sheet; short/diagonal/cancelled gestures; rapid-swipe lock; undo.');
 // A resumed pre-review session must not show retired, unverified cards.
 t.run("state.session.ids=['real_1_0'];save()");
 t=environment();
@@ -256,5 +295,5 @@ console.log('PASS: images embedded; no external library, font or image dependenc
 console.log('PASS: difficulty/category filtering; 10/20/30 sessions; no duplicates;');
 console.log('      short/empty pools; option persistence; resume; conflict; setup cancel.');
 console.log('PASS: photo credits; missing audio; bundled audio playback lifecycle (mocked); attribution.');
-console.log('PASS: 30 unique JPEGs; actual dimensions/hash; reviewed target bounds; coffee-only box;');
+console.log('PASS: 130 unique JPEGs; actual dimensions/hash; reviewed target bounds; coffee-only box;');
 console.log('      detail/whole photo; zoom; meaning side; 10/20/30 unique-photo decks; migration.');

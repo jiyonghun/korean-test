@@ -30,6 +30,7 @@ if(process.argv.includes('--check-voice'))process.exit(0);
 const html=await fs.readFile(path.join(root,'design.html'),'utf8');
 const literal=html.match(/const realGroups=(\[[\s\S]*?\n\]);/)[1];
 const groups=vm.runInNewContext(literal,Object.create(null),{timeout:1000});
+groups.push(...JSON.parse(await fs.readFile(path.join(root,'assets/photos/extra-cards.json'),'utf8')));
 const words=[...new Set(groups.flatMap(g=>g[3].split(';').map(w=>w.split('|')[0])))];
 const folder=path.join(root,'assets/audio');await fs.mkdir(folder,{recursive:true});
 const manifestFile=path.join(folder,'manifest.json');
@@ -54,3 +55,4 @@ for(const [index,text] of words.entries()){
 }
 await fs.writeFile(manifestFile,JSON.stringify({...config,entries},null,2)+'\n');
 await import('./embed-audio-data.mjs');
+await import('./build-mobile-preview.mjs');

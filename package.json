@@ -5,7 +5,8 @@
   "scripts": {
     "test": "node design-check.cjs",
     "audio:generate": "node --env-file=.env generate-typecast-audio.mjs",
-    "assets:embed": "node embed-photo-data.mjs && node embed-audio-data.mjs"
+    "assets:embed": "node embed-photo-data.mjs && node embed-audio-data.mjs && node embed-study-ui.mjs && node build-mobile-preview.mjs",
+    "preview": "node preview-server.mjs"
   },
   "dependencies": {
     "@neosapience/typecast-js": "^0.4.15"
