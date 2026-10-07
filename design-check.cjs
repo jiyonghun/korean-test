@@ -14,7 +14,7 @@ function environment() {
   const timers = new Map();
   let timerId = 0;
   const element = () => ({ innerHTML: '', textContent: '', style: {setProperty(){}}, className: '', inert: false,offsetHeight:340,
-    scrollTop: 0, clientWidth: 360, handlers:{}, addEventListener(name,fn) {this.handlers[name]=fn}, focus() {},
+    scrollTop: 0, clientWidth: 360, clientHeight:520,setAttribute(){}, handlers:{}, addEventListener(name,fn) {this.handlers[name]=fn}, focus() {},
     scrollIntoView() {}, setPointerCapture() {}, querySelector() { return element(); } });
   const context = vm.createContext({
     console, Date, Math, JSON, String, Number, Object, Array, Error, encodeURIComponent,
@@ -234,6 +234,7 @@ t.run("handle('preview','verified_6')");
 const focusedBox=t.data('photoViewBox(currentCard(),true)');
 assert.equal(t.run('currentCard().signText'),'스타벅스커피');
 assert.match(t.view(),/data-target="커피"/);
+t.run("handle('photoMode')");
 assert.equal(t.run('photoFocus'),false);
 assert.notDeepEqual(t.data('photoViewBox(currentCard(),photoFocus)'),focusedBox);
 assert.match(t.view(),/Focus on word/);
