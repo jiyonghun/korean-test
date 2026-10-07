@@ -5,6 +5,7 @@
     "korean": "약국",
     "meaning": "Pharmacy",
     "roman": "yakguk",
+    "level": "low",
     "photo": "assets/photos/photo-01.jpg",
     "location": "Daejeon",
     "box": [
@@ -23,6 +24,7 @@
     "korean": "화장실",
     "meaning": "Restroom",
     "roman": "hwajangsil",
+    "level": "low",
     "photo": "assets/photos/photo-02.jpg",
     "location": "South Korea",
     "box": [
@@ -41,6 +43,7 @@
     "korean": "역",
     "meaning": "Station",
     "roman": "yeok",
+    "level": "low",
     "photo": "assets/photos/photo-04.jpg",
     "location": "Chowol Station",
     "box": [
@@ -59,6 +62,7 @@
     "korean": "지하",
     "meaning": "Underground",
     "roman": "jiha",
+    "level": "low",
     "photo": "assets/photos/photo-21.jpg",
     "location": "Hoegi Station",
     "box": [
@@ -77,6 +81,7 @@
     "korean": "커피",
     "meaning": "Coffee",
     "roman": "keopi",
+    "level": "low",
     "photo": "assets/photos/photo-06.jpg",
     "location": "Insadong, Seoul",
     "box": [
@@ -95,6 +100,7 @@
     "korean": "세탁소",
     "meaning": "Laundry / dry cleaner",
     "roman": "setakso",
+    "level": "medium",
     "photo": "assets/photos/photo-08.jpg",
     "location": "Wonju",
     "box": [
@@ -113,6 +119,7 @@
     "korean": "수선",
     "meaning": "Clothing alterations",
     "roman": "suseon",
+    "level": "low",
     "photo": "assets/photos/photo-20.jpg",
     "location": "Wonju",
     "box": [
@@ -131,6 +138,7 @@
     "korean": "건축",
     "meaning": "Construction / architecture",
     "roman": "geonchuk",
+    "level": "low",
     "photo": "assets/photos/photo-14.jpg",
     "location": "Wonju",
     "box": [
@@ -149,6 +157,7 @@
     "korean": "전기",
     "meaning": "Electrical / electricity",
     "roman": "jeongi",
+    "level": "low",
     "photo": "assets/photos/photo-16.jpg",
     "location": "Wonju",
     "box": [
@@ -167,6 +176,7 @@
     "korean": "태권도",
     "meaning": "Taekwondo",
     "roman": "taegwondo",
+    "level": "medium",
     "photo": "assets/photos/photo-17.jpg",
     "location": "Wonju",
     "box": [
@@ -185,6 +195,7 @@
     "korean": "식당",
     "meaning": "Restaurant",
     "roman": "sikdang",
+    "level": "low",
     "photo": "assets/photos/photo-15.jpg",
     "location": "Wonju",
     "box": [
@@ -203,6 +214,7 @@
     "korean": "제육볶음",
     "meaning": "Stir-fried pork",
     "roman": "jeyukbokkeum",
+    "level": "high",
     "photo": "assets/photos/photo-19.jpg",
     "location": "Wonju",
     "box": [
@@ -221,6 +233,7 @@
     "korean": "커피숍",
     "meaning": "Coffee shop",
     "roman": "keopisyop",
+    "level": "medium",
     "photo": "assets/photos/photo-27.jpg",
     "location": "South Korea",
     "box": [
@@ -239,6 +252,7 @@
     "korean": "베이커리",
     "meaning": "Bakery",
     "roman": "beikeori",
+    "level": "high",
     "photo": "assets/photos/photo-28.jpg",
     "location": "South Korea",
     "box": [
@@ -257,6 +271,7 @@
     "korean": "학원",
     "meaning": "Academy / private school",
     "roman": "hagwon",
+    "level": "low",
     "photo": "assets/photos/photo-13.jpg",
     "location": "Wonju",
     "box": [
@@ -275,6 +290,7 @@
     "korean": "회원",
     "meaning": "Member",
     "roman": "hoewon",
+    "level": "low",
     "photo": "assets/photos/photo-12.jpg",
     "location": "Wonju",
     "box": [
@@ -293,6 +309,7 @@
     "korean": "환영합니다",
     "meaning": "Welcome",
     "roman": "hwanyeonghamnida",
+    "level": "high",
     "photo": "assets/photos/photo-03.jpg",
     "location": "Chuncheon",
     "box": [
@@ -311,6 +328,7 @@
     "korean": "박물관",
     "meaning": "Museum",
     "roman": "bangmulgwan",
+    "level": "medium",
     "photo": "assets/photos/photo-24.jpg",
     "location": "National Museum, Seoul",
     "box": [
@@ -329,6 +347,7 @@
     "korean": "미술관",
     "meaning": "Art museum",
     "roman": "misulgwan",
+    "level": "medium",
     "photo": "assets/photos/photo-25.jpg",
     "location": "Jongno, Seoul",
     "box": [
@@ -347,6 +366,7 @@
     "korean": "경고",
     "meaning": "Warning",
     "roman": "gyeonggo",
+    "level": "low",
     "photo": "assets/photos/photo-22.jpg",
     "location": "Imjingak",
     "box": [
@@ -365,6 +385,7 @@
     "korean": "주의",
     "meaning": "Caution",
     "roman": "juui",
+    "level": "low",
     "photo": "assets/photos/photo-23.jpg",
     "location": "Hankuk University, Seoul",
     "box": [
@@ -383,6 +404,7 @@
     "korean": "편의점",
     "meaning": "Convenience store",
     "roman": "pyeonuijeom",
+    "level": "low",
     "photo": "assets/photos/photo-29.jpg",
     "location": "South Korea",
     "box": [
@@ -401,6 +423,7 @@
     "korean": "여인숙",
     "meaning": "Budget inn",
     "roman": "yeoinsuk",
+    "level": "medium",
     "photo": "assets/photos/photo-30.jpg",
     "location": "South Korea",
     "box": [
@@ -419,6 +442,7 @@
     "korean": "시내",
     "meaning": "Within the city",
     "roman": "sinae",
+    "level": "low",
     "photo": "assets/photos/photo-31.jpg",
     "location": "Masan",
     "box": [
@@ -437,6 +461,7 @@
     "korean": "주정차금지",
     "meaning": "No parking or stopping",
     "roman": "jujeongchageumji",
+    "level": "high",
     "photo": "assets/photos/photo-32.jpg",
     "location": "South Korea",
     "box": [
@@ -455,6 +480,7 @@
     "korean": "나가는 곳",
     "meaning": "Way out",
     "roman": "naganeun got",
+    "level": "high",
     "photo": "assets/photos/photo-33.jpg",
     "location": "Busan",
     "box": [
@@ -473,6 +499,7 @@
     "korean": "탑승구",
     "meaning": "Boarding gate",
     "roman": "tapseunggu",
+    "level": "medium",
     "photo": "assets/photos/photo-34.jpg",
     "location": "Seoraksan",
     "box": [
@@ -491,6 +518,7 @@
     "korean": "시장",
     "meaning": "Market",
     "roman": "sijang",
+    "level": "low",
     "photo": "assets/photos/photo-35.jpg",
     "location": "Sokcho",
     "box": [
@@ -509,6 +537,7 @@
     "korean": "경찰",
     "meaning": "Police",
     "roman": "gyeongchal",
+    "level": "low",
     "photo": "assets/photos/photo-36.jpg",
     "location": "Hadong",
     "box": [
@@ -527,6 +556,7 @@
     "korean": "경복궁",
     "meaning": "Gyeongbokgung Palace",
     "roman": "gyeongbokgung",
+    "level": "medium",
     "photo": "assets/photos/photo-37.jpg",
     "location": "Gyeongbokgung, Seoul",
     "box": [
@@ -536,6 +566,1906 @@
       0.225
     ],
     "signText": "경복궁",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_100",
+    "cat": "shopping",
+    "korean": "마트",
+    "meaning": "Supermarket",
+    "roman": "mateu",
+    "level": "low",
+    "photo": "assets/photos/photo-100.jpg",
+    "location": "South Korea",
+    "box": [
+      0.736453125,
+      0.07308333333333339,
+      0.13373437499999996,
+      0.11216666666666664
+    ],
+    "signText": ")농협하나로마트",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_101",
+    "cat": "safety",
+    "korean": "촬영중",
+    "meaning": "Recording in progress",
+    "roman": "chwaryeongjung",
+    "level": "high",
+    "photo": "assets/photos/photo-101.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.33888447582781983,
+      0.33617717388425905,
+      0.029318225630585948,
+      0.024692195228955494
+    ],
+    "signText": "CCTV 촬영중",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_102",
+    "cat": "shopping",
+    "korean": "운동화",
+    "meaning": "Trainers / sneakers",
+    "roman": "undonghwa",
+    "level": "medium",
+    "photo": "assets/photos/photo-102.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.1731779976698824,
+      0.2827629323345042,
+      0.1556863534345816,
+      0.1579318845806218
+    ],
+    "signText": "운동화•구두 • 이불 빨래방",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_103",
+    "cat": "shopping",
+    "korean": "복권",
+    "meaning": "Lottery ticket",
+    "roman": "bokgwon",
+    "level": "medium",
+    "photo": "assets/photos/photo-103.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.44808548065796017,
+      0.06912973296554614,
+      0.04833259186148642,
+      0.06785487338621177
+    ],
+    "signText": "주백복권방 T.833-0410",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_104",
+    "cat": "food",
+    "korean": "삼겹살",
+    "meaning": "Pork belly",
+    "roman": "samgyeopsal",
+    "level": "medium",
+    "photo": "assets/photos/photo-104.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.45875393972224326,
+      0.5228071200879727,
+      0.055340780101005904,
+      0.03612110564460669
+    ],
+    "signText": "생삼겹살",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_105",
+    "cat": "food",
+    "korean": "중화요리",
+    "meaning": "Chinese cuisine",
+    "roman": "junghwayori",
+    "level": "medium",
+    "photo": "assets/photos/photo-105.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.26737259643206507,
+      0.0570576952375057,
+      0.1584155417847019,
+      0.1633607490726262
+    ],
+    "signText": "중화요리 호호차이나",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_106",
+    "cat": "food",
+    "korean": "일반음식점",
+    "meaning": "Licensed restaurant",
+    "roman": "ilbaneumsikjeom",
+    "level": "high",
+    "photo": "assets/photos/photo-106.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.515886323058048,
+      0.42803998835563883,
+      0.13241569258419128,
+      0.06987080844344062
+    ],
+    "signText": "일반음식점",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_107",
+    "cat": "public",
+    "korean": "층",
+    "meaning": "Floor",
+    "roman": "cheung",
+    "level": "low",
+    "photo": "assets/photos/photo-107.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.5530206109259999,
+      0.25239534957316456,
+      0.05424295084843178,
+      0.046864499366968904
+    ],
+    "signText": "2층",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_108",
+    "cat": "shopping",
+    "korean": "수리",
+    "meaning": "Repair",
+    "roman": "suri",
+    "level": "medium",
+    "photo": "assets/photos/photo-108.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.6186696117353518,
+      0.7179517710123845,
+      0.07051050533618008,
+      0.03706905488969858
+    ],
+    "signText": "출장 상담 수리",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_109",
+    "cat": "shopping",
+    "korean": "영업중",
+    "meaning": "Open for business",
+    "roman": "yeongeopjung",
+    "level": "medium",
+    "photo": "assets/photos/photo-109.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.23731007761627906,
+      0.5366976744186046,
+      0.042821705119509085,
+      0.02702129513643048
+    ],
+    "signText": "영업중",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_110",
+    "cat": "food",
+    "korean": "순대국",
+    "meaning": "Blood sausage soup",
+    "roman": "sundaeguk",
+    "level": "medium",
+    "photo": "assets/photos/photo-110.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.49281728956916127,
+      0.15070249580186557,
+      0.3894951224290528,
+      0.20277539847522608
+    ],
+    "signText": "송학순대국",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_111",
+    "cat": "food",
+    "korean": "일반음식점",
+    "meaning": "Licensed restaurant",
+    "roman": "ilbaneumsikjeom",
+    "level": "high",
+    "photo": "assets/photos/photo-111.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.6453815277594036,
+      0.3269554410829847,
+      0.060799443568290035,
+      0.027339118067249313
+    ],
+    "signText": "일반음식점",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_112",
+    "cat": "food",
+    "korean": "짬뽕",
+    "meaning": "Spicy seafood noodles",
+    "roman": "jjamppong",
+    "level": "medium",
+    "photo": "assets/photos/photo-112.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.49935265533989337,
+      0.347360492237202,
+      0.042278481694171255,
+      0.04302749966379871
+    ],
+    "signText": "강릉교동짬뽕본점",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_113",
+    "cat": "shopping",
+    "korean": "당구장",
+    "meaning": "Billiards hall",
+    "roman": "danggujang",
+    "level": "medium",
+    "photo": "assets/photos/photo-113.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.5258726430458496,
+      0.33772492888657113,
+      0.31512227399311943,
+      0.1102345560838337
+    ],
+    "signText": "AVLR 당구장",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_114",
+    "cat": "food",
+    "korean": "포장",
+    "meaning": "Takeaway",
+    "roman": "pojang",
+    "level": "low",
+    "photo": "assets/photos/photo-114.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.49288880931543055,
+      0.47175516690200947,
+      0.09257591666219955,
+      0.0769652890921182
+    ],
+    "signText": "포장",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_115",
+    "cat": "shopping",
+    "korean": "철물",
+    "meaning": "Hardware",
+    "roman": "cheolmul",
+    "level": "medium",
+    "photo": "assets/photos/photo-115.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.38318755847105584,
+      0.13851506382446643,
+      0.14860547391604634,
+      0.10745666012354194
+    ],
+    "signText": "지약 철물•설비",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_116",
+    "cat": "shopping",
+    "korean": "도장",
+    "meaning": "Personal seal",
+    "roman": "dojang",
+    "level": "medium",
+    "photo": "assets/photos/photo-116.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.140410852751938,
+      0.38698837209302317,
+      0.06607751877906978,
+      0.035629894885899516
+    ],
+    "signText": "도장",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_117",
+    "cat": "food",
+    "korean": "포장가능",
+    "meaning": "Takeaway available",
+    "roman": "pojang ganeung",
+    "level": "high",
+    "photo": "assets/photos/photo-117.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.6765614917641009,
+      0.7496893164310073,
+      0.04531451711937717,
+      0.027704700212339617
+    ],
+    "signText": "포장가능",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_118",
+    "cat": "food",
+    "korean": "맥주",
+    "meaning": "Beer",
+    "roman": "maekju",
+    "level": "low",
+    "photo": "assets/photos/photo-118.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.7728661896432211,
+      0.7431446755050005,
+      0.053899482735114246,
+      0.03154108236964637
+    ],
+    "signText": "소주 /맥주",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_119",
+    "cat": "food",
+    "korean": "한식",
+    "meaning": "Korean cuisine",
+    "roman": "hansik",
+    "level": "medium",
+    "photo": "assets/photos/photo-119.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.4321724108559821,
+      0.2618602940687068,
+      0.04062605009611575,
+      0.043497042598768965
+    ],
+    "signText": "한식요리전문점",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_120",
+    "cat": "shopping",
+    "korean": "책",
+    "meaning": "Book",
+    "roman": "chaek",
+    "level": "low",
+    "photo": "assets/photos/photo-120.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.434705823448242,
+      0.44786016618022884,
+      0.07082021094707308,
+      0.09442694792943074
+    ],
+    "signText": "심다 책방",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_121",
+    "cat": "food",
+    "korean": "무한리필",
+    "meaning": "Unlimited refills",
+    "roman": "muhanripil",
+    "level": "high",
+    "photo": "assets/photos/photo-121.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.4563750006835937,
+      0.5585,
+      0.07787499910156248,
+      0.04758333333333331
+    ],
+    "signText": "무한리필",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_122",
+    "cat": "transport",
+    "korean": "길",
+    "meaning": "Road / way",
+    "roman": "gil",
+    "level": "low",
+    "photo": "assets/photos/photo-122.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.44870799587657395,
+      0.2874429529903155,
+      0.04070009990970341,
+      0.0395991547780683
+    ],
+    "signText": "우산초교길",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_123",
+    "cat": "shopping",
+    "korean": "부동산",
+    "meaning": "Real estate",
+    "roman": "budongsan",
+    "level": "medium",
+    "photo": "assets/photos/photo-123.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.41230165049956374,
+      0.7099705834707558,
+      0.1880145330075142,
+      0.1633956783370546
+    ],
+    "signText": "우산부동산",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_124",
+    "cat": "food",
+    "korean": "해장국",
+    "meaning": "Hangover soup",
+    "roman": "haejangguk",
+    "level": "medium",
+    "photo": "assets/photos/photo-124.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.23797973344692755,
+      0.0608348943462218,
+      0.393310217829264,
+      0.35618029813864194
+    ],
+    "signText": "해장국",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_125",
+    "cat": "food",
+    "korean": "삼겹살",
+    "meaning": "Pork belly",
+    "roman": "samgyeopsal",
+    "level": "medium",
+    "photo": "assets/photos/photo-125.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.13137500058035714,
+      0.6335,
+      0.04662499941964285,
+      0.03300000000000003
+    ],
+    "signText": "삼겹살",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_126",
+    "cat": "public",
+    "korean": "출입구",
+    "meaning": "Entrance / exit",
+    "roman": "churipgu",
+    "level": "medium",
+    "photo": "assets/photos/photo-126.jpg",
+    "location": "South Korea",
+    "box": [
+      0.310245632661602,
+      0.4787407772991994,
+      0.0689306954331696,
+      0.025398068091521675
+    ],
+    "signText": "정면의 중앙과 양 옆으로 출입구가 나있고 가운데 출입구 위로 장미꽃 모양의 창을 설치했다.",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_127",
+    "cat": "public",
+    "korean": "입구",
+    "meaning": "Entrance",
+    "roman": "ipgu",
+    "level": "low",
+    "photo": "assets/photos/photo-127.jpg",
+    "location": "South Korea",
+    "box": [
+      0.7501250002734375,
+      0.5126666666666667,
+      0.027874999726562488,
+      0.02674999999999994
+    ],
+    "signText": "입구",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_128",
+    "cat": "shopping",
+    "korean": "휴일",
+    "meaning": "Holiday",
+    "roman": "hyuil",
+    "level": "medium",
+    "photo": "assets/photos/photo-128.jpg",
+    "location": "South Korea",
+    "box": [
+      0.3582639650859779,
+      0.3303634551242731,
+      0.08997673501571019,
+      0.04101504704356196
+    ],
+    "signText": "다음의 휴일날 폐점합니다:",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_129",
+    "cat": "stays",
+    "korean": "미술관",
+    "meaning": "Art museum",
+    "roman": "misulgwan",
+    "level": "medium",
+    "photo": "assets/photos/photo-129.jpg",
+    "location": "South Korea",
+    "box": [
+      0.42894444444444446,
+      0.575746835443038,
+      0.11711111111111105,
+      0.05863291139240512
+    ],
+    "signText": "국립현대미술관 덕수궁관",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_130",
+    "cat": "safety",
+    "korean": "소방",
+    "meaning": "Fire services",
+    "roman": "sobang",
+    "level": "medium",
+    "photo": "assets/photos/photo-130.jpg",
+    "location": "South Korea",
+    "box": [
+      0.593875001140625,
+      0.4690679156908666,
+      0.10795312385937506,
+      0.07591569086651051
+    ],
+    "signText": "소방서",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_131",
+    "cat": "public",
+    "korean": "센터",
+    "meaning": "Centre",
+    "roman": "senteo",
+    "level": "medium",
+    "photo": "assets/photos/photo-131.jpg",
+    "location": "South Korea",
+    "box": [
+      0.42434375,
+      0.48717341640706124,
+      0.11146875,
+      0.054728971962616835
+    ],
+    "signText": "(무역센터)",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_132",
+    "cat": "transport",
+    "korean": "나가는 곳",
+    "meaning": "Way out",
+    "roman": "naganeun got",
+    "level": "medium",
+    "photo": "assets/photos/photo-132.jpg",
+    "location": "South Korea",
+    "box": [
+      0.17335659022932814,
+      0.24014519906323184,
+      0.16685271183785527,
+      0.061864168618266935
+    ],
+    "signText": "나가는 곳",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_133",
+    "cat": "transport",
+    "korean": "역",
+    "meaning": "Station",
+    "roman": "yeok",
+    "level": "low",
+    "photo": "assets/photos/photo-133.jpg",
+    "location": "South Korea",
+    "box": [
+      0.52278125,
+      0.1668333333333334,
+      0.04584374823437509,
+      0.08091666666666664
+    ],
+    "signText": "창등역",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_134",
+    "cat": "safety",
+    "korean": "출입금지",
+    "meaning": "No entry",
+    "roman": "churipgeumji",
+    "level": "high",
+    "photo": "assets/photos/photo-134.jpg",
+    "location": "South Korea",
+    "box": [
+      0.7350983320596164,
+      0.3870452347387441,
+      0.07520224431920564,
+      0.049023935051089484
+    ],
+    "signText": "무단출입금지",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_135",
+    "cat": "stays",
+    "korean": "관람",
+    "meaning": "Viewing / visiting",
+    "roman": "gwallam",
+    "level": "medium",
+    "photo": "assets/photos/photo-135.jpg",
+    "location": "Seoul, South Korea",
+    "box": [
+      0.34226409938907354,
+      0.10693351686831742,
+      0.06762049802597275,
+      0.04099485248234491
+    ],
+    "signText": "관람안내",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_136",
+    "cat": "public",
+    "korean": "보관",
+    "meaning": "Storage",
+    "roman": "bogwan",
+    "level": "medium",
+    "photo": "assets/photos/photo-136.jpg",
+    "location": "South Korea",
+    "box": [
+      0.36809375,
+      0.40016666666666667,
+      0.03881250000000003,
+      0.03300000000000003
+    ],
+    "signText": "간행하기 위해 만든 책판 262매가 보관되어 있다.",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_137",
+    "cat": "stays",
+    "korean": "문화재",
+    "meaning": "Cultural heritage",
+    "roman": "munhwajae",
+    "level": "high",
+    "photo": "assets/photos/photo-137.jpg",
+    "location": "South Korea",
+    "box": [
+      0.426296875,
+      0.2689166666666667,
+      0.041156250000000005,
+      0.028833333333333266
+    ],
+    "signText": "경상남도 유형문화재 제79호",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_138",
+    "cat": "stays",
+    "korean": "문화재",
+    "meaning": "Cultural heritage",
+    "roman": "munhwajae",
+    "level": "high",
+    "photo": "assets/photos/photo-138.jpg",
+    "location": "South Korea",
+    "box": [
+      0.8423125,
+      0.29576580796252927,
+      0.047015625000000005,
+      0.03141920374707263
+    ],
+    "signText": "전라남도 유형문화재 제64호",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_139",
+    "cat": "transport",
+    "korean": "도로",
+    "meaning": "Road",
+    "roman": "doro",
+    "level": "low",
+    "photo": "assets/photos/photo-139.jpg",
+    "location": "South Korea",
+    "box": [
+      0.3188749903142452,
+      0.8314166666666667,
+      0.14818749031424522,
+      0.12466666666666659
+    ],
+    "signText": "한국도로공사",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_140",
+    "cat": "food",
+    "korean": "정식",
+    "meaning": "Set meal",
+    "roman": "jeongsik",
+    "level": "medium",
+    "photo": "assets/photos/photo-140.jpg",
+    "location": "Seoul, South Korea",
+    "box": [
+      0.5881818604658631,
+      0.8511461739507824,
+      0.03922202064486491,
+      0.024798481098304292
+    ],
+    "signText": "LKOREAN BREAKFAST(한국식 아침정식)",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_141",
+    "cat": "stays",
+    "korean": "문화",
+    "meaning": "Culture",
+    "roman": "munhwa",
+    "level": "medium",
+    "photo": "assets/photos/photo-141.jpg",
+    "location": "Seoul, South Korea",
+    "box": [
+      0.3798125,
+      0.3824168618266979,
+      0.034125000000000016,
+      0.03610304449648716
+    ],
+    "signText": "(문화인]",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_142",
+    "cat": "public",
+    "korean": "안내",
+    "meaning": "Information / guidance",
+    "roman": "annae",
+    "level": "medium",
+    "photo": "assets/photos/photo-142.jpg",
+    "location": "South Korea",
+    "box": [
+      0.2610625,
+      0.22099999999999997,
+      0.07474999857421882,
+      0.05800000000000005
+    ],
+    "signText": "물품 신고 안내",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_143",
+    "cat": "public",
+    "korean": "학교",
+    "meaning": "School",
+    "roman": "hakgyo",
+    "level": "low",
+    "photo": "assets/photos/photo-143.jpg",
+    "location": "South Korea",
+    "box": [
+      0.3298125,
+      0.45902250803858524,
+      0.0684999970982143,
+      0.08195498392282952
+    ],
+    "signText": "정암 전인기독학교",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_144",
+    "cat": "safety",
+    "korean": "금지",
+    "meaning": "Prohibited",
+    "roman": "geumji",
+    "level": "medium",
+    "photo": "assets/photos/photo-144.jpg",
+    "location": "South Korea",
+    "box": [
+      0.3678790323468608,
+      0.055439299785852936,
+      0.07250024706032127,
+      0.03688293158545908
+    ],
+    "signText": "판이금지구 전류진적비",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_145",
+    "cat": "transport",
+    "korean": "역",
+    "meaning": "Station",
+    "roman": "yeok",
+    "level": "low",
+    "photo": "assets/photos/photo-145.jpg",
+    "location": "South Korea",
+    "box": [
+      0.6291353065539113,
+      0.3790985915492957,
+      0.02502748312896408,
+      0.041802816901408524
+    ],
+    "signText": "오금역",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_146",
+    "cat": "food",
+    "korean": "메뉴",
+    "meaning": "Menu",
+    "roman": "menyu",
+    "level": "low",
+    "photo": "assets/photos/photo-146.jpg",
+    "location": "Seoul, South Korea",
+    "box": [
+      0.36130249242561663,
+      0.7574731554355776,
+      0.11542332363719415,
+      0.055908507265386986
+    ],
+    "signText": "시금니쳐 메뉴",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_147",
+    "cat": "safety",
+    "korean": "흡연",
+    "meaning": "Smoking",
+    "roman": "heubyeon",
+    "level": "medium",
+    "photo": "assets/photos/photo-147.jpg",
+    "location": "South Korea",
+    "box": [
+      0.3692222230555555,
+      0.6417845433255269,
+      0.15594574569444453,
+      0.10811709601873543
+    ],
+    "signText": "흡연금지",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_148",
+    "cat": "stays",
+    "korean": "환영합니다",
+    "meaning": "Welcome",
+    "roman": "hwanyeonghamnida",
+    "level": "high",
+    "photo": "assets/photos/photo-148.jpg",
+    "location": "Seoul, South Korea",
+    "box": [
+      0.509109375,
+      0.41474999999999995,
+      0.176703124921875,
+      0.055916666666666726
+    ],
+    "signText": "오신것을 환영합니다",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_149",
+    "cat": "safety",
+    "korean": "소방",
+    "meaning": "Fire services",
+    "roman": "sobang",
+    "level": "medium",
+    "photo": "assets/photos/photo-149.jpg",
+    "location": "South Korea",
+    "box": [
+      0.5933605095032445,
+      0.7156342965714796,
+      0.11148727925161517,
+      0.08467373019156432
+    ],
+    "signText": "경기도 과천소방서",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_150",
+    "cat": "safety",
+    "korean": "위험",
+    "meaning": "Danger",
+    "roman": "wiheom",
+    "level": "medium",
+    "photo": "assets/photos/photo-150.jpg",
+    "location": "South Korea",
+    "box": [
+      0.28889453125,
+      0.22881249999999997,
+      0.05990625000000005,
+      0.043937500000000074
+    ],
+    "signText": "재난위험시설(D등급) 지정 안내 표지판",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_151",
+    "cat": "safety",
+    "korean": "조심",
+    "meaning": "Be careful",
+    "roman": "josim",
+    "level": "medium",
+    "photo": "assets/photos/photo-151.jpg",
+    "location": "South Korea",
+    "box": [
+      0.816140625,
+      0.427924882629108,
+      0.05717187476562502,
+      0.050253521126760514
+    ],
+    "signText": "불조심",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_152",
+    "cat": "stays",
+    "korean": "공원",
+    "meaning": "Park",
+    "roman": "gongwon",
+    "level": "low",
+    "photo": "assets/photos/photo-152.jpg",
+    "location": "South Korea",
+    "box": [
+      0.3733671875,
+      0.18569555035128804,
+      0.15912500000000007,
+      0.12275409836065576
+    ],
+    "signText": "폐철도부지 공원화사업",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_153",
+    "cat": "stays",
+    "korean": "환영합니다",
+    "meaning": "Welcome",
+    "roman": "hwanyeonghamnida",
+    "level": "high",
+    "photo": "assets/photos/photo-153.jpg",
+    "location": "South Korea",
+    "box": [
+      0.5153594033122063,
+      0.30641666666666667,
+      0.41576559512529365,
+      0.13508333333333333
+    ],
+    "signText": "여심청에 오신것을 환영합니다",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_154",
+    "cat": "stays",
+    "korean": "예약",
+    "meaning": "Reservation",
+    "roman": "yeyak",
+    "level": "medium",
+    "photo": "assets/photos/photo-154.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.8084267040879287,
+      0.26432400003490386,
+      0.05345861007249919,
+      0.048190174238523564
+    ],
+    "signText": "단체예약환영",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_155",
+    "cat": "safety",
+    "korean": "안전",
+    "meaning": "Safety",
+    "roman": "anjeon",
+    "level": "medium",
+    "photo": "assets/photos/photo-155.jpg",
+    "location": "South Korea",
+    "box": [
+      0.629396005229327,
+      0.3209503086772313,
+      0.035269938496872766,
+      0.03874950820807832
+    ],
+    "signText": "• 철도 근접공사 중 전차선에 접촉되면 안전사고가 발생되어 열차운행 중단과",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_156",
+    "cat": "public",
+    "korean": "센터",
+    "meaning": "Centre",
+    "roman": "senteo",
+    "level": "medium",
+    "photo": "assets/photos/photo-156.jpg",
+    "location": "Seoul, South Korea",
+    "box": [
+      0.69153125,
+      0.5314166666666666,
+      0.05521874999999998,
+      0.045499999999999985
+    ],
+    "signText": "한-아세안 센터 8F",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_157",
+    "cat": "public",
+    "korean": "병원",
+    "meaning": "Hospital",
+    "roman": "byeongwon",
+    "level": "low",
+    "photo": "assets/photos/photo-157.jpg",
+    "location": "South Korea",
+    "box": [
+      0.630203125,
+      0.51475,
+      0.1868593719791667,
+      0.17049999999999998
+    ],
+    "signText": "국군춘천병원",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_158",
+    "cat": "food",
+    "korean": "순대국",
+    "meaning": "Blood sausage soup",
+    "roman": "sundaeguk",
+    "level": "medium",
+    "photo": "assets/photos/photo-158.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.5764913341257522,
+      0.7874917288218484,
+      0.04358397549351378,
+      0.034196523741251816
+    ],
+    "signText": "순대국 전문점",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_159",
+    "cat": "shopping",
+    "korean": "판매",
+    "meaning": "Sale",
+    "roman": "panmae",
+    "level": "medium",
+    "photo": "assets/photos/photo-159.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.16868129260079828,
+      0.41876834792042217,
+      0.1516264284124968,
+      0.12228441042231686
+    ],
+    "signText": "!가전판매장",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_160",
+    "cat": "public",
+    "korean": "쓰레기",
+    "meaning": "Rubbish",
+    "roman": "sseuregi",
+    "level": "medium",
+    "photo": "assets/photos/photo-160.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.32538973551988604,
+      0.7668333333333334,
+      0.11170902824401852,
+      0.12466666666666659
+    ],
+    "signText": "이곳은 쓰레기를 버리는 곳이 아닙니",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_161",
+    "cat": "shopping",
+    "korean": "약국",
+    "meaning": "Pharmacy",
+    "roman": "yakguk",
+    "level": "low",
+    "photo": "assets/photos/photo-161.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.7171712603214128,
+      0.1496165360097319,
+      0.21176623990539234,
+      0.24063346372577676
+    ],
+    "signText": "동약국",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_162",
+    "cat": "food",
+    "korean": "삼겹살",
+    "meaning": "Pork belly",
+    "roman": "samgyeopsal",
+    "level": "medium",
+    "photo": "assets/photos/photo-162.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.22492567698625313,
+      0.43889550903819186,
+      0.1858742494062436,
+      0.06838313001419238
+    ],
+    "signText": "삼겹살",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_163",
+    "cat": "shopping",
+    "korean": "은행",
+    "meaning": "Bank",
+    "roman": "eunhaeng",
+    "level": "low",
+    "photo": "assets/photos/photo-163.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.41587206926317566,
+      0.1741361612624298,
+      0.2911190686953401,
+      0.17811295036715746
+    ],
+    "signText": "§신한은행",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_164",
+    "cat": "food",
+    "korean": "국수",
+    "meaning": "Noodles",
+    "roman": "guksu",
+    "level": "low",
+    "photo": "assets/photos/photo-164.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.46139549505381805,
+      0.6211340457125433,
+      0.03072376402684357,
+      0.037338351244806
+    ],
+    "signText": "두부전•잔치국수",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_165",
+    "cat": "food",
+    "korean": "갈비탕",
+    "meaning": "Short rib soup",
+    "roman": "galbitang",
+    "level": "medium",
+    "photo": "assets/photos/photo-165.jpg",
+    "location": "Wonju, South Korea",
+    "box": [
+      0.7548125000520833,
+      0.2230833333333333,
+      0.041937499401041634,
+      0.035083333333333355
+    ],
+    "signText": "갈비탕",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_166",
+    "cat": "transport",
+    "korean": "부산",
+    "meaning": "Busan",
+    "roman": "busan",
+    "level": "low",
+    "photo": "assets/photos/photo-166.jpg",
+    "location": "Busan, South Korea",
+    "box": [
+      0.2731680613402042,
+      0.30765353453406974,
+      0.2962440479496449,
+      0.17302069548601062
+    ],
+    "signText": "부산역",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_167",
+    "cat": "safety",
+    "korean": "소화기",
+    "meaning": "Fire extinguisher",
+    "roman": "sohwagi",
+    "level": "high",
+    "photo": "assets/photos/photo-167.jpg",
+    "location": "Busan, South Korea",
+    "box": [
+      0.8423125003125,
+      0.5085,
+      0.06693749912946423,
+      0.035083333333333355
+    ],
+    "signText": "소화기",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_168",
+    "cat": "public",
+    "korean": "센터",
+    "meaning": "Centre",
+    "roman": "senteo",
+    "level": "medium",
+    "photo": "assets/photos/photo-168.jpg",
+    "location": "Busan, South Korea",
+    "box": [
+      0.5987896755585295,
+      0.08589913174889707,
+      0.045780443813732696,
+      0.05306021649174775
+    ],
+    "signText": "고객서비스센터",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_169",
+    "cat": "food",
+    "korean": "커피",
+    "meaning": "Coffee",
+    "roman": "keopi",
+    "level": "low",
+    "photo": "assets/photos/photo-169.jpg",
+    "location": "Seoul, South Korea",
+    "box": [
+      0.4241018672236796,
+      0.3563670605003282,
+      0.029302733340819065,
+      0.03664539668051536
+    ],
+    "signText": "커피전문점",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_170",
+    "cat": "public",
+    "korean": "전화",
+    "meaning": "Telephone",
+    "roman": "jeonhwa",
+    "level": "low",
+    "photo": "assets/photos/photo-170.jpg",
+    "location": "Seoul, South Korea",
+    "box": [
+      0.25770190792060554,
+      0.4559258480801991,
+      0.07650781126542189,
+      0.05291068991868697
+    ],
+    "signText": "전 화기",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_171",
+    "cat": "stays",
+    "korean": "공원",
+    "meaning": "Park",
+    "roman": "gongwon",
+    "level": "low",
+    "photo": "assets/photos/photo-171.jpg",
+    "location": "Busan, South Korea",
+    "box": [
+      0.44725300110523736,
+      0.47689633079489613,
+      0.06729334151191868,
+      0.0738318441269028
+    ],
+    "signText": "[부산시민공원 •송상현광장|",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_172",
+    "cat": "stays",
+    "korean": "범어사",
+    "meaning": "Beomeosa Temple",
+    "roman": "beomeosa",
+    "level": "high",
+    "photo": "assets/photos/photo-172.jpg",
+    "location": "South Korea",
+    "box": [
+      0.3985625,
+      0.35016666666666674,
+      0.18099999897058822,
+      0.08924999999999994
+    ],
+    "signText": "범어사",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_173",
+    "cat": "stays",
+    "korean": "미술관",
+    "meaning": "Art museum",
+    "roman": "misulgwan",
+    "level": "medium",
+    "photo": "assets/photos/photo-173.jpg",
+    "location": "South Korea",
+    "box": [
+      0.563796875,
+      0.48350000000000004,
+      0.05932031250000003,
+      0.05174999999999996
+    ],
+    "signText": "| 시립미술관 |",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_174",
+    "cat": "public",
+    "korean": "국제금융센터",
+    "meaning": "International finance centre",
+    "roman": "gukjegeumyungsenteo",
+    "level": "high",
+    "photo": "assets/photos/photo-174.jpg",
+    "location": "Busan, South Korea",
+    "box": [
+      0.27654650888183213,
+      0.3793903806673333,
+      0.18147801464155666,
+      0.152363340391507
+    ],
+    "signText": "국제금융센터 • 부산은행",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_175",
+    "cat": "shopping",
+    "korean": "약국",
+    "meaning": "Pharmacy",
+    "roman": "yakguk",
+    "level": "low",
+    "photo": "assets/photos/photo-175.jpg",
+    "location": "South Korea",
+    "box": [
+      0.7305034432425495,
+      0.5217710777807782,
+      0.06321103664365835,
+      0.0564529299072134
+    ],
+    "signText": "홍익약국",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_176",
+    "cat": "transport",
+    "korean": "부산",
+    "meaning": "Busan",
+    "roman": "busan",
+    "level": "low",
+    "photo": "assets/photos/photo-176.jpg",
+    "location": "Busan, South Korea",
+    "box": [
+      0.33440252007826604,
+      0.5337361261808307,
+      0.10287604679624934,
+      0.07724213220525289
+    ],
+    "signText": "부산여자대학",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_177",
+    "cat": "public",
+    "korean": "종합운동장",
+    "meaning": "Sports complex",
+    "roman": "jonghabundongjang",
+    "level": "high",
+    "photo": "assets/photos/photo-177.jpg",
+    "location": "Busan, South Korea",
+    "box": [
+      0.24700000326171878,
+      0.35016666666666674,
+      0.5278749967382812,
+      0.17049999999999998
+    ],
+    "signText": "종합운동장",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_178",
+    "cat": "transport",
+    "korean": "서울",
+    "meaning": "Seoul",
+    "roman": "seoul",
+    "level": "low",
+    "photo": "assets/photos/photo-178.jpg",
+    "location": "Busan, South Korea",
+    "box": [
+      0.419243458206491,
+      0.21600419458392395,
+      0.14058364395119582,
+      0.13418576584321218
+    ],
+    "signText": "서울(경부) 선산휴게소",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_179",
+    "cat": "transport",
+    "korean": "버스",
+    "meaning": "Bus",
+    "roman": "beoseu",
+    "level": "low",
+    "photo": "assets/photos/photo-179.jpg",
+    "location": "Busan, South Korea",
+    "box": [
+      0.8086371870308144,
+      0.5897670755884646,
+      0.06407337401915125,
+      0.07573283736227387
+    ],
+    "signText": "순환버스",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_180",
+    "cat": "transport",
+    "korean": "부산",
+    "meaning": "Busan",
+    "roman": "busan",
+    "level": "low",
+    "photo": "assets/photos/photo-180.jpg",
+    "location": "Busan, South Korea",
+    "box": [
+      0.35755110073234264,
+      0.293593392072639,
+      0.1292470506225158,
+      0.07927785258092568
+    ],
+    "signText": "부산진구",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_181",
+    "cat": "public",
+    "korean": "대학",
+    "meaning": "University",
+    "roman": "daehak",
+    "level": "medium",
+    "photo": "assets/photos/photo-181.jpg",
+    "location": "South Korea",
+    "box": [
+      0.521609375,
+      0.53975,
+      0.12670312499999992,
+      0.07883333333333342
+    ],
+    "signText": "동주대학",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_182",
+    "cat": "transport",
+    "korean": "방면",
+    "meaning": "Towards",
+    "roman": "bangmyeon",
+    "level": "medium",
+    "photo": "assets/photos/photo-182.jpg",
+    "location": "South Korea",
+    "box": [
+      0.3831025823134572,
+      0.10643208526261172,
+      0.06524000674265129,
+      0.04774391660711064
+    ],
+    "signText": "토성동 방면",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_183",
+    "cat": "stays",
+    "korean": "해수욕장",
+    "meaning": "Beach (swimming area)",
+    "roman": "haesuyokjang",
+    "level": "high",
+    "photo": "assets/photos/photo-183.jpg",
+    "location": "South Korea",
+    "box": [
+      0.4849989004053641,
+      0.3550959407696035,
+      0.1260920214269854,
+      0.08460224233052382
+    ],
+    "signText": "다대포해수욕장",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_184",
+    "cat": "public",
+    "korean": "병원",
+    "meaning": "Hospital",
+    "roman": "byeongwon",
+    "level": "low",
+    "photo": "assets/photos/photo-184.jpg",
+    "location": "South Korea",
+    "box": [
+      0.49075,
+      0.4668333333333333,
+      0.04584374999999996,
+      0.04341666666666666
+    ],
+    "signText": "| 우리원병원|",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_185",
+    "cat": "public",
+    "korean": "병원",
+    "meaning": "Hospital",
+    "roman": "byeongwon",
+    "level": "low",
+    "photo": "assets/photos/photo-185.jpg",
+    "location": "South Korea",
+    "box": [
+      0.5204374925494194,
+      0.5085,
+      0.033343748137354856,
+      0.03716666666666668
+    ],
+    "signText": "| 엔케이 • 강동병원 |",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_186",
+    "cat": "safety",
+    "korean": "안전",
+    "meaning": "Safety",
+    "roman": "anjeon",
+    "level": "medium",
+    "photo": "assets/photos/photo-186.jpg",
+    "location": "South Korea",
+    "box": [
+      0.8312651210551137,
+      0.17229996376583778,
+      0.057003918140441034,
+      0.05015087064613477
+    ],
+    "signText": "안전• 편리• 품",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_187",
+    "cat": "public",
+    "korean": "센터",
+    "meaning": "Centre",
+    "roman": "senteo",
+    "level": "medium",
+    "photo": "assets/photos/photo-187.jpg",
+    "location": "South Korea",
+    "box": [
+      0.4440703085884452,
+      0.14808333333333334,
+      0.021234373882412894,
+      0.035083333333333355
+    ],
+    "signText": "휴메트로 클센터 1544-5005",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_188",
+    "cat": "public",
+    "korean": "안내",
+    "meaning": "Information / guidance",
+    "roman": "annae",
+    "level": "medium",
+    "photo": "assets/photos/photo-188.jpg",
+    "location": "South Korea",
+    "box": [
+      0.1782200576146432,
+      0.38878333395638864,
+      0.0252424421007221,
+      0.03147665372393693
+    ],
+    "signText": "열치시각안내",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_189",
+    "cat": "transport",
+    "korean": "부산",
+    "meaning": "Busan",
+    "roman": "busan",
+    "level": "low",
+    "photo": "assets/photos/photo-189.jpg",
+    "location": "South Korea",
+    "box": [
+      0.3965853722944649,
+      0.45207331114243887,
+      0.058333495872881,
+      0.06417085977743653
+    ],
+    "signText": "|부산고려병원|",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_190",
+    "cat": "transport",
+    "korean": "버스",
+    "meaning": "Bus",
+    "roman": "beoseu",
+    "level": "low",
+    "photo": "assets/photos/photo-190.jpg",
+    "location": "South Korea",
+    "box": [
+      0.5246191787601698,
+      0.2831518401343076,
+      0.12665549905097861,
+      0.05772632766231456
+    ],
+    "signText": "을버 스",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_191",
+    "cat": "public",
+    "korean": "안내",
+    "meaning": "Information / guidance",
+    "roman": "annae",
+    "level": "medium",
+    "photo": "assets/photos/photo-191.jpg",
+    "location": "South Korea",
+    "box": [
+      0.0595,
+      0.35850000000000004,
+      0.046625,
+      0.04133333333333322
+    ],
+    "signText": "공사안내문",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_192",
+    "cat": "transport",
+    "korean": "나가는 곳",
+    "meaning": "Way out",
+    "roman": "naganeun got",
+    "level": "medium",
+    "photo": "assets/photos/photo-192.jpg",
+    "location": "South Korea",
+    "box": [
+      0.05012500059374999,
+      0.6501666666666667,
+      0.05287499906250002,
+      0.02675000000000005
+    ],
+    "signText": "나가는 곳",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_193",
+    "cat": "transport",
+    "korean": "역",
+    "meaning": "Station",
+    "roman": "yeok",
+    "level": "low",
+    "photo": "assets/photos/photo-193.jpg",
+    "location": "South Korea",
+    "box": [
+      0.7504221965492387,
+      0.46267532980450365,
+      0.04134339896434147,
+      0.09158257705658324
+    ],
+    "signText": "당역종착",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_194",
+    "cat": "safety",
+    "korean": "소화기",
+    "meaning": "Fire extinguisher",
+    "roman": "sohwagi",
+    "level": "high",
+    "photo": "assets/photos/photo-194.jpg",
+    "location": "South Korea",
+    "box": [
+      0.87981250053125,
+      0.77725,
+      0.07318749865625007,
+      0.035083333333333355
+    ],
+    "signText": "소화기",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_195",
+    "cat": "transport",
+    "korean": "종합버스터미널",
+    "meaning": "Bus terminal",
+    "roman": "jonghabbeoseuteomineol",
+    "level": "high",
+    "photo": "assets/photos/photo-195.jpg",
+    "location": "South Korea",
+    "box": [
+      0.3662510724064174,
+      0.5355323222971524,
+      0.29795071359765035,
+      0.08564859017692228
+    ],
+    "signText": "|종합버스터미널",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_196",
+    "cat": "public",
+    "korean": "병원",
+    "meaning": "Hospital",
+    "roman": "byeongwon",
+    "level": "low",
+    "photo": "assets/photos/photo-196.jpg",
+    "location": "South Korea",
+    "box": [
+      0.506870806676053,
+      0.47891694906214677,
+      0.049343208167061614,
+      0.04380615246731512
+    ],
+    "signText": "하나병원|",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_197",
+    "cat": "transport",
+    "korean": "역",
+    "meaning": "Station",
+    "roman": "yeok",
+    "level": "low",
+    "photo": "assets/photos/photo-197.jpg",
+    "location": "South Korea",
+    "box": [
+      0.1007109375,
+      0.34391666666666665,
+      0.03041406249999999,
+      0.05174999999999996
+    ],
+    "signText": "신평역",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_198",
+    "cat": "public",
+    "korean": "병원",
+    "meaning": "Hospital",
+    "roman": "byeongwon",
+    "level": "low",
+    "photo": "assets/photos/photo-198.jpg",
+    "location": "South Korea",
+    "box": [
+      0.5093260943088324,
+      0.45701119322520534,
+      0.06417692378778483,
+      0.04724819866053909
+    ],
+    "signText": "해동병원",
+    "reviewed_at": "2026-10-07",
+    "review_method": "Visual inspection of original photograph and boxed word"
+  },
+  {
+    "id": "verified_199",
+    "cat": "transport",
+    "korean": "계단",
+    "meaning": "Stairs",
+    "roman": "gyedan",
+    "level": "low",
+    "photo": "assets/photos/photo-199.jpg",
+    "location": "South Korea",
+    "box": [
+      0.76496875,
+      0.6168333333333333,
+      0.029242187500000072,
+      0.04341666666666666
+    ],
+    "signText": "이동식 피난계단 사용 안내",
     "reviewed_at": "2026-10-07",
     "review_method": "Visual inspection of original photograph and boxed word"
   }

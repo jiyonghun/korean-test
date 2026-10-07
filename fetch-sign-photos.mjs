@@ -60,5 +60,6 @@ for (let i=0;i<names.length;i++) {
  const size=jpegDimensions(await fs.readFile(path.join(root,file)));
  records.push({file:'assets/photos/'+file,title:names[i],source:info.descriptionurl,original:info.url,...size,sha256,author:strip(m.Artist?.value),license,licenseUrl:m.LicenseUrl?.value||'https://creativecommons.org/publicdomain/mark/1.0/',description:strip(m.ImageDescription?.value),changes:'Uncropped Wikimedia thumbnail; target rectangle is a separate UI overlay, not added lettering.'});
 }
-await fs.writeFile(path.join(root,'sources.json'),JSON.stringify(records,null,2)+'\n');
+let additional=[];try{additional=JSON.parse(await fs.readFile(path.join(root,'sources.json'),'utf8')).filter(p=>/photo-1\d\d\.jpg$/.test(p.file))}catch{}
+await fs.writeFile(path.join(root,'sources.json'),JSON.stringify([...records,...additional],null,2)+'\n');
 console.log('Saved',records.length,'photographs with attribution.');

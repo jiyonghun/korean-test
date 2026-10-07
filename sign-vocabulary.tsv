@@ -1,0 +1,225 @@
+입구	public	low	Entrance	ipgu
+출구	transport	low	Exit	chulgu
+문	public	low	Door	mun
+물	food	low	Water	mul
+밥	food	low	Rice / meal	bap
+술	food	low	Alcohol	sul
+차	food	low	Tea	cha
+빵	food	low	Bread	ppang
+꽃	shopping	low	Flower	kkot
+책	shopping	low	Book	chaek
+옷	shopping	low	Clothes	ot
+쌀	shopping	low	Rice (uncooked)	ssal
+약	shopping	low	Medicine	yak
+길	transport	low	Road / way	gil
+층	public	low	Floor	cheung
+원	shopping	low	Won (Korean currency)	won
+역	transport	low	Station	yeok
+버스	transport	low	Bus	beoseu
+택시	transport	low	Taxi	taeksi
+공항	transport	low	Airport	gonghang
+서울	transport	low	Seoul	seoul
+부산	transport	low	Busan	busan
+지도	transport	low	Map	jido
+계단	transport	low	Stairs	gyedan
+도로	transport	low	Road	doro
+거리	transport	low	Street	geori
+매장	shopping	low	Store	maejang
+마트	shopping	low	Supermarket	mateu
+은행	shopping	low	Bank	eunhaeng
+우체국	public	low	Post office	ucheguk
+병원	public	low	Hospital	byeongwon
+학교	public	low	School	hakgyo
+공원	stays	low	Park	gongwon
+호텔	stays	low	Hotel	hotel
+바다	stays	low	Sea	bada
+여행	stays	low	Travel	yeohaeng
+휴게실	public	medium	Lounge / rest area	hyugesil
+관광	stays	medium	Sightseeing	gwangwang
+식사	food	low	Meal	siksa
+메뉴	food	low	Menu	menyu
+김밥	food	low	Gimbap	gimbap
+김치	food	low	Kimchi	gimchi
+국수	food	low	Noodles	guksu
+라면	food	low	Instant noodles	ramyeon
+만두	food	low	Dumplings	mandu
+치킨	food	low	Fried chicken	chikin
+맥주	food	low	Beer	maekju
+소주	food	low	Soju	soju
+커피	food	low	Coffee	keopi
+카페	food	low	Café	kape
+포장	food	low	Takeaway	pojang
+주문	food	low	Order	jumun
+배달	food	low	Delivery	baedal
+무료	public	low	Free of charge	muryo
+유료	public	medium	Paid / with a fee	yuryo
+오전	public	low	Morning / AM	ojeon
+오후	public	low	Afternoon / PM	ohu
+시간	public	low	Time	sigan
+오늘	public	low	Today	oneul
+내일	public	low	Tomorrow	naeil
+어린이	public	low	Child	eorini
+어른	public	low	Adult	eoreun
+남자	public	low	Male	namja
+여자	public	low	Female	yeoja
+환승	transport	medium	Transfer	hwanseung
+노선	transport	medium	Route	noseon
+운행	transport	medium	Service operation	unhaeng
+승차	transport	medium	Boarding	seungcha
+하차	transport	medium	Alighting	hacha
+정류장	transport	medium	Bus stop	jeongnyujang
+주차장	transport	medium	Car park	juchajang
+주차	transport	medium	Parking	jucha
+지하철	transport	medium	Subway	jihacheol
+지하	transport	medium	Underground	jiha
+지상	transport	medium	Above ground	jisang
+방향	transport	medium	Direction	banghyang
+방면	transport	medium	Towards	bangmyeon
+출발	transport	medium	Departure	chulbal
+도착	transport	medium	Arrival	dochak
+표	transport	low	Ticket	pyo
+매표소	transport	medium	Ticket office	maepyoso
+안내	public	medium	Information / guidance	annae
+안내소	stays	medium	Information office	annaeso
+안내도	public	medium	Information map	annaedo
+안내판	public	medium	Information board	annaepan
+출입구	public	medium	Entrance / exit	churipgu
+화장실	public	low	Restroom	hwajangsil
+전화	public	low	Telephone	jeonhwa
+문의	public	medium	Enquiries	munui
+접수	public	medium	Reception	jeopsu
+센터	public	medium	Centre	senteo
+도서관	public	medium	Library	doseogwan
+문화	stays	medium	Culture	munhwa
+전시	stays	medium	Exhibition	jeonsi
+전시장	stays	medium	Exhibition hall	jeonsijang
+공연	stays	medium	Performance	gongyeon
+공연장	stays	medium	Performance venue	gongyeonjang
+관람	stays	medium	Viewing / visiting	gwallam
+관람료	stays	medium	Admission fee	gwallamnyo
+입장	stays	medium	Admission	ipjang
+입장료	stays	medium	Entrance fee	ipjangnyo
+예약	stays	medium	Reservation	yeyak
+객실	stays	medium	Guest room	gaeksil
+숙박	stays	medium	Accommodation	sukbak
+숙소	stays	medium	Lodging	sukso
+민박	stays	medium	Homestay	minbak
+영업시간	shopping	medium	Opening hours	yeongeopsigan
+영업중	shopping	medium	Open for business	yeongeopjung
+휴무	shopping	medium	Closed day	hyumu
+휴일	shopping	medium	Holiday	hyuil
+휴관	stays	medium	Closed (facility)	hyugwan
+할인	shopping	medium	Discount	harin
+판매	shopping	medium	Sale	panmae
+구매	shopping	medium	Purchase	gumae
+가격	shopping	medium	Price	gagyeok
+교환	shopping	medium	Exchange	gyohwan
+반납	public	medium	Return	bannap
+보관	public	medium	Storage	bogwan
+수리	shopping	medium	Repair	suri
+미용실	shopping	medium	Hair salon	miyongsil
+세탁	shopping	medium	Laundry	setak
+부동산	shopping	medium	Real estate	budongsan
+노래방	shopping	medium	Karaoke room	noraebang
+당구장	shopping	medium	Billiards hall	danggujang
+복권	shopping	medium	Lottery ticket	bokgwon
+보석	shopping	medium	Jewellery	boseok
+도장	shopping	medium	Personal seal	dojang
+철물	shopping	medium	Hardware	cheolmul
+운동화	shopping	medium	Trainers / sneakers	undonghwa
+구두	shopping	medium	Dress shoes	gudu
+삼겹살	food	medium	Pork belly	samgyeopsal
+불고기	food	medium	Bulgogi	bulgogi
+비빔밥	food	medium	Bibimbap	bibimbap
+순대국	food	medium	Blood sausage soup	sundaeguk
+해장국	food	medium	Hangover soup	haejangguk
+갈비탕	food	medium	Short rib soup	galbitang
+설렁탕	food	medium	Ox bone soup	seolleongtang
+칼국수	food	medium	Knife-cut noodle soup	kalguksu
+짬뽕	food	medium	Spicy seafood noodles	jjamppong
+찌개	food	medium	Stew	jjigae
+정식	food	medium	Set meal	jeongsik
+한식	food	medium	Korean cuisine	hansik
+중화요리	food	medium	Chinese cuisine	junghwayori
+수산	food	medium	Seafood	susan
+일반음식점	food	high	Licensed restaurant	ilbaneumsikjeom
+무한리필	food	high	Unlimited refills	muhanripil
+포장가능	food	high	Takeaway available	pojang ganeung
+금지	safety	medium	Prohibited	geumji
+주의	safety	medium	Caution	juui
+위험	safety	medium	Danger	wiheom
+경고	safety	medium	Warning	gyeonggo
+안전	safety	medium	Safety	anjeon
+경찰	safety	low	Police	gyeongchal
+소방	safety	medium	Fire services	sobang
+금연	safety	medium	No smoking	geumyeon
+흡연	safety	medium	Smoking	heubyeon
+비상구	safety	high	Emergency exit	bisanggu
+소화기	safety	high	Fire extinguisher	sohwagi
+대피	safety	high	Evacuation	daepi
+통행금지	safety	high	No passage	tonghaenggeumji
+출입금지	safety	high	No entry	churipgeumji
+주차금지	safety	high	No parking	juchageumji
+주정차금지	safety	high	No stopping or parking	jujeongchageumji
+촬영금지	safety	high	No photography	chwaryeonggeumji
+촬영중	safety	high	Recording in progress	chwaryeongjung
+미끄럼	safety	high	Slippery surface	mikkeureom
+미끄럼주의	safety	high	Caution: slippery	mikkeureomjuui
+조심	safety	medium	Be careful	josim
+비상	safety	high	Emergency	bisang
+승강장	transport	high	Platform	seunggangjang
+에스컬레이터	transport	high	Escalator	eseukalleiteo
+엘리베이터	transport	medium	Lift / elevator	ellibeiteo
+교통카드	transport	high	Transit card	gyotongkadeu
+자동발매기	transport	high	Ticket vending machine	jadongbalmaegi
+승차권	transport	high	Travel ticket	seungchagwon
+대합실	transport	high	Waiting hall	daehapsil
+고속버스	transport	high	Express bus	gosokbeoseu
+시외버스	transport	high	Intercity bus	sioebeoseu
+나가는 곳	transport	medium	Way out	naganeun got
+들어가는 곳	transport	high	Way in	deureoganeun got
+고객안내	public	high	Customer information	gogaekannae
+이용안내	public	high	Usage instructions	iyongannae
+물품보관함	public	high	Storage lockers	mulpumbogwanham
+무인	public	high	Unstaffed	muin
+보행자	transport	high	Pedestrian	bohaengja
+횡단보도	transport	high	Pedestrian crossing	hoengdanbodo
+관광안내	stays	high	Tourist information	gwangwangannae
+문화재	stays	high	Cultural heritage	munhwajae
+문화유산	stays	high	Cultural heritage	munhwayusan
+세계유산	stays	high	World heritage	segyeyusan
+정문	stays	medium	Main gate	jeongmun
+후문	stays	medium	Rear gate	humun
+정원	stays	medium	Garden	jeongwon
+해수욕장	stays	high	Beach (swimming area)	haesuyokjang
+자전거	transport	medium	Bicycle	jajeongeo
+자전거도로	transport	high	Bicycle lane	jajeongeodoro
+장애인	public	high	Person with a disability	jangaein
+임산부	public	high	Pregnant woman	imsanbu
+노약자	public	high	Elderly or vulnerable person	noyakja
+교통약자	public	high	Passenger needing assistance	gyotongyakja
+쓰레기	public	medium	Rubbish	sseuregi
+분리수거	public	high	Waste sorting	bullisugeo
+폐기물	public	high	Waste material	pyegimul
+청소	public	medium	Cleaning	cheongso
+운동	public	low	Exercise	undong
+수영장	public	medium	Swimming pool	suyeongjang
+체육관	public	medium	Sports hall	cheyukgwan
+약국	shopping	low	Pharmacy	yakguk
+시장	shopping	low	Market	sijang
+식당	food	low	Restaurant	sikdang
+박물관	stays	medium	Museum	bangmulgwan
+미술관	stays	medium	Art museum	misulgwan
+환영합니다	stays	high	Welcome	hwanyeonghamnida
+감사합니다	public	high	Thank you	gamsahamnida
+운동장	public	medium	Sports ground	undongjang
+시청	public	medium	City hall	sicheong
+종합운동장	public	high	Sports complex	jonghabundongjang
+수산시장	shopping	high	Seafood market	susansijang
+국제금융센터	public	high	International finance centre	gukjegeumyungsenteo
+비상계단	safety	high	Emergency stairs	bisanggyedan
+안전관리	safety	high	Safety management	anjeongwalli
+안전센터	safety	high	Safety centre	anjeonsenteo
+종합버스터미널	transport	high	Bus terminal	jonghabbeoseuteomineol
+대학	public	medium	University	daehak
+범어사	stays	high	Beomeosa Temple	beomeosa
