@@ -41,7 +41,7 @@
 
 기존 30개 문제 ID와 진행 기록은 유지합니다. 이전 일러스트/다중 단어 덱의 오래된 ID는 재개하지 않지만 저장 데이터를 삭제하지 않습니다. 진도는 해당 브라우저/주소의 localStorage에 저장되고 기기 간 동기화는 없습니다. 로그인·배포·네이티브 앱은 포함하지 않습니다.
 
-Listen은 Typecast 소예 MP3만 사용합니다. 기존 계정 제한(HTTP 403)이 해결되지 않아 현재 내장 음성은 0개이고 재생 불가 안내를 표시합니다. 제한 해결 후 `npm run audio:generate`를 실행하면 신규 문제를 포함한 단어를 다운로드·캐시하고 두 HTML을 갱신합니다. source=api-page, generated_by=codex를 유지하며 키는 HTML이나 Git에 넣지 않습니다. [TYPECAST_AUDIO.md](TYPECAST_AUDIO.md)를 참고하세요.
+Listen은 미리 생성해 저장한 Typecast 소예 MP3만 사용합니다. 2026-10-12 구독·음성 메타데이터 조회는 성공했으며, 현재 실제 MP3는 0개로 시험 생성 승인 대기 중입니다. 180문제는 고유 123단어(322자)에 대응합니다. `npm run audio:plan`으로 사용량을 확인하고, 승인 후에만 시험·전체 생성 명령을 실행합니다. 생성된 파일은 검증·캐시 후 두 HTML에 반영됩니다. source=api-page, generated_by=codex를 유지하며 키는 HTML이나 Git에 넣지 않습니다. Free 생성물은 비상업적 검증용입니다. [TYPECAST_AUDIO.md](TYPECAST_AUDIO.md)의 승인·재시도·상업 이용 조건을 참고하세요.
 
 ## 재빌드와 검증
 

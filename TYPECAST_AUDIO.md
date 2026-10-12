@@ -1,29 +1,74 @@
-# Typecast 소예 음성
+# Typecast 소예 학습 음성
 
-공식 문서: https://typecast.ai/docs/llms.txt
+## 현재 확인 결과 — 2026-10-12
 
-`typecast.config.json`의 영속 attribution은 `source=api-page`, `generated_by=codex`입니다. 공식 JavaScript SDK의 `source`, `generatedBy` 설정으로 API 요청에도 전달합니다. API에서 한국어 이름으로 조회해 소예의 ID `tc_6837dec48fc46637a9272b88`을 확인했습니다. 다른 캐릭터를 대신 사용하지 않습니다.
+- 공식 JavaScript SDK `@neosapience/typecast-js` 최신 배포 버전은 `0.4.15`이며 현재 설치 버전과 같습니다.
+- 현재 환경변수의 키로 구독 조회와 소예 음성 조회가 성공했습니다. Free 플랜, 포함 15,000크레딧, 사용 0크레딧입니다. 실제 합성 요청은 별도 시험해야 하므로 과거 합성 HTTP 403 문제가 해소됐다고 확정하지 않습니다.
+- `assets/photos/cards.json`의 180문제에서 고유 단어 123개, 공백 포함 322자를 추출했습니다. 전체 목록과 카드 대응은 `assets/audio/words.json`에 있습니다.
+- 시험 후보는 `약국`, `화장실`, `제육볶음`이며 합계 9자입니다. 현재 시험 생성 승인 대기 상태로 실제 MP3는 없습니다.
+- `source=api-page`, `generated_by=codex`를 영속 설정에 유지하고 SDK의 `source`, `generatedBy`에 전달합니다.
 
-## 현재 상태
+## 구조와 명령
 
-2026-10-07: 보이스 목록 조회는 성공했습니다. 음성 생성은 HTTP 403으로 거부됐으며 응답 사유는 “Unusual account activity has been detected”입니다. 이 응답만으로 실제 계정 활동 원인을 확정할 수 없습니다. 생성된 MP3는 없고 `assets/audio/manifest.json`에 미완료 상태를 명시했습니다. 계정 제한 해결 없이 재시도하지 않습니다.
-
-Typecast API 콘솔 https://studio.typecast.ai/developers/api 에서 계정 상태를 확인하거나 Typecast 고객지원에 문의하세요. 유료 플랜 가입·결제·다른 계정을 통한 우회는 자동으로 진행하지 않습니다.
-
-## 계정 제한 해결 후 생성
-
-Node.js 22 이상에서 다음을 실행합니다.
+Node.js 22 이상에서 실행합니다. 키는 환경변수 `TYPECAST_API_KEY` 또는 Git에서 제외된 `.env`에만 둡니다. 키를 로그·HTML·브라우저 코드·manifest에 넣지 않습니다. SDK의 대상 호스트를 공식 `https://api.typecast.ai`로 고정합니다.
 
 ```sh
-npm ci
-npm run audio:generate
+# API 호출·과금 없이 현재 단어, 캐시와 예상 사용량 조회
+npm run audio:plan
+
+# 구독·크레딧·소예 모델 접근만 조회. 음성 합성은 호출하지 않음
+npm run audio:check
+
+# 아래는 사용자에게 9크레딧 사용 승인을 받은 뒤에만 실행
+npm run audio:generate -- --sample --approve-credits 9
+
+# 시험 음성의 실제 발음·재생 검수를 마치고 별도 전체 승인 후 실행
+# Free 검증용: 첫 3개가 캐시되었다면 남은 최초 합성 예상 313크레딧
+npm run audio:generate -- --all --non-commercial --samples-reviewed --approve-credits 313
+
+# 상업용: 유료 API 플랜, 유료로 생성된 캐시만 사용 가능
+# Free 시험 파일이 있으면 먼저 별도 보관하고 manifest도 맞춰야 함
+npm run audio:generate -- --all --samples-reviewed --approve-credits 322
+
 npm test
 ```
 
-키는 `.env`에 `TYPECAST_API_KEY=발급받은키`로 설정합니다. `.env`와 `node_modules/`는 Git에서 제외됩니다. 키를 브라우저 코드·HTML·manifest에 넣지 않습니다. 채팅에 공유한 키는 재발급 후 `.env`에서 교체하는 것을 권장합니다.
+`audio:generate`를 옵션 없이 실행하면 오프라인 계획만 출력합니다. `--approve-credits`는 사용자의 승인을 기록하는 CLI 상한이며 승인 자체를 대신하지 않습니다. `--samples-reviewed`는 실제 청취 검수 후에만 사용합니다. 승인 한도를 넘거나 포함 잔액이 부족하면 추가 과금으로 넘어가지 않고 중단합니다.
 
-생성 스크립트는 소예를 정확히 조회하고 `ssfm-v30`, 한국어 `kor`, MP3, 속도 0.9로 단어별 발음을 생성합니다. 정상 완료된 파일은 해시로 캐시하고 매 단어 후 manifest를 저장하므로 재실행 시 중복 생성·과금을 줄입니다. 완료 후 `design.html`에 MP3를 base64로 내장합니다. HTML 실행 중 Typecast API를 호출하지 않고 오프라인 파일을 재생합니다.
+`typecast-audio.mjs`가 추출·사전 확인·예산·캐시·오류 처리를 담당합니다. 생성 설정은 `ssfm-v30`, `kor`, 소예 고정 ID, MP3, 속도 0.9, 중립 감정입니다. 학습용 단독 단어에는 일관된 중립 설정을 유지합니다. 같은 텍스트와 합성 설정은 같은 파일을 사용하며 파일 SHA-256과 MP3 프레임을 확인합니다.
 
-401·402·403·404·422는 즉시 중단하고 429·서버 오류는 제한적으로 재시도합니다. 생성에는 API 크레딧이 사용될 수 있습니다. 재생 중 다시 누르면 정지하며 카드 변경·닫기·백그라운드 진입 시 음성을 중단합니다. 재생 실패 시 재시도 안내를 표시합니다.
+완료된 단어마다 MP3와 manifest를 임시 파일·rename으로 저장합니다. 중복 실행을 잠금으로 막습니다. 생성 후 기존 빌드 도구가 두 HTML에 음성을 내장하므로 학습 중에는 네트워크나 API 키 없이 재생합니다. 재빌드만 할 때는 `npm run assets:embed`를 실행하며 API는 호출하지 않습니다.
 
-`npm run assets:embed`는 이미 다운로드된 사진·음성만 다시 HTML에 넣고 API를 호출하지 않습니다.
+## 오류와 재시도
+
+- 400/401/402/403/404/422는 자동 재시도하지 않습니다. 제한을 우회하거나 다른 음성으로 바꾸지 않습니다.
+- 429는 최대 2회 재시도하며 모든 합성 시도를 승인 한도에 보수적으로 포함합니다.
+- 읽기 요청의 5xx는 최대 2회 재시도합니다.
+- 합성의 5xx·시간 초과·연결 실패는 이미 과금됐을 가능성이 있어 자동 재전송하지 않습니다. `pending_request`를 남겨 다음 실행도 중단합니다.
+- 30초 요청 시간 제한을 사용합니다. 완료 파일은 보존하고 `.generation.lock`은 정상 종료·처리된 오류 때 해제합니다. 프로세스가 강제로 종료됐다면 실행 프로세스 확인 후 잠금을 복구해야 합니다.
+- `pending_request`가 있으면 API 콘솔의 사용량·현지 파일을 먼저 확인합니다. MP3가 저장돼 있다면 유효성·SHA-256·생성 플랜을 확인하고 manifest 항목으로 복구합니다. 파일이 없고 미과금이 확인된 경우에만 pending 항목을 해소하고 새 승인 범위에서 재시도합니다. 불확실하면 지원에 문의합니다.
+- HTML 내장은 현재 설정에 맞는 검증된 항목만 사용합니다. 실제 파일 누락·변조가 발견되면 빌드를 실패시킵니다.
+
+## 예상 사용량과 상업적 이용
+
+공식 API 요금표는 1자당 1크레딧입니다. 최초 전체 322크레딧, 시험 9크레딧, 시험 성공 후 나머지 313크레딧입니다. 캐시를 쓰면 중복 사용은 없지만 재합성·재시도는 추가 사용이 생길 수 있습니다.
+
+Free 포함량 안의 비상업적 검증은 추가 결제 $0입니다. 상업용 Lite API 플랜은 월 $15/200,000크레딧이며 잔액이 충분하면 이번 생성의 추가 사용료는 $0입니다. 가입비는 문자 수에 비례한 사용료와 별개입니다. 유료 플랜의 포함량 초과는 자동 청구 단위가 있으므로 이 도구는 초과 생성을 막습니다. 플랜 가입·변경은 자동 수행하지 않습니다.
+
+2026-09-01 시행 API 약관의 2조는 상업용 앱 개발·운영을 허용하면서 Free에서 생성한 결과물의 직·간접 상업 이용을 금지합니다. Free 결과물을 외부 배포하면 Typecast 제작임을 표시해야 합니다. 유료 전환만으로 기존 Free 음성이 상업용으로 바뀐다고 보지 않으며 유료 플랜에서 재생성해야 합니다. SDK의 onboarding attribution은 사용자에게 보이는 제작 출처 표시를 대신하지 않습니다.
+
+4조의 생성 결과물 권리와 8조의 종료 후 출력 규정을 함께 확인해야 합니다. 학습 앱에 적법하게 생성한 음성을 묶어 재생하는 용도는 상업용 Application 규정에 근거할 수 있으나, 음성 파일 자체를 별도 상품·사운드 라이브러리로 재판매하는 권한까지 있다고 단정하지 않습니다. 별도 계약·음성별 제한이 있으면 그 조건을 확인합니다. Free 시험 파일을 유료 앱으로 배포하지 않습니다.
+
+공식 근거:
+
+- [API 문서](https://typecast.ai/docs/llms.txt)
+- [JavaScript SDK](https://typecast.ai/docs/sdk/javascript)
+- [API 요금](https://typecast.ai/pricing/api/)
+- [API 이용약관](https://help.typecast.ai/en/articles/11872662-typecast-api-terms-of-use)
+- [이용정책](https://typecast.ai/policy/)
+
+## 검증 범위
+
+기존 학습 회귀 테스트와 신규 생성기 테스트는 실제 API를 호출하지 않습니다. 신규 검사는 중복 재사용, 캐시 무결성, 인증 실패, 잔액·승인 한도, 429 재시도, 합성 결과 불확실성, 중복 실행, MP3가 아닌 응답 거부를 다룹니다. 실제 샘플은 생성 후 별도로 디코딩·길이·무음 여부와 브라우저 재생을 확인하고 사람이 발음을 청취해야 합니다. 모의 테스트 통과를 음성 품질 검증으로 간주하지 않습니다.
+
+현재 작업 브랜치는 `feature/typecast-audio`입니다. 시험·전체 생성 승인과 별개로 `develop` 병합도 사용자 승인 후 수행합니다.

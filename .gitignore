@@ -3,6 +3,8 @@ Thumbs.db
 node_modules/
 coverage/
 assets/candidates/
+assets/audio/.generation.lock
+assets/audio/*.tmp
 *.log
 .env
 .env.*

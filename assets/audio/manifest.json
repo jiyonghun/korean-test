@@ -4,6 +4,13 @@
   "voice_name": "소예",
   "voice_id": "tc_6837dec48fc46637a9272b88",
   "model": "ssfm-v30",
-  "status": "blocked_by_typecast_account_403",
-  "entries": []
+  "status": "awaiting_sample_approval",
+  "entries": [],
+  "schema_version": 2,
+  "coverage": {
+    "cards": 180,
+    "words": 123,
+    "ready_words": 0,
+    "ready_cards": 0
+  }
 }

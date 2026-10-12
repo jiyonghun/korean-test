@@ -182,7 +182,7 @@ t.run("handle('sessionLevel','high')");
 assert.equal(t.run('eligibleCards().length'), 0);
 assert.match(t.view(), /No signs match these choices/);
 // Missing recordings are explicit, not silently synthesized by another voice.
-t.run("handle('preview','verified_1');handle('listen')");
+t.run("delete audioByText['약국'];handle('preview','verified_1');handle('listen')");
 assert.equal(t.run('speaking'),false);
 assert.match(t.run("$('#feedback').innerHTML"),/Soye audio is not available/);
 t.run("handle('credits')");
