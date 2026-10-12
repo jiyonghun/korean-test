@@ -1,0 +1,1073 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "1.0.0",
+  "language": "en",
+  "questions": [
+    {
+      "id": "sq_1",
+      "revision": 1,
+      "cardId": "verified_1",
+      "category": "shopping",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_1",
+      "evidence": {
+        "text": "약국",
+        "region": [
+          0.7408,
+          0.562,
+          0.2584000000000001,
+          0.43799999999999994
+        ],
+        "photoSha256": "cb91b23934be41c3714bd61c023522e3895a36cfc4018c1febf6dd79a111f6a0"
+      },
+      "prompt": "You feel unwell and stop at this shop. Which request fits the main sign?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "Clean a jacket."
+        },
+        {
+          "id": "choice_2",
+          "text": "Repair a phone."
+        },
+        {
+          "id": "choice_3",
+          "text": "Ask about medicine."
+        },
+        {
+          "id": "choice_4",
+          "text": "Shorten a pair of trousers."
+        }
+      ],
+      "correctChoiceId": "choice_3",
+      "explanation": "약국 means pharmacy. You can ask about medicine here. The sign does not tell you which medicines are in stock.",
+      "audioText": "약국"
+    },
+    {
+      "id": "sq_8",
+      "revision": 1,
+      "cardId": "verified_8",
+      "category": "shopping",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_8",
+      "evidence": {
+        "text": "세탁소",
+        "region": [
+          0.36285999999999996,
+          0.15789999999999998,
+          0.37128000000000005,
+          0.1972
+        ],
+        "photoSha256": "913d64a3973b540f56eea4baaaddb8e104012054a7090f62c4e9e0004cbff2cf"
+      },
+      "prompt": "Your coat is dirty. Which request fits the service advertised on this sign?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "Clean my coat."
+        },
+        {
+          "id": "choice_2",
+          "text": "Make a copy of my key."
+        },
+        {
+          "id": "choice_3",
+          "text": "Repair my phone."
+        },
+        {
+          "id": "choice_4",
+          "text": "Cut my hair."
+        }
+      ],
+      "correctChoiceId": "choice_1",
+      "explanation": "세탁소 is a laundry or dry-cleaning shop. Ask about cleaning your clothes and check the service and price with the staff.",
+      "audioText": "세탁소"
+    },
+    {
+      "id": "sq_20",
+      "revision": 1,
+      "cardId": "verified_20",
+      "category": "shopping",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_20",
+      "evidence": {
+        "text": "수선",
+        "region": [
+          0.47252,
+          0.36968,
+          0.2529599999999999,
+          0.16864
+        ],
+        "photoSha256": "f7dc7b1c066c46321e0e58a074096ffe9acd3f6cd78df4847ee63730e2b2566a"
+      },
+      "prompt": "Your trousers are too long. Which request fits this shop sign?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "Wash these trousers."
+        },
+        {
+          "id": "choice_2",
+          "text": "Exchange these trousers for a new pair."
+        },
+        {
+          "id": "choice_3",
+          "text": "Buy fabric for new trousers."
+        },
+        {
+          "id": "choice_4",
+          "text": "Make these trousers shorter."
+        }
+      ],
+      "correctChoiceId": "choice_4",
+      "explanation": "수선 refers to repairing or altering clothes on this shop sign. You can ask about shortening trousers. The sign does not give a price.",
+      "audioText": "수선"
+    },
+    {
+      "id": "sq_109",
+      "revision": 1,
+      "cardId": "verified_109",
+      "category": "shopping",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_109",
+      "evidence": {
+        "text": "영업중",
+        "region": [
+          0.2,
+          0.5,
+          0.09,
+          0.09
+        ],
+        "photoSha256": "7c6ddc13f20470e62706e8b2d7e2694f53ef84d82a246ddf2d5338a76e807026"
+      },
+      "prompt": "You are deciding whether to visit this shop. What does the lit sign tell you?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "The shop is closed for the day."
+        },
+        {
+          "id": "choice_2",
+          "text": "The shop is open for business."
+        },
+        {
+          "id": "choice_3",
+          "text": "Visits are by appointment only."
+        },
+        {
+          "id": "choice_4",
+          "text": "The shop will open tomorrow."
+        }
+      ],
+      "correctChoiceId": "choice_2",
+      "explanation": "영업중 means open for business. This is the status shown in the photo, not a guarantee of current opening hours.",
+      "audioText": "영업중"
+    },
+    {
+      "id": "sq_128",
+      "revision": 1,
+      "cardId": "verified_128",
+      "category": "shopping",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_128",
+      "evidence": {
+        "text": "다음의 휴일날 폐점합니다 / 새해(1월 1일)",
+        "region": [
+          0.23,
+          0.15,
+          0.49,
+          0.75
+        ],
+        "photoSha256": "3b54fb97c9045be272b309dfd39280ba18cf30f75a1bfa674619458c6eee2e8f"
+      },
+      "prompt": "You plan to shop on January 1. According to this notice, what should you expect?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "The store opens one hour later."
+        },
+        {
+          "id": "choice_2",
+          "text": "The store stays open all night."
+        },
+        {
+          "id": "choice_3",
+          "text": "The store is closed."
+        },
+        {
+          "id": "choice_4",
+          "text": "Only customers with reservations may enter."
+        }
+      ],
+      "correctChoiceId": "choice_3",
+      "explanation": "The notice says the store closes on the listed holidays, including 새해(1월 1일), New Year’s Day. This describes the photographed notice, not the store’s current policy.",
+      "audioText": "휴일"
+    },
+    {
+      "id": "sq_28",
+      "revision": 1,
+      "cardId": "verified_28",
+      "category": "food",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_28",
+      "evidence": {
+        "text": "베이커리",
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "photoSha256": "263736d205c280addcbbd963be74955292bebf355fec984019f5ad01df57399f"
+      },
+      "prompt": "You want bread for breakfast. Which stop fits the sign in this photo?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "Look for bread at this shop."
+        },
+        {
+          "id": "choice_2",
+          "text": "Leave your clothes here for cleaning."
+        },
+        {
+          "id": "choice_3",
+          "text": "Buy a train ticket here."
+        },
+        {
+          "id": "choice_4",
+          "text": "Ask to book a room here."
+        }
+      ],
+      "correctChoiceId": "choice_1",
+      "explanation": "베이커리 means bakery. This is a place to look for bread and baked goods. The sign does not show which products are available today.",
+      "audioText": "베이커리"
+    },
+    {
+      "id": "sq_117",
+      "revision": 1,
+      "cardId": "verified_117",
+      "category": "food",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_117",
+      "evidence": {
+        "text": "포장가능",
+        "region": [
+          0.65,
+          0.71,
+          0.14,
+          0.12
+        ],
+        "photoSha256": "c79278380edfa12594ed0dafbf8705fd825ce7244bae7d27a59a5a4ab2030e69"
+      },
+      "prompt": "You want to eat your meal somewhere else. Which request does 포장가능 say is possible?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "Reserve a table for a group."
+        },
+        {
+          "id": "choice_2",
+          "text": "Send a parcel from the restaurant."
+        },
+        {
+          "id": "choice_3",
+          "text": "Get every menu item for free."
+        },
+        {
+          "id": "choice_4",
+          "text": "Have your food packed to take away."
+        }
+      ],
+      "correctChoiceId": "choice_4",
+      "explanation": "포장가능 means takeaway is available. You can ask for food to be packed instead of eating there. It does not mean takeaway is free.",
+      "audioText": "포장가능"
+    },
+    {
+      "id": "sq_121",
+      "revision": 1,
+      "cardId": "verified_121",
+      "category": "food",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_121",
+      "evidence": {
+        "text": "무한리필",
+        "region": [
+          0.44,
+          0.53,
+          0.13,
+          0.13
+        ],
+        "photoSha256": "11b937981fffbe0c4a5e346764a4a249be8f37b3efbdb8e3bf2551bdcba8b592"
+      },
+      "prompt": "You have finished one serving. What does the 무한리필 offer let you ask for?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "A refund for an unfinished meal."
+        },
+        {
+          "id": "choice_2",
+          "text": "More servings of items included in the offer."
+        },
+        {
+          "id": "choice_3",
+          "text": "Every item on the menu free of charge."
+        },
+        {
+          "id": "choice_4",
+          "text": "All food packed for takeaway only."
+        }
+      ],
+      "correctChoiceId": "choice_2",
+      "explanation": "무한리필 means unlimited refills or servings under the restaurant’s offer. Check which items, prices and conditions apply. It does not mean everything is free.",
+      "audioText": "무한리필"
+    },
+    {
+      "id": "sq_32",
+      "revision": 1,
+      "cardId": "verified_32",
+      "category": "safety",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_32",
+      "evidence": {
+        "text": "주정차금지",
+        "region": [
+          0.28,
+          0.28,
+          0.44,
+          0.55
+        ],
+        "photoSha256": "7bca360a024df28153d4262174e80feeb45ffa1dd54de0c0bf336fded4cda5c9"
+      },
+      "prompt": "You want to stop your car here briefly to wait. What does the sign tell you?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "You may stop if you stay inside the car."
+        },
+        {
+          "id": "choice_2",
+          "text": "You may park for one hour."
+        },
+        {
+          "id": "choice_3",
+          "text": "Stopping and parking are not allowed."
+        },
+        {
+          "id": "choice_4",
+          "text": "Only delivery vehicles may stop."
+        }
+      ],
+      "correctChoiceId": "choice_3",
+      "explanation": "주정차금지 means no stopping or parking. This sign does not show an exception for waiting inside the car.",
+      "audioText": "주정차금지"
+    },
+    {
+      "id": "sq_101",
+      "revision": 1,
+      "cardId": "verified_101",
+      "category": "safety",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_101",
+      "evidence": {
+        "text": "CCTV 촬영중",
+        "region": [
+          0.32,
+          0.3,
+          0.12,
+          0.16
+        ],
+        "photoSha256": "dc71cb30341d39a7a1f5fcb595f165af090e13e9f74090372580fce1c4b26990"
+      },
+      "prompt": "You are about to enter this area. What should you understand from this notice?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "Cameras are recording the area."
+        },
+        {
+          "id": "choice_2",
+          "text": "Visitors are not allowed to take any photos."
+        },
+        {
+          "id": "choice_3",
+          "text": "You must register your own camera."
+        },
+        {
+          "id": "choice_4",
+          "text": "Staff will take a portrait of every visitor."
+        }
+      ],
+      "correctChoiceId": "choice_1",
+      "explanation": "CCTV 촬영중 means CCTV recording is in progress. It tells you about recording in the area, not whether someone is watching the cameras live.",
+      "audioText": "촬영중"
+    },
+    {
+      "id": "sq_134",
+      "revision": 1,
+      "cardId": "verified_134",
+      "category": "safety",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_134",
+      "evidence": {
+        "text": "무단출입금지",
+        "region": [
+          0.66,
+          0.2,
+          0.25,
+          0.33
+        ],
+        "photoSha256": "2c674f010e99a5581a5463323eab542315f924ef564533c59ccbb15f57b026dd"
+      },
+      "prompt": "You have no permission to enter. What should you do when you see this sign?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "Enter only at night."
+        },
+        {
+          "id": "choice_2",
+          "text": "Enter if the gate is open."
+        },
+        {
+          "id": "choice_3",
+          "text": "Follow other visitors inside."
+        },
+        {
+          "id": "choice_4",
+          "text": "Do not enter without permission."
+        }
+      ],
+      "correctChoiceId": "choice_4",
+      "explanation": "무단출입금지 means no entry without permission. An open gate does not mean you have permission to enter.",
+      "audioText": "출입금지"
+    },
+    {
+      "id": "sq_147",
+      "revision": 1,
+      "cardId": "verified_147",
+      "category": "safety",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_147",
+      "evidence": {
+        "text": "출입구앞 흡연금지",
+        "region": [
+          0.27,
+          0.19,
+          0.43,
+          0.63
+        ],
+        "photoSha256": "b4d506ac73a0df717cd622370fc50d5324653bfaf3f7c9ef65f757210c077af9"
+      },
+      "prompt": "You are waiting by this entrance and want to smoke. What does this sign require?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "Smoke only while standing."
+        },
+        {
+          "id": "choice_2",
+          "text": "Do not smoke at this entrance."
+        },
+        {
+          "id": "choice_3",
+          "text": "Smoke only at night."
+        },
+        {
+          "id": "choice_4",
+          "text": "Ask another visitor before smoking here."
+        }
+      ],
+      "correctChoiceId": "choice_2",
+      "explanation": "흡연금지 means no smoking. 출입구앞 identifies the area in front of the entrance. 흡연 alone means smoking; 금지 makes it a prohibition.",
+      "audioText": "흡연"
+    },
+    {
+      "id": "sq_150",
+      "revision": 1,
+      "cardId": "verified_150",
+      "category": "safety",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_150",
+      "evidence": {
+        "text": "재난위험시설 / 항상 주의하시기 바랍니다",
+        "region": [
+          0.1,
+          0.1,
+          0.82,
+          0.85
+        ],
+        "photoSha256": "749a2d20ecc6bc280b42b41864438d8d8098dea059b0a30e918b66008af8e98a"
+      },
+      "prompt": "You see this notice beside a structure. What should you understand?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "The structure is newly opened to visitors."
+        },
+        {
+          "id": "choice_2",
+          "text": "Parking spaces are reserved here."
+        },
+        {
+          "id": "choice_3",
+          "text": "The structure has a safety warning, so take care nearby."
+        },
+        {
+          "id": "choice_4",
+          "text": "A public event is taking place here."
+        }
+      ],
+      "correctChoiceId": "choice_3",
+      "explanation": "재난위험시설 identifies a facility with a safety risk. The notice asks people nearby to be careful. Do not assume it is safe because people can walk past it. This question describes the notice, not the structure’s current condition.",
+      "audioText": "위험"
+    },
+    {
+      "id": "sq_167",
+      "revision": 1,
+      "cardId": "verified_167",
+      "category": "safety",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_167",
+      "evidence": {
+        "text": "소화기",
+        "region": [
+          0.83,
+          0.49,
+          0.09,
+          0.15
+        ],
+        "photoSha256": "91f908a8fe0dbc58b01e0ed2cb91611d322bfcfae16dea37de908626a611d7fb"
+      },
+      "prompt": "You need to find the 소화기. Where does the red marker direct you to look?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "Below the marker."
+        },
+        {
+          "id": "choice_2",
+          "text": "Above the marker."
+        },
+        {
+          "id": "choice_3",
+          "text": "To the left of the marker."
+        },
+        {
+          "id": "choice_4",
+          "text": "To the right of the marker."
+        }
+      ],
+      "correctChoiceId": "choice_1",
+      "explanation": "소화기 means fire extinguisher. The downward arrow marks its location below the sign. This is a location marker, not an instruction on how to use it.",
+      "audioText": "소화기"
+    },
+    {
+      "id": "sq_2",
+      "revision": 1,
+      "cardId": "verified_2",
+      "category": "public",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_2",
+      "evidence": {
+        "text": "화장실",
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "photoSha256": "00c653b4bb57dd6ebfda095420a22f2203fc9d11bde79f9ed813feaa30cf7cd4"
+      },
+      "prompt": "You need to use the toilet before continuing your trip. Which action fits this sign?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "Go here to buy a ticket."
+        },
+        {
+          "id": "choice_2",
+          "text": "Go here to wait for a train."
+        },
+        {
+          "id": "choice_3",
+          "text": "Go here to refill drinking water."
+        },
+        {
+          "id": "choice_4",
+          "text": "Look here for the restroom."
+        }
+      ],
+      "correctChoiceId": "choice_4",
+      "explanation": "화장실 means restroom or toilet. Use this sign to find toilet facilities. The photo does not show opening hours or an access fee.",
+      "audioText": "화장실"
+    },
+    {
+      "id": "sq_107",
+      "revision": 1,
+      "cardId": "verified_107",
+      "category": "public",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_107",
+      "evidence": {
+        "text": "2층",
+        "region": [
+          0.48,
+          0.2,
+          0.16,
+          0.15
+        ],
+        "photoSha256": "85300e6cf43b292f38198ab7bf9a101b4cd85142514b72eae5f2f72e07efdb0b"
+      },
+      "prompt": "You are looking for the shop on this sign. Which floor should you go to?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "The first floor."
+        },
+        {
+          "id": "choice_2",
+          "text": "The second floor."
+        },
+        {
+          "id": "choice_3",
+          "text": "The third floor."
+        },
+        {
+          "id": "choice_4",
+          "text": "The basement."
+        }
+      ],
+      "correctChoiceId": "choice_2",
+      "explanation": "층 means floor, and 2층 means the second floor. Read the number together with 층 to find the correct level.",
+      "audioText": "층"
+    },
+    {
+      "id": "sq_127",
+      "revision": 1,
+      "cardId": "verified_127",
+      "category": "public",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_127",
+      "evidence": {
+        "text": "입구",
+        "region": [
+          0.735,
+          0.5,
+          0.08,
+          0.07
+        ],
+        "photoSha256": "1b27981ba730ade6d3083273fbb44ea3c5b8ffaf04592c7cdf2a4d93c34cc626"
+      },
+      "prompt": "You want to enter this building. Which action fits the small sign above the doorway?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "Use this door only if you are a staff member."
+        },
+        {
+          "id": "choice_2",
+          "text": "Use this door to reach a storage room."
+        },
+        {
+          "id": "choice_3",
+          "text": "Use this doorway to enter the building."
+        },
+        {
+          "id": "choice_4",
+          "text": "Use this door only to leave the building."
+        }
+      ],
+      "correctChoiceId": "choice_3",
+      "explanation": "입구 means entrance. It identifies where people enter. The sign does not state whether admission requires a ticket.",
+      "audioText": "입구"
+    },
+    {
+      "id": "sq_160",
+      "revision": 1,
+      "cardId": "verified_160",
+      "category": "public",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_160",
+      "evidence": {
+        "text": "이곳은 쓰레기를 버리는 곳이 아닙니다",
+        "region": [
+          0.1,
+          0.72,
+          0.88,
+          0.26
+        ],
+        "photoSha256": "2108f8a657263c165f52eacf1bd7265c4e28ac57ef73d59d91526f0633fe0800"
+      },
+      "prompt": "You have a bag of rubbish. What does this banner tell you to do at this spot?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "Do not leave your rubbish here."
+        },
+        {
+          "id": "choice_2",
+          "text": "Leave it here after dark."
+        },
+        {
+          "id": "choice_3",
+          "text": "Leave it beside the steps."
+        },
+        {
+          "id": "choice_4",
+          "text": "Leave only food waste here."
+        }
+      ],
+      "correctChoiceId": "choice_1",
+      "explanation": "이곳은 쓰레기를 버리는 곳이 아닙니다 means this is not a place to leave rubbish. Read the whole sentence: 쓰레기 alone does not identify a collection point.",
+      "audioText": "쓰레기"
+    },
+    {
+      "id": "sq_216",
+      "revision": 1,
+      "cardId": "verified_216",
+      "category": "public",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_216",
+      "evidence": {
+        "text": "이 시설물(장비)의 무단 사진 촬영을 금함",
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "photoSha256": "ce1824166b292035c422d7214de212af2bd57c0bdce4b41ea94746b367768318"
+      },
+      "prompt": "You want to take a photo of this facility. What does the notice say?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "Photos are allowed if you use a phone."
+        },
+        {
+          "id": "choice_2",
+          "text": "Photos are allowed if you turn off the flash."
+        },
+        {
+          "id": "choice_3",
+          "text": "Only photos of staff are prohibited."
+        },
+        {
+          "id": "choice_4",
+          "text": "Do not photograph the facility without permission."
+        }
+      ],
+      "correctChoiceId": "choice_4",
+      "explanation": "The notice prohibits 무단 사진 촬영, taking photos without permission. Using a phone or turning off the flash does not remove that restriction.",
+      "audioText": "촬영"
+    },
+    {
+      "id": "sq_135",
+      "revision": 1,
+      "cardId": "verified_135",
+      "category": "stays",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_135",
+      "evidence": {
+        "text": "관람안내",
+        "region": [
+          0.25,
+          0.06,
+          0.57,
+          0.82
+        ],
+        "photoSha256": "150c28bbd646db31e476ea33e2d1e85fce069b76bef3338007a1489db6b6cbe2"
+      },
+      "prompt": "You have arrived and want to find your way around. What help does this board provide?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "Train departure times."
+        },
+        {
+          "id": "choice_2",
+          "text": "Visitor information and floor maps."
+        },
+        {
+          "id": "choice_3",
+          "text": "Laundry service prices."
+        },
+        {
+          "id": "choice_4",
+          "text": "Bus ticket discounts."
+        }
+      ],
+      "correctChoiceId": "choice_2",
+      "explanation": "관람안내 means visitor information. The floor maps help visitors understand the layout and plan where to go inside.",
+      "audioText": "관람"
+    },
+    {
+      "id": "sq_154",
+      "revision": 1,
+      "cardId": "verified_154",
+      "category": "stays",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_154",
+      "evidence": {
+        "text": "단체예약환영",
+        "region": [
+          0.75,
+          0.23,
+          0.24,
+          0.11
+        ],
+        "photoSha256": "a64e71a0088845f7261f05de1e26d947e7b5729c4fc923c29996257cf06ba448"
+      },
+      "prompt": "You are planning a meal for a group. What does this sign invite you to do?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "Arrive without checking because a table is guaranteed."
+        },
+        {
+          "id": "choice_2",
+          "text": "Expect a free meal for the whole group."
+        },
+        {
+          "id": "choice_3",
+          "text": "Contact the restaurant about a group reservation."
+        },
+        {
+          "id": "choice_4",
+          "text": "Order takeaway only."
+        }
+      ],
+      "correctChoiceId": "choice_3",
+      "explanation": "단체예약환영 means group reservations are welcome. Ask about availability and conditions. It does not guarantee a table or a discount.",
+      "audioText": "예약"
+    },
+    {
+      "id": "sq_132",
+      "revision": 1,
+      "cardId": "verified_132",
+      "category": "transport",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_132",
+      "evidence": {
+        "text": "나가는 곳",
+        "region": [
+          0.04,
+          0.16,
+          0.34,
+          0.2
+        ],
+        "photoSha256": "1168cfbcab5a7c853d0bad3b8b359e77eb575b892bb40b8928ff3992b0eb3cf7"
+      },
+      "prompt": "You want to leave the station. Which action matches the yellow sign?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "Follow the left arrow toward the way out."
+        },
+        {
+          "id": "choice_2",
+          "text": "Follow the right arrow toward the way out."
+        },
+        {
+          "id": "choice_3",
+          "text": "Stay on the platform to change trains."
+        },
+        {
+          "id": "choice_4",
+          "text": "Look for a ticket machine at this sign."
+        }
+      ],
+      "correctChoiceId": "choice_1",
+      "explanation": "나가는 곳 means way out. The arrow points left in this photo. Follow it to find the exit route.",
+      "audioText": "나가는 곳"
+    },
+    {
+      "id": "sq_188",
+      "revision": 1,
+      "cardId": "verified_188",
+      "category": "public",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_188",
+      "evidence": {
+        "text": "열차시각안내",
+        "region": [
+          0.1,
+          0.29,
+          0.35,
+          0.46
+        ],
+        "photoSha256": "95285b20083b6dfbce1abf9b3032eebfdd3917a1dee8d4967443ed530c3a6431"
+      },
+      "prompt": "You want to know when a train will arrive or leave. Which information should you read on this board?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "Parking hours."
+        },
+        {
+          "id": "choice_2",
+          "text": "Baggage size limits."
+        },
+        {
+          "id": "choice_3",
+          "text": "Ticket discount rules."
+        },
+        {
+          "id": "choice_4",
+          "text": "Train times."
+        }
+      ],
+      "correctChoiceId": "choice_4",
+      "explanation": "열차시각안내 means train-time information. The board provides train times. You do not need to read a specific departure time to answer this question.",
+      "audioText": "안내"
+    },
+    {
+      "id": "sq_217",
+      "revision": 1,
+      "cardId": "verified_217",
+      "category": "transport",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_217",
+      "evidence": {
+        "text": "3 / 갈아타는 곳",
+        "region": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "photoSha256": "a7a5d197599a8937bb109a2dc9e84bd015e2789b358d8e95cd6097f0866f107c"
+      },
+      "prompt": "You need to change to Line 3. Which action matches this sign?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "Leave the station and find a bus stop."
+        },
+        {
+          "id": "choice_2",
+          "text": "Follow the transfer arrow for Line 3."
+        },
+        {
+          "id": "choice_3",
+          "text": "Stay on the same train without changing."
+        },
+        {
+          "id": "choice_4",
+          "text": "Go to the ticket refund counter."
+        }
+      ],
+      "correctChoiceId": "choice_2",
+      "explanation": "갈아타는 곳 means transfer area. The number 3 identifies Line 3. Follow this sign when changing to that line.",
+      "audioText": "갈아타는 곳"
+    },
+    {
+      "id": "sq_224",
+      "revision": 1,
+      "cardId": "verified_224",
+      "category": "transport",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_224",
+      "evidence": {
+        "text": "타는 곳",
+        "region": [
+          0,
+          0.6,
+          1,
+          0.32
+        ],
+        "photoSha256": "dc8c260d70adfca747aad6ef4d15c5eb6de934b3b45920f0e86580129dced367"
+      },
+      "prompt": "You are ready to board a train. What area does this sign help you find?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "The lost-property office."
+        },
+        {
+          "id": "choice_2",
+          "text": "The street exit."
+        },
+        {
+          "id": "choice_3",
+          "text": "The train boarding area."
+        },
+        {
+          "id": "choice_4",
+          "text": "The ticket refund counter."
+        }
+      ],
+      "correctChoiceId": "choice_3",
+      "explanation": "타는 곳 identifies the place to board. At a station, it guides passengers toward the train boarding area. Check the destination signs before choosing a direction.",
+      "audioText": "타는 곳"
+    },
+    {
+      "id": "sq_227",
+      "revision": 1,
+      "cardId": "verified_227",
+      "category": "transport",
+      "access": "free",
+      "status": "published",
+      "scenarioGroupId": "situation_227",
+      "evidence": {
+        "text": "정비안내 / 계단을 이용하여 주시기 바랍니다",
+        "region": [
+          0.25,
+          0.57,
+          0.38,
+          0.29
+        ],
+        "photoSha256": "c727f12108cd58453198c21e67c26409316e60eca6fcd3d486f35aa32c7cf54e"
+      },
+      "prompt": "During the maintenance described in this notice, how are passengers asked to move between levels?",
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "Use the stairs."
+        },
+        {
+          "id": "choice_2",
+          "text": "Use the escalator as usual."
+        },
+        {
+          "id": "choice_3",
+          "text": "Wait on the escalator."
+        },
+        {
+          "id": "choice_4",
+          "text": "Ask staff to restart the escalator immediately."
+        }
+      ],
+      "correctChoiceId": "choice_1",
+      "explanation": "정비안내 is a maintenance notice. It asks passengers to use 계단, the stairs, during maintenance. This refers to the photographed notice, not the escalator’s current condition.",
+      "audioText": "에스컬레이터"
+    }
+  ]
+}

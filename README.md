@@ -14,3 +14,7 @@
 
 검증은 `koreanTest` 폴더에서 `npm test`로 실행합니다.
 로컬 미리보기는 `npm run preview` 후 `http://127.0.0.1:8765/`를 엽니다. 비밀 파일은 제공하지 않습니다.
+
+Situation Quiz는 홈에서 독립적으로 시작하는 무료 상황 이해 퀴즈입니다. 실제 사진 기반 26문항 전체에서 5·10문제를 무작위로 선택하며, 카테고리는 선택하지 않습니다. 선택지도 무작위로 배치하고 답변 즉시 영어 해설을 보여줍니다. 결과·오답 검토·다시 풀기·중단 후 이어하기를 지원하며 카드 학습 진도와 구매 상태는 변경하지 않습니다.
+
+퀴즈 원본은 `assets/quiz/situation-quiz.json`, 순수 출제·채점 로직은 `situation-quiz-core.mjs`, 화면·스타일은 `situation-quiz-ui.js`와 `situation-quiz.css`에서 관리합니다. 변경 후 `npm run quiz:embed`로 두 HTML을 갱신합니다. 현재 작업 브랜치에서는 퀴즈를 제공하며, develop 반영은 별도 병합 승인 후 진행합니다.
