@@ -1,58 +1,67 @@
-// Official SDK handles attribution headers: source=api-page; generated_by=codex.
-// Run: npm run audio:generate. Never put API keys into HTML or the audio manifest.
-import { TypecastClient } from '@neosapience/typecast-js';
+// Official SDK attribution remains source=api-page; generated_by=codex.
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import vm from 'node:vm';
-import { createHash } from 'node:crypto';
-const root=import.meta.dirname;
-const config=JSON.parse(await fs.readFile(path.join(root,'typecast.config.json'),'utf8'));
-if(!process.env.TYPECAST_API_KEY)throw Error('Set TYPECAST_API_KEY in the git-ignored .env file.');
-const client=new TypecastClient({apiKey:process.env.TYPECAST_API_KEY,source:config.source,generatedBy:config.generated_by});
-const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
-async function request(fn){
-  for(let attempt=0;;attempt++){
-    try{return await fn()}catch(e){
-      const status=e.statusCode;
-      if((status===429||status>=500)&&attempt<3){await wait(1500*2**attempt);continue}
-      const reasons={401:'API key is invalid.',402:'API credits are insufficient.',403:'Typecast denied synthesis. Check account restrictions in the API console or contact Typecast support.',404:'Voice or endpoint unavailable.',422:'Request validation failed.',429:'Rate limit reached; rerun later.'};
-      // Do not print the SDK error object: it could contain request/authentication data.
-      throw Error(reasons[status]||`Typecast request failed (${status||'network error'}).`);
+import { pathToFileURL } from 'node:url';
+import { TypecastClient } from '@neosapience/typecast-js';
+import { extractWords, SAMPLE_WORDS, validateConfig, cachedEntry, preflight, generateWords, safeError } from './typecast-audio.mjs';
+
+export function parseArgs(args) {
+  const options={ mode:'plan', approvedCredits:null, samplesReviewed:false, nonCommercial:false };
+  let modeChosen=false;
+  for (let i=0; i<args.length; i++) {
+    const arg=args[i];
+    if (['--plan','--check','--sample','--all'].includes(arg)) {
+      if (modeChosen) throw Error('실행 모드는 하나만 지정하세요.');
+      options.mode=arg.slice(2);modeChosen=true;
+    } else if (arg==='--approve-credits') {
+      const value=args[++i];
+      if (!/^[1-9]\d*$/.test(value || '') || !Number.isSafeInteger(Number(value))) throw Error('승인 크레딧은 양의 정수여야 합니다.');
+      options.approvedCredits=Number(value);
+    } else if (arg==='--samples-reviewed') options.samplesReviewed=true;
+    else if (arg==='--non-commercial') options.nonCommercial=true;
+    else throw Error('알 수 없는 실행 옵션입니다. --plan, --check, --sample, --all을 사용하세요.');
+  }
+  if (['sample','all'].includes(options.mode) && !options.approvedCredits) throw Error('생성 전에 사용자의 승인을 받고 --approve-credits <상한>을 지정하세요.');
+  if (options.mode==='all' && !options.samplesReviewed) throw Error('시험 음성의 발음·재생 검수 후 --samples-reviewed를 지정하세요.');
+  return options;
+}
+
+export async function main(args=process.argv.slice(2)) {
+  const options=parseArgs(args),root=import.meta.dirname;
+  const config=JSON.parse(await fs.readFile(path.join(root,'typecast.config.json'),'utf8'));
+  validateConfig(config);
+  const cards=JSON.parse(await fs.readFile(path.join(root,'assets/photos/cards.json'),'utf8'));
+  const words=extractWords(cards);
+  const manifest=JSON.parse(await fs.readFile(path.join(root,'assets/audio/manifest.json'),'utf8'));
+  const cached=await Promise.all(words.map(w=>cachedEntry(root,w,config,manifest.entries)));
+  const sample=words.filter(w=>SAMPLE_WORDS.includes(w.text));
+  if (options.mode==='plan') {
+    console.log(JSON.stringify({cards:cards.length,unique_words:words.length,total_characters:words.reduce((n,w)=>n+w.characters,0),
+      cached_words:cached.filter(Boolean).length,estimated_new_credits:words.reduce((n,w,i)=>n+(cached[i]?0:w.characters),0),
+      sample_words:sample.map(w=>w.text),sample_credits:sample.reduce((n,w)=>n+w.characters,0),
+      metering:'공식 요금표: 1자당 1크레딧. 재시도·재생성은 추가 사용 가능.',words},null,2));
+    return;
+  }
+  const apiKey=process.env.TYPECAST_API_KEY;
+  if (!apiKey?.trim() || /replace_with|your_api_key/i.test(apiKey)) throw Error('TYPECAST_API_KEY 환경변수를 설정하세요. 키를 HTML이나 Git에 넣지 마세요.');
+  const client=new TypecastClient({ apiKey, baseHost:'https://api.typecast.ai',source:config.source,generatedBy:config.generated_by });
+  // SDK에는 요청 timeout 옵션이 없어 전송 계층에만 제한을 추가한다. 키/응답 원문은 출력하지 않는다.
+  const originalFetch=globalThis.fetch;
+  globalThis.fetch=(url,init={})=>originalFetch(url,{...init,signal:AbortSignal.timeout(30000)});
+  try {
+    if (options.mode==='check') {
+      console.log(JSON.stringify(await preflight(client,config),null,2));
+      console.log('인증·음성 메타데이터 조회 성공. 실제 합성 가능 여부는 승인된 시험 생성으로 확인합니다.');
+      return;
     }
-  }
+    const result=await generateWords({root,config,words:options.mode==='sample'?sample:words,client,
+      approvedCredits:options.approvedCredits,commercial:options.mode==='all'&&!options.nonCommercial});
+    await import('./embed-audio-data.mjs');
+    await import('./build-mobile-preview.mjs');
+    console.log(JSON.stringify(result,null,2));
+  } finally { globalThis.fetch=originalFetch; }
 }
-const voices=await request(()=>client.getVoicesV3({model:config.model}));
-const matches=voices.filter(v=>Object.values(typeof v.voice_name==='object'?v.voice_name:{name:v.voice_name}).some(n=>typeof n==='string'&&n.trim()===config.voice_name));
-if(matches.length!==1)throw Error(`Expected exactly one API voice named ${config.voice_name}; found ${matches.length}. No other voice will be substituted. Confirm its API voice name/ID.`);
-const voice=matches[0];
-console.log('Verified voice:',config.voice_name,voice.voice_id);
-if(process.argv.includes('--check-voice'))process.exit(0);
-const html=await fs.readFile(path.join(root,'design.html'),'utf8');
-const literal=html.match(/const realGroups=(\[[\s\S]*?\n\]);/)[1];
-const groups=vm.runInNewContext(literal,Object.create(null),{timeout:1000});
-groups.push(...JSON.parse(await fs.readFile(path.join(root,'assets/photos/extra-cards.json'),'utf8')));
-const words=[...new Set(groups.flatMap(g=>g[3].split(';').map(w=>w.split('|')[0])))];
-const folder=path.join(root,'assets/audio');await fs.mkdir(folder,{recursive:true});
-const manifestFile=path.join(folder,'manifest.json');
-let previous=[];try{previous=JSON.parse(await fs.readFile(manifestFile,'utf8')).entries}catch(e){if(e.code!=='ENOENT')throw e}
-const entries=[];
-for(const [index,text] of words.entries()){
-  const signature=JSON.stringify({text,voice_id:voice.voice_id,...config});
-  const hash=createHash('sha256').update(signature).digest('hex');
-  const file=`assets/audio/${hash.slice(0,24)}.mp3`;
-  const cached=previous.find(e=>e.hash===hash&&e.file===file);
-  let exists=false;try{exists=(await fs.stat(path.join(root,file))).size>0}catch{}
-  if(!cached||!exists){
-    const audio=await request(()=>client.textToSpeech({text,voice_id:voice.voice_id,model:config.model,language:config.language,output:config.output,prompt:config.prompt}));
-    const bytes=Buffer.from(audio.audioData);
-    if(bytes.length<100||!(bytes.subarray(0,3).toString()==='ID3'||(bytes[0]===255&&(bytes[1]&224)===224)))throw Error('Response is not a valid MP3 header.');
-    await fs.writeFile(path.join(root,file),bytes);
-  }
-  entries.push({text,file,hash,voice_id:voice.voice_id,voice_name:config.voice_name,generated_at:cached?.generated_at||new Date().toISOString()});
-  // Checkpoint every completed word, so restarting does not rebill completed assets.
-  await fs.writeFile(manifestFile,JSON.stringify({...config,entries:[...entries,...previous.filter(e=>!entries.some(n=>n.hash===e.hash))]},null,2)+'\n');
-  console.log(`${index+1}/${words.length}: ${text}${cached&&exists?' (cached)':''}`);
+
+if (process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href) {
+  main().catch(error=>{console.error(error.statusCode || error.name==='TypeError' || error.name==='TimeoutError' ? safeError(error) : error.message);process.exitCode=1;});
 }
-await fs.writeFile(manifestFile,JSON.stringify({...config,entries},null,2)+'\n');
-await import('./embed-audio-data.mjs');
-await import('./build-mobile-preview.mjs');

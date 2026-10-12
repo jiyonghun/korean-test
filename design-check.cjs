@@ -182,7 +182,7 @@ t.run("handle('sessionLevel','high')");
 assert.equal(t.run('eligibleCards().length'), 0);
 assert.match(t.view(), /No signs match these choices/);
 // Missing recordings are explicit, not silently synthesized by another voice.
-t.run("handle('preview','verified_1');handle('listen')");
+t.run("delete audioByText['약국'];handle('preview','verified_1');handle('listen')");
 assert.equal(t.run('speaking'),false);
 assert.match(t.run("$('#feedback').innerHTML"),/Soye audio is not available/);
 t.run("handle('credits')");
@@ -230,7 +230,20 @@ assert.deepEqual(t.data("['low','medium','high'].map(l=>additionalGroups.slice(1
 const mobileHtml=fs.readFileSync(path.join(__dirname,'design-mobile.html'),'utf8');
 const mobilePhotos=JSON.parse(mobileHtml.match(/<script id="photo-data" type="application\/json">([\s\S]*?)<\/script>/)[1]);
 assert.equal(mobilePhotos.length,180);assert.equal(mobilePhotos.every(p=>p.data===p.file&&fs.existsSync(path.join(__dirname,p.file))),true);
-assert.ok(Buffer.byteLength(mobileHtml)<300000);
+// 음성은 오프라인 재생용으로 내장하므로 화면 자체의 크기와 별도로 검증한다.
+assert.ok(Buffer.byteLength(mobileHtml.replace(/<!-- AUDIO_DATA_START -->[\s\S]*?<!-- AUDIO_DATA_END -->/,''))<300000);
+const audioManifest=JSON.parse(fs.readFileSync(path.join(__dirname,'assets/audio/manifest.json'),'utf8'));
+for(const page of [html,mobileHtml]){
+  const bundle=JSON.parse(page.match(/<script id="audio-data" type="application\/json">([\s\S]*?)<\/script>/)[1]);
+  assert.equal(bundle.entries.length,audioManifest.entries.length);
+  for(const entry of bundle.entries){
+    const bytes=fs.readFileSync(path.join(__dirname,entry.file));
+    assert.equal(entry.data,'data:audio/mpeg;base64,'+bytes.toString('base64'));
+    assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),entry.sha256);
+    assert.ok(reviewed.some(c=>c.korean===entry.text));
+  }
+  assert.equal(bundle.coverage.ready_cards,reviewed.filter(c=>bundle.entries.some(e=>e.text===c.korean)).length);
+}
 t.run("handle('preview','verified_6')");
 const focusedBox=t.data('photoViewBox(currentCard(),true)');
 assert.equal(t.run('currentCard().signText'),'스타벅스커피');
@@ -361,6 +374,21 @@ t.run("handle('closeModal');handle('reset');handle('confirmReset')");assert.deep
 // A locked preview returns to the requested photograph only after confirmation.
 t.run("handle('preview','verified_249');handle('demoPurchase');handle('confirmDemoPurchase')");
 assert.equal(t.run('screen'),'preview');assert.equal(t.run('currentCard().id'),'verified_249');
+// 실제 내장 음성으로 모든 준비된 카드의 Listen 경로를 검사한다. Audio는 모의 객체다.
+const audioCheck=environment();
+audioCheck.run("modal=null;state.entitlement={mode:'demo',product:'full-library-v1',unlocked:true}");
+for(const card of reviewed.filter(c=>audioManifest.entries.some(e=>e.text===c.korean))){
+  audioCheck.run(`handle('preview',${JSON.stringify(card.id)});handle('listen')`);
+  assert.equal(audioCheck.run('speaking'),true,card.id+' Listen');
+  assert.equal(audioCheck.run('activeAudio.src'),audioCheck.run(`audioByText[${JSON.stringify(card.korean)}]`));
+  audioCheck.run('activeAudio.onended()');
+  assert.equal(audioCheck.run('speaking'),false);
+}
+if(audioManifest.status==='complete'){
+  assert.equal(audioManifest.entries.length,new Set(reviewed.map(c=>c.korean)).size);
+  assert.equal(audioManifest.coverage.ready_cards,reviewed.length);
+}
+console.log('PASS: every audio-ready card invokes its bundled MP3 through Listen (mocked Audio).');
 console.log('PASS: fixed free 50 / premium 130; filters, sessions, preview, historical reviews, resume, undo;');
 console.log('      demo confirmation, cancel, idempotence, failed persistence rollback, reload, reset, restore.');
 console.log('PASS: real photograph cards; onboarding; meaning; judgments; undo; resume; conflict;');
