@@ -10,4 +10,8 @@ html=html.includes('/* IMMERSIVE_START */')?html.replace(/\/\* IMMERSIVE_START \
 const view=js.slice(0,js.indexOf('function fitStudyPhoto()')).trim();const swipe=js.slice(js.indexOf('function fitStudyPhoto()')).trim();
 html=html.replace(/function photoStudyView\(\)[\s\S]*?(?=\nfunction studyView)/,()=>view);
 html=html.replace(/(?:function fitStudyPhoto\(\)[\s\S]*?)?function attachSwipe\(\)[\s\S]*?(?=\ndocument.addEventListener\('visibilitychange')/,()=>swipe);
+// New photo-card layout starts with the complete original photograph.
+html=html.replace('let photoFocus=true,sheetHidden=true;', 'let photoFocus=false,sheetHidden=true;').replace('stopAudio();photoFocus=true;sheetHidden=true;', 'stopAudio();photoFocus=false;sheetHidden=true;');
+html=html.replace("stopAudio();photoFocus=false;sheetHidden=true;", "stopAudio();photoFocus=false;sheetHidden=face!=='back';");
+html=html.replaceAll('The blue rectangle marks','The outlined rectangle marks').replaceAll('read the blue rectangle','read the marked word');
 await fs.writeFile('design.html',html);
