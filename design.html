@@ -94,16 +94,6 @@ body{background:#ecebea}.layout{gap:95px;padding-top:36px}.about{width:280px;pad
 </head>
 <body>
 <div class="layout">
-<aside class="about">
- <div class="wordmark"><span class="mark">한</span>sign korean<span style="color:#84a462">.</span></div>
- <h1>Read the city.<br>One sign<br>at a time.</h1>
- <p>Real signs. Real places.<br>Learn the Korean you'll actually see.</p>
- <span class="tag">INTERACTIVE DESIGN · MVP 1.0</span>
- <div class="note">Tap a card to discover its meaning.<br>Swipe left to practice, right if you know it.<br>Or use <span class="key">←</span> <span class="key">→</span> and <span class="key">Space</span> on your keyboard.</div>
- <div class="saved-pill"><span id="storage-icon"></span> Your progress stays in this browser.</div>
- <p class="note">한국에서 촬영된 실제 간판 사진을 사용합니다.<br>사진별 출처와 라이선스를 확인할 수 있습니다.<br>파란 사각형 안의 글자를 읽어보세요.<br>발음은 Typecast 소예 음성을 사용합니다.</p>
- <button class="editor-button" data-action="restartOnboarding">온보딩 다시 보기</button>
-</aside>
 <main class="shell" aria-label="Sign Korean mobile prototype">
  <div class="status" aria-hidden="true"><span id="clock">9:41</span><span class="system">▂▄▆<span>◉</span><svg viewBox="0 0 24 16"><rect x="1" y="2" width="19" height="12" rx="3" fill="none" stroke="currentColor"/><rect x="3" y="4" width="15" height="8" rx="1" fill="currentColor"/><path d="M22 6v4" stroke="currentColor" stroke-width="2"/></svg></span></div>
  <div id="view" class="view"></div><nav id="nav" class="nav" aria-label="Main navigation"></nav>
@@ -257,7 +247,7 @@ function render(){
  $('#view').innerHTML=(fns[screen]||homeView)();
  const tabs=['home','category','review','settings','privacy'].includes(screen);$('#nav').style.display=tabs?'flex':'none';
  $('#nav').innerHTML=tabs?[['home','book','Learn'],['review','review','Review'],['settings','settings','Settings']].map(([s,i,l])=>`<button data-action="${s}" class="${(s==='home'&&screen==='category')||(s==='settings'&&screen==='privacy')||s===screen?'active':''}" ${(s===screen)?'aria-current="page"':''}><span class="nav-icon">${icon(i)}</span>${l}</button>`).join(''):'';
- $('#storage-icon').innerHTML=icon('lock');renderOverlay();if(study)attachSwipe();
+ renderOverlay();if(study)attachSwipe();
 }
 function welcomeView(){return `<section class="welcome"><div class="wordmark"><span class="mark">한</span>sign korean.</div><div class="welcome-art">${town()}</div><span class="eyebrow">KOREAN, OUT IN THE WORLD</span><h1 style="margin-top:14px">Read signs.<br>Feel at home<br>in Korea.</h1><p class="sub">Already know a little Hangul? Discover what everyday signs mean, one swipe at a time.</p><div class="push"></div>${actionButton(`Get started ${icon('arrow')}`,'setup')}${actionButton('Skip setup','skip','text-btn')}<p class="prototype-note">No account. No pressure. Just a little Korean.</p></section>`}
 function interestsView(){return `${back(editing?'Edit interests':'Your interests',editing?'settings':'welcome')}<h1>Where will<br>Korean take you?</h1><p class="sub">Choose the signs you'd like to learn first.<br>You can change this anytime.</p><div style="margin:24px 0">${cats.map(c=>`<button class="option ${picks.includes(c.id)?'selected':''}" data-action="pick" data-id="${c.id}" aria-pressed="${picks.includes(c.id)}"><span class="cat-icon" style="background:${c.color}">${icon(c.icon)}</span><h3 style="font-size:14px">${esc(c.name)}</h3><span class="checkbox">${picks.includes(c.id)?'✓':''}</span></button>`).join('')}</div>${!picks.length?'<p class="tiny" style="margin-bottom:12px">Choose at least one category.</p>':''}${actionButton(editing?'Save interests':'Start learning','saveInterests','btn',picks.length?'':'disabled')}${!editing?actionButton('Skip — learn all signs','skip','text-btn'):''}`}
