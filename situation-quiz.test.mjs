@@ -2,22 +2,29 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
+import {execFileSync} from 'node:child_process';
 import {validateQuizContent,quizInitial,validateQuizState,createQuizSession,answerQuiz,nextQuizQuestion,quizResult,QUIZ_KEY,quizPool} from './situation-quiz-core.mjs';
 const data=JSON.parse(fs.readFileSync('assets/quiz/situation-quiz.json','utf8'));
 const cards=JSON.parse(fs.readFileSync('assets/photos/cards.json','utf8'));
 const photos=JSON.parse(fs.readFileSync('assets/photos/sources.json','utf8'));
 const rng=seed=>()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};
 const sessionWith=ids=>({contentVersion:data.contentVersion,questionIds:ids,choiceOrders:Object.fromEntries(ids.map(id=>[id,data.questions.find(q=>q.id===id).choices.map(c=>c.id)])),index:0,answers:{}});
-test('승인된 26사진의 4지선다·정답·무료·사진 해시·음성 참조를 확인한다',()=>{
- assert.equal(validateQuizContent(data),data);assert.equal(data.questions.length,26);
- assert.deepEqual(data.questions.map(q=>q.cardId),[1,8,20,109,128,28,117,121,32,101,134,147,150,167,2,107,127,160,216,135,154,132,188,217,224,227].map(n=>'verified_'+n));
+test('기존 26개와 신규 24개 사진의 4지선다·정답·무료·사진 해시·음성 참조를 확인한다',()=>{
+ assert.equal(validateQuizContent(data),data);assert.equal(data.questions.length,50);
+ assert.deepEqual(data.questions.map(q=>q.cardId),[1,8,20,109,128,28,117,121,32,101,134,147,150,167,2,107,127,160,216,135,154,132,188,217,224,227,12,23,24,29,30,31,34,35,36,102,108,118,142,151,156,182,193,199,208,213,234,244,248,207].map(n=>'verified_'+n));
  const audio=JSON.parse(fs.readFileSync('assets/audio/manifest.json'));
  for(const q of data.questions){assert.equal(q.access,'free');assert.equal(q.status,'published');const c=cards.find(c=>c.id===q.cardId);assert.equal(q.category,c.cat);assert.equal(q.audioText,c.korean);assert.equal(q.evidence.photoSha256,photos.find(p=>p.file===c.photo).sha256);assert.ok(fs.existsSync(c.photo));assert.ok(audio.entries.some(e=>e.text===q.audioText))}
+});
+test('추가 전 26문항과 진행 중 저장의 호환성을 유지한다',()=>{
+ const previous=JSON.parse(execFileSync('git',['show','f019ef7:assets/quiz/situation-quiz.json'],{encoding:'utf8'}));
+ assert.deepEqual(data.questions.slice(0,26),previous.questions);assert.equal(data.contentVersion,previous.contentVersion);
+ const oldSession=createQuizSession(previous,10,rng(73));
+ assert.deepEqual(validateQuizState({schemaVersion:1,count:10,session:oldSession},data).session,oldSession);
 });
 test('전체 풀에서 5·10문제를 중복 없이 뽑고 다른 세션의 재출제를 허용한다',()=>{
  const seen=new Set();
  for(let seed=1;seed<=100;seed++){for(const count of [5,10]){const s=createQuizSession(data,count,rng(seed));assert.equal(s.questionIds.length,count);assert.equal(new Set(s.questionIds).size,count);s.questionIds.forEach(id=>seen.add(id));assert.equal(validateQuizState({schemaVersion:1,count,session:s},data).session,s)}}
- assert.equal(seen.size,26);assert.throws(()=>createQuizSession(data,7));assert.throws(()=>createQuizSession({...data,questions:data.questions.slice(0,4)},5));
+ assert.equal(seen.size,50);assert.throws(()=>createQuizSession(data,7));assert.throws(()=>createQuizSession({...data,questions:data.questions.slice(0,4)},5));
  assert.deepEqual(createQuizSession(data,5,rng(42)),createQuizSession(data,5,rng(42)));
 });
 test('선택지 순서와 무관하게 ID로 채점하고 중복 답변·미답변 이동을 막는다',()=>{
@@ -39,7 +46,7 @@ test('저장 손상·버전 불일치·미래 답변·무효 선택지를 거부
  assert.deepEqual(validateQuizState(quizInitial(),data),quizInitial());
 });
 test('향후 premium·draft는 무료 출제 풀에서 제외한다',()=>{
- assert.equal(quizPool(data).length,26);const future=structuredClone(data);future.questions[0].access='premium';future.questions[1].status='draft';assert.equal(quizPool(future).length,24);
+ assert.equal(quizPool(data).length,50);const future=structuredClone(data);future.questions[0].access='premium';future.questions[1].status='draft';assert.equal(quizPool(future).length,48);
  const bad=structuredClone(data);bad.questions[0].correctChoiceId='unknown';assert.throws(()=>validateQuizContent(bad));
 });
 test('두 HTML의 퀴즈 내장이 원본 JSON·로직·화면·스타일과 일치한다',()=>{

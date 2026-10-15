@@ -1985,13 +1985,13 @@
     "photo": "assets/photos/photo-174.jpg",
     "location": "Busan, South Korea",
     "box": [
-      0.27654650888183213,
-      0.3793903806673333,
-      0.18147801464155666,
-      0.152363340391507
+      0.282,
+      0.388,
+      0.208,
+      0.128
     ],
     "signText": "국제금융센터 • 부산은행",
-    "reviewed_at": "2026-10-07",
+    "reviewed_at": "2026-10-15",
     "review_method": "Visual inspection of original photograph and boxed word"
   },
   {
@@ -3201,13 +3201,13 @@
     "photo": "assets/photos/photo-238.jpg",
     "location": "South Korea",
     "box": [
-      0.5647734375,
-      0.22516666666666663,
-      0.061664062500000005,
-      0.12675000000000003
+      0.579,
+      0.283,
+      0.057,
+      0.049
     ],
     "signText": "봉화산(서울의료원)",
-    "reviewed_at": "2026-10-07",
+    "reviewed_at": "2026-10-15",
     "review_method": "Visual inspection of original photograph and boxed word"
   },
   {
@@ -3220,13 +3220,13 @@
     "photo": "assets/photos/photo-239.jpg",
     "location": "South Korea",
     "box": [
-      0.010296652801407794,
-      0.281570764475938,
-      0.10221117994538509,
-      0.046905067233523945
+      0.016,
+      0.29,
+      0.108,
+      0.041
     ],
     "signText": "• • 고속버스터미널 (경부선,호남선,영동선)",
-    "reviewed_at": "2026-10-07",
+    "reviewed_at": "2026-10-15",
     "review_method": "Visual inspection of original photograph and boxed word"
   },
   {

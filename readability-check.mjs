@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 import assert from 'node:assert/strict';
-import {readablePhotoViewBox} from './readable-photo.mjs';
+import {readablePhotoViewBox,paddedPhotoBox,shouldFocusPhoto} from './readable-photo.mjs';
 const sources=JSON.parse(await fs.readFile('assets/photos/sources.json','utf8'));
 const cards=JSON.parse(await fs.readFile('assets/photos/cards.json','utf8'));
 let minimum=Infinity;
@@ -12,6 +12,10 @@ for(const row of cards){const c={...row,photo:sources.find(p=>p.file===row.photo
   const glyph=scale*Math.min(vertical?bw:bw/n,vertical?bh/n:bh);minimum=Math.min(minimum,glyph);
   assert.ok(glyph>=28,`${c.id}: glyph too small (${glyph.toFixed(1)}px)`);
   assert.ok(left<=x*W&&top<=y*H&&left+cw>=(x+w)*W-.001&&top+ch>=(y+h)*H-.001,`${c.id}: clipped target`);
+  const [px,py,pw,ph]=paddedPhotoBox(c);
+  assert.ok(px<=x&&py<=y&&px+pw>=x+w-.000001&&py+ph>=y+h-.000001,`${c.id}: padded box lost original letters`);
+  assert.ok(left<=px*W+.001&&top<=py*H+.001&&left+cw>=(px+pw)*W-.001&&top+ch>=(py+ph)*H-.001,`${c.id}: clipped expanded box`);
+  assert.equal(typeof shouldFocusPhoto(c,{width,height}),'boolean');
   assert.ok(left>=0&&top>=0&&left+cw<=W+.001&&top+ch<=H+.001,`${c.id}: outside source`);
  }
 }

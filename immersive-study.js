@@ -12,7 +12,10 @@ function fitStudyPhoto(){
  const sheet=$('#info-sheet');if(!sheet)return;
  $('#view').style.setProperty('--sheet-size',sheet.offsetHeight+'px');
  const svg=$('#flashcard .annotated-photo'),c=currentCard();
- if(svg&&c)svg.setAttribute('viewBox',photoViewBox(c,photoFocus,{width:svg.clientWidth||360,height:svg.clientHeight||520}).join(' '));
+ if(svg&&c){const viewport={width:svg.clientWidth||360,height:svg.clientHeight||520};
+  if(autoPhotoFocus&&!photoFocus&&shouldFocusPhoto(c,viewport)){photoFocus=true;render();return}
+  svg.setAttribute('viewBox',photoViewBox(c,photoFocus,viewport).join(' '));
+ }
 }
 function attachSwipe(){
  const el=$('#flashcard'),sheet=$('#info-sheet');if(!el||!sheet)return;

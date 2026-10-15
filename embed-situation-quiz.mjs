@@ -4,7 +4,7 @@ import {validateQuizContent} from './situation-quiz-core.mjs';
 const data=validateQuizContent(JSON.parse(await fs.readFile('assets/quiz/situation-quiz.json','utf8')));
 const cards=JSON.parse(await fs.readFile('assets/photos/cards.json','utf8'));
 const photos=JSON.parse(await fs.readFile('assets/photos/sources.json','utf8'));
-if(data.questions.length!==26||data.questions.some(q=>q.access!=='free'||q.status!=='published'))throw Error('Expected 26 free published questions.');
+if(data.questions.length!==50||data.questions.some(q=>q.access!=='free'||q.status!=='published'))throw Error('Expected 50 free published questions.');
 for(const q of data.questions){const c=cards.find(c=>c.id===q.cardId),p=c&&photos.find(p=>p.file===c.photo);if(!p||p.sha256!==q.evidence.photoSha256||q.category!==c.cat||q.audioText!==c.korean)throw Error('Quiz photo/card reference changed: '+q.id)}
 let html=await fs.readFile('design.html','utf8');
 function block(pattern,value,anchor){if(pattern.test(html))html=html.replace(pattern,()=>value);else{if(!html.includes(anchor))throw Error('Missing integration anchor.');html=html.replace(anchor,()=>value+'\n'+anchor)}}
@@ -20,4 +20,4 @@ if(!html.includes('situationQuiz:situationQuizView'))html=html.replace('const fn
 if(!html.includes("if(screen==='situationQuiz')$('#view').className="))html=html.replace("if(screen==='sessionSetup')$('#view').className='view session-config';",()=>"if(screen==='sessionSetup')$('#view').className='view session-config';\n if(screen==='situationQuiz')$('#view').className='view situation-quiz';");
 if(!html.includes("case 'situationQuiz':"))html=html.replace("case 'unlock':",()=>"case 'situationQuiz':openSituationQuiz();break;\ncase 'unlock':");
 await fs.writeFile('design.html',html);
-console.log('Situation Quiz: 26 free questions embedded. No API calls.');
+console.log('Situation Quiz: 50 free questions embedded. No API calls.');

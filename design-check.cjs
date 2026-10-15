@@ -248,7 +248,9 @@ t.run("handle('preview','verified_6')");
 const focusedBox=t.data('photoViewBox(currentCard(),true)');
 assert.equal(t.run('currentCard().signText'),'스타벅스커피');
 assert.match(t.view(),/data-target="커피"/);
-assert.equal(t.run('photoFocus'),false);
+assert.equal(t.run('photoFocus'),true); // Small coffee lettering automatically opens in readable focus.
+t.run("handle('photoMode')");
+assert.equal(t.run('photoFocus'),false); // Explicit whole-photo choice stays available.
 assert.notDeepEqual(t.data('photoViewBox(currentCard(),photoFocus)'),focusedBox);
 assert.match(t.view(),/Focus on word/);
 assert.match(t.view(),/data-target="커피"/);
