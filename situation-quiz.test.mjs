@@ -63,9 +63,9 @@ function browserModel(store=new Map()){
 }
 const learningStore=()=>new Map([['sign-korean-design-v1',JSON.stringify({onboard:true,interests:['shopping'],roman:false,progress:{verified_1:{status:'learned',streak:2,known:3,practice:1}},session:{ids:['verified_1'],index:0,actions:[],source:'home',status:'active',face:'front'},hints:[],lastResult:null,entitlement:null})]]);
 test('홈 독립 진입과 모든 퀴즈 사진 접근이 기존 권한·학습 저장을 바꾸지 않는다',()=>{
- const env=browserModel(learningStore()),before=env.store.get('sign-korean-design-v1'),state=env.json('state');assert.match(env.run("$('#view').innerHTML"),/Situation Quiz/);env.run("handle('situationQuiz')");assert.equal(env.run('screen'),'situationQuiz');assert.doesNotMatch(env.run('situationQuizView()'),/data-quiz-action="category"/);assert.equal(env.run("canAccess('verified_147')"),false);
+ const env=browserModel(learningStore()),before=env.store.get('sign-korean-design-v1'),state=env.json('state');assert.match(env.run("$('#view').innerHTML"),/Situation Quiz/);env.run("handle('situationQuiz')");assert.equal(env.run('screen'),'situationQuiz');assert.doesNotMatch(env.run('situationQuizView()'),/data-quiz-action="category"/);assert.equal(env.run("canAccess('verified_147')"),true);
  for(const q of data.questions){assert.match(env.run(`quizPhoto(quizData.questions.find(q=>q.id===${JSON.stringify(q.id)}))`),/<image /)}
- env.run("handleQuiz('count','10');handleQuiz('start')");assert.equal(env.run('quizState.session.questionIds.length'),10);assert.deepEqual(env.json('state'),state);assert.equal(env.store.get('sign-korean-design-v1'),before);assert.equal(env.run("canAccess('verified_147')"),false);
+ env.run("handleQuiz('count','10');handleQuiz('start')");assert.equal(env.run('quizState.session.questionIds.length'),10);assert.deepEqual(env.json('state'),state);assert.equal(env.store.get('sign-korean-design-v1'),before);assert.equal(env.run("canAccess('verified_147')"),true);
 });
 test('즉시 해설·답변 잠금·오답 검토·결과·재도전을 실제 앱 함수로 검사한다',()=>{
  const env=browserModel(learningStore());env.run("handle('situationQuiz');handleQuiz('start')");

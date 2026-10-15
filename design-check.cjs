@@ -303,79 +303,56 @@ t.run("state.session.ids=['real_1_0'];save()");
 t=environment();
 assert.equal(t.run('state.session'),null);
 assert.doesNotMatch(html, /<script[^>]+src=|<link[^>]+href=|<img[^>]+src="https?:/);
-// Free membership is fixed across filters, new sessions, progress resets and reloads.
+// First release: every valid card is free, independently of historical purchases.
 stored.clear();t=environment();
-assert.equal(t.run('hasFullLibrary()'),false);
-assert.equal(t.run('FREE_CARD_IDS.length'),50);
-assert.equal(t.run('freeIds.size'),50);
-assert.equal(t.run('accessibleCards().length'),50);
-assert.equal(t.run('FREE_CARD_IDS.every(canAccess)'),true);
-assert.equal(t.run('cats.every(cat=>accessibleCards().some(c=>c.cat===cat.id))'),true);
-assert.deepEqual(t.data("['low','medium','high'].map(l=>accessibleCards().filter(c=>c.level===l).length)"),[18,17,15]);
-t.run("handle('skip')");assert.match(t.view(),/50 signs, yours to learn/);
-assert.match(t.view(),/50 available \/ 180/);
-const originalFree=t.data('accessibleCards().map(c=>c.id)');
-const lockedIds=t.data('cards.filter(c=>!canAccess(c.id)).map(c=>c.id)');
-assert.equal(lockedIds.length,130);
-assert.doesNotMatch(t.run("cardList([byId['verified_200']])"),/<img|data:image|photo-200|도장/);
-assert.match(t.run("cardList([byId['verified_200']])"),/Locked/);
+assert.equal(t.run('accessibleCards().length'),180);
+assert.equal(t.run("canAccess('missing-card')"),false);
+t.run("handle('skip')");assert.match(t.view(),/180 signs, free to learn/);
+assert.doesNotMatch(t.view(),/\$0\.99|locked|data-action="unlock"/i);
+const allFree=t.data('accessibleCards().map(c=>c.id)');
+for(const cat of t.data('cats.map(c=>c.id)')){
+ t.run(`handle('category','${cat}')`);
+ assert.match(t.view(),/All free/);assert.doesNotMatch(t.view(),/locked|unlock|\$0\.99/i);
+}
+for(const id of allFree){
+ t.run(`handle('preview','${id}')`);
+ assert.equal(t.run('currentCard().id'),id);assert.equal(t.run('modal'),null);
+}
 for(const level of ['low','medium','high'])for(const count of [10,20,30]){
-  t.run(`state.session=null;openSessionSetup('learn',cats.map(c=>c.id));sessionDraft.level='${level}';sessionDraft.count=${count};handle('launchSession')`);
-  assert.equal(t.run('state.session.ids.every(canAccess)'),true);
-  assert.equal(t.run('state.session.ids.length'),Math.min(count,originalFree.filter(id=>t.run(`byId['${id}'].level==='${level}'`)).length));
+ t.run(`state.session=null;preview=null;openSessionSetup('learn',cats.map(c=>c.id));sessionDraft.level='${level}';sessionDraft.count=${count}`);
+ assert.doesNotMatch(t.view(),/unlock|\$0\.99|50 fixed/i);
+ const available=t.run('eligibleCards().length');t.run("handle('launchSession')");
+ assert.equal(t.run('state.session.ids.length'),Math.min(count,available));assert.equal(t.run('new Set(state.session.ids).size'),Math.min(count,available));
 }
-t.run("state.session=null;preview=null;go('home')");
-for(const id of lockedIds){
-  const before=t.data('state');t.run(`handle('preview','${id}')`);
-  assert.equal(t.run('modal'),'upgrade');assert.equal(t.run('screen'),'home');
-  assert.deepEqual(t.data('state'),before);assert.equal(t.run('preview'),null);
-  assert.match(t.run("$('#overlay').innerHTML"),/\$0\.99/);
-  assert.match(t.run("$('#overlay').innerHTML"),/No charge/);
-  t.run("handle('closeModal')");
+// Paid-era progress and sessions are usable without any new entitlement or purchase.
+t.run("state.progress.verified_200={status:'practice',streak:0,known:0,practice:1,date:today(),last:1};state.session={ids:['verified_200'],index:0,face:'front',actions:[],undo:false,name:'Old session',source:'home'};save()");
+const legacy=t.data('state');t=environment();
+assert.deepEqual(t.data('state'),legacy);assert.equal(t.run('dueCards().some(c=>c.id===\"verified_200\")'),true);
+t.run("handle('continue')");assert.equal(t.run('currentCard().id'),'verified_200');assert.equal(t.run('modal'),null);
+t.run("judge('known')");t.flush();assert.equal(t.run('state.session.index'),1);t.run('undo()');
+assert.equal(t.run('state.session.index'),0);assert.equal(t.run("progress('verified_200').status"),'practice');
+t.run("state.session=null;openSessionSetup('repeat',cats.map(c=>c.id),'home',['verified_200']);sessionDraft.level=byId.verified_200.level");
+assert.equal(t.run('eligibleCards().length'),1);
+// Removed purchase actions cannot grant access, write state, or open payment dialogs.
+t.run("preview=null;go('settings')");assert.match(t.view(),/All signs are free/);
+assert.doesNotMatch(t.view(),/Restore purchase|unlock|\$0\.99/i);
+assert.doesNotMatch(t.run('privacyView()'),/Demo purchases|\$0\.99|receipt/i);
+const beforeRemovedActions=t.data('state');
+for(const action of ['unlock','demoPurchase','confirmDemoPurchase','restorePurchase','backToOffer']){
+ t.run(`handle('${action}')`);assert.equal(t.run('modal'),null);assert.deepEqual(t.data('state'),beforeRemovedActions);
 }
-t.run("startSession(['verified_200'],'Locked only')");assert.equal(t.run('state.session'),null);assert.equal(t.run('modal'),'upgrade');
-t.run("handle('closeModal');startSession(['verified_200','verified_1'],'Mixed request')");
-assert.deepEqual(t.data('state.session.ids'),['verified_1']);
-// Historical paid progress stays saved, but cannot enter free reviews or repeat decks.
-t.run("state.progress.verified_200={status:'practice',streak:0,known:0,practice:1,date:today(),last:1};state.session=null;openSessionSetup('repeat',cats.map(c=>c.id),'home',['verified_200']);sessionDraft.level='medium'");
-assert.equal(t.run('dueCards().length'),0);assert.equal(t.run('eligibleCards().length'),0);
-assert.equal(t.run("progress('verified_200').practice"),1);
-// Old unrestricted sessions must not render, judge, enlarge or undo a paid question.
-t.run("state.session={ids:['verified_200'],index:0,face:'front',actions:[],undo:false,name:'Old session',source:'home'};preview=null;go('home');handle('continue')");
-assert.equal(t.run('screen'),'home');assert.equal(t.run('modal'),'upgrade');assert.equal(t.run('currentCard()'),null);
-const legacy=t.data('state');t.run("judge('known');handle('zoom');handle('flip');handle('listen')");assert.deepEqual(t.data('state'),legacy);
-assert.doesNotMatch(t.view(),/photo-stage/);
-t.run("handle('closeModal');state.session.index=1;state.session.undo=true;state.session.actions=[{id:'verified_200',j:'practice',before:{status:'new'},face:'front'}];undo()");
-assert.equal(t.run('state.session.index'),1);assert.equal(t.run('state.session.actions.length'),1);assert.equal(t.run('modal'),'upgrade');
-// Cancellation and storage failures do not unlock or destroy learning progress.
-t.run("handle('closeModal');go('home');handle('unlock');handle('demoPurchase')");
-assert.equal(t.run('modal'),'confirmPurchase');const beforePurchase=t.data('state');
-t.run("handle('closeModal')");assert.equal(t.run('hasFullLibrary()'),false);assert.deepEqual(t.data('state'),beforePurchase);
-t.run("handle('confirmDemoPurchase')");assert.equal(t.run('hasFullLibrary()'),false); // no confirmation, no unlock
-t.run("handle('unlock');handle('demoPurchase')");failStorage=true;t.run("handle('confirmDemoPurchase')");
-assert.deepEqual(t.data('state'),beforePurchase);assert.equal(t.run('modal'),'confirmPurchase');failStorage=false;
-t.run("handle('confirmDemoPurchase')");assert.equal(t.run('hasFullLibrary()'),true);assert.equal(t.run('accessibleCards().length'),180);
-assert.deepEqual(t.data('state.progress'),beforePurchase.progress);assert.deepEqual(t.data('state.session'),beforePurchase.session);
-assert.equal(t.run('dueCards().length'),1);
-const purchasedState=t.data('state');t.run("handle('confirmDemoPurchase')");assert.deepEqual(t.data('state'),purchasedState);
-t=environment();assert.equal(t.run('hasFullLibrary()'),true);assert.equal(t.run('accessibleCards().length'),180);
-t.run("handle('preview','verified_200')");assert.equal(t.run('screen'),'preview');assert.equal(t.run('currentCard().id'),'verified_200');assert.match(t.view(),/photo-stage/);
-for(const level of ['low','medium','high'])for(const count of [10,20,30]){
- t.run(`state.session=null;preview=null;openSessionSetup('learn',cats.map(c=>c.id));sessionDraft.level='${level}';sessionDraft.count=${count};handle('launchSession')`);
- assert.equal(t.run('state.session.ids.length'),count);assert.equal(t.run('new Set(state.session.ids).size'),count);
-}
-t.run("handle('settings');handle('reset');handle('confirmReset')");assert.equal(t.run('hasFullLibrary()'),true);assert.equal(t.run('Object.keys(state.progress).length'),0);
-t.run("handle('restorePurchase')");assert.match(t.run("$('#overlay').innerHTML"),/already saved/);assert.equal(t.run('hasFullLibrary()'),true);
-// Clearing local demo data is not a real cross-device purchase restoration.
-stored.clear();t=environment();t.run("handle('skip');handle('restorePurchase')");
-assert.equal(t.run('hasFullLibrary()'),false);assert.match(t.run("$('#overlay').innerHTML"),/No demo purchase/);
-t.run("handle('closeModal');handle('reset');handle('confirmReset')");assert.deepEqual(t.data('accessibleCards().map(c=>c.id)'),originalFree);
-// A locked preview returns to the requested photograph only after confirmation.
-t.run("handle('preview','verified_249');handle('demoPurchase');handle('confirmDemoPurchase')");
-assert.equal(t.run('screen'),'preview');assert.equal(t.run('currentCard().id'),'verified_249');
+// Historical demo data is preserved as inert history, never a requirement for access.
+t.run("state.entitlement={product:'full-library-v1',mode:'demo',unlocked:true,unlockedAt:'2026-10-12T00:00:00.000Z'};save()");
+const historical=t.data('state');t=environment();assert.deepEqual(t.data('state'),historical);
+assert.deepEqual(t.data('accessibleCards().map(c=>c.id)'),allFree);
+t.run("handle('settings');handle('reset')");failStorage=true;t.run("handle('confirmReset')");assert.deepEqual(t.data('state'),historical);
+failStorage=false;t.run("handle('confirmReset')");assert.equal(t.run('Object.keys(state.progress).length'),0);
+assert.deepEqual(t.data('state.entitlement'),historical.entitlement);assert.deepEqual(t.data('accessibleCards().map(c=>c.id)'),allFree);
+stored.clear();t=environment();assert.equal(t.run('state.entitlement'),null);assert.equal(t.run('accessibleCards().length'),180);
+for(const page of [html,mobileHtml])assert.doesNotMatch(page,/\$0\.99|function confirmDemoPurchase|function purchaseOverlay|data-action="unlock"/);
 // 실제 내장 음성으로 모든 준비된 카드의 Listen 경로를 검사한다. Audio는 모의 객체다.
 const audioCheck=environment();
-audioCheck.run("modal=null;state.entitlement={mode:'demo',product:'full-library-v1',unlocked:true}");
+
 for(const card of reviewed.filter(c=>audioManifest.entries.some(e=>e.text===c.korean))){
   audioCheck.run(`handle('preview',${JSON.stringify(card.id)});handle('listen')`);
   assert.equal(audioCheck.run('speaking'),true,card.id+' Listen');
@@ -388,8 +365,8 @@ if(audioManifest.status==='complete'){
   assert.equal(audioManifest.coverage.ready_cards,reviewed.length);
 }
 console.log('PASS: every audio-ready card invokes its bundled MP3 through Listen (mocked Audio).');
-console.log('PASS: fixed free 50 / premium 130; filters, sessions, preview, historical reviews, resume, undo;');
-console.log('      demo confirmation, cancel, idempotence, failed persistence rollback, reload, reset, restore.');
+console.log('PASS: all 180 cards free; filters, sessions, all previews, historical reviews, resume, undo;');
+console.log('      removed purchase actions, legacy record preservation, failed persistence rollback, reload and reset.');
 console.log('PASS: real photograph cards; onboarding; meaning; judgments; undo; resume; conflict;');
 console.log('      save failure rollback; results; repeat; 1/3/7-day review; preview; reset.');
 console.log('PASS: images embedded; no external library, font or image dependencies.');
