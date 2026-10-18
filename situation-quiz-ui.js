@@ -4,7 +4,7 @@ let quizState=quizInitial(),quizLoadError='',quizError='',quizMode='setup',quizC
 try{const raw=localStorage.getItem(QUIZ_KEY);if(raw)quizState=validateQuizState(JSON.parse(raw),quizData)}catch(e){quizLoadError='Your saved quiz could not be resumed. Start a new quiz to continue.'}
 quizCount=quizState.count;
 function quizHomeCard(){const s=quizState.session,active=s&&s.index<s.questionIds.length;return `<section class="sq-home"><span class="eyebrow">EVERYDAY SITUATIONS</span><h2>Situation Quiz</h2><p>Understand signs in everyday situations.</p><button class="btn" data-action="situationQuiz">${active?'Continue quiz · '+quizResult(s,quizData).answered+'/'+s.questionIds.length+' answered':'Start a quiz'}</button><span class="tiny">${quizPool(quizData).length} questions · Free · Choose 5 or 10</span></section>`}
-function stopQuizAudio(){if(quizAudio){quizAudio.pause();quizAudio.currentTime=0;quizAudio=null;const status=$('#quiz-audio-status');if(status)status.textContent='Word pronunciation · AI-generated Typecast Soye · Non-commercial test audio'}}
+function stopQuizAudio(){if(quizAudio){quizAudio.pause();quizAudio.currentTime=0;quizAudio=null;const status=$('#quiz-audio-status');if(status)status.textContent=uiText('Word pronunciation · AI-generated Typecast Soye · Non-commercial test audio')}}
 function openSituationQuiz(){quizMode='setup';quizError='';quizConfirmNew=false;quizCount=quizState.count;go('situationQuiz')}
 function quizSave(next){try{localStorage.setItem(QUIZ_KEY,JSON.stringify(next));quizState=next;quizError='';quizLoadError='';return true}catch(e){quizError='Could not save this quiz. Your previous progress is unchanged. Check browser storage and try again.';return false}}
 function quizButton(text,action,extra=''){return `<button class="sq-button" data-quiz-action="${action}" ${extra}>${esc(text)}</button>`}
@@ -28,7 +28,7 @@ function situationQuizView(){
   const result=quizResult(s,quizData);
   body=`<h1 id="quiz-heading" tabindex="-1">Quiz results</h1><p class="sq-score">${result.correct} correct out of ${result.total}</p><p>Your quiz answers are separate from your card learning progress.</p><h2>Review missed questions</h2>${result.wrong.length?result.wrong.map(id=>{const q=quizData.questions.find(q=>q.id===id),a=s.answers[id],c=byId[q.cardId];return `<details class="sq-missed"><summary>${esc(q.prompt)}</summary><img src="${esc(signImage(c))}" alt="Sign text: ${esc(q.evidence.text)}" loading="lazy"><p><strong>Your answer:</strong> ${esc(q.choices.find(c=>c.id===a.selectedChoiceId).text)}</p><p><strong>Correct answer:</strong> ${esc(q.choices.find(c=>c.id===q.correctChoiceId).text)}</p><p>${esc(q.explanation)}</p></details>`}).join(''):'<p>No missed questions. You answered every question correctly.</p>'}${quizButton('Try again','retry')}${quizButton('Choose quiz length','setup')}${quizButton('Back to home','home')}`;
  }
- return `<section class="sq"><div class="sq-top">${quizButton('Back to home','home')}<span class="tiny">SITUATION QUIZ</span></div>${quizError?`<p class="sq-error" role="alert">${esc(quizError)}</p>`:''}${quizLoadError?`<p class="sq-error" role="alert">${esc(quizLoadError)}</p>`:''}${body}</section>`;
+ return `<section class="sq"><div class="sq-top">${quizButton('Back to home','home')}<span class="tiny">SITUATION QUIZ</span>${languageToggle()}</div>${quizError?`<p class="sq-error" role="alert">${esc(quizError)}</p>`:''}${quizLoadError?`<p class="sq-error" role="alert">${esc(quizLoadError)}</p>`:''}${body}</section>`;
 }
 function startSituationQuiz(){
  try{const session=createQuizSession(quizData,quizCount);if(quizSave({schemaVersion:1,count:quizCount,session})){quizConfirmNew=false;quizMode='run';quizWhole=quizEnlarged=false}}catch(e){quizError=e.message}
@@ -56,9 +56,9 @@ function handleQuiz(action,value,questionId){
   if(quizMode!=='run'||!s)return;const q=quizData.questions.find(q=>q.id===s.questionIds[s.index]);if(!q||!s.answers[q.id]||!audioByText[q.audioText])return;
   if(quizAudio){stopQuizAudio();return}
   const audio=new Audio(audioByText[q.audioText]);quizAudio=audio;
-  const status=$('#quiz-audio-status');if(status)status.textContent='Playing word pronunciation…';
-  const done=()=>{if(quizAudio!==audio)return;quizAudio=null;if(status)status.textContent='Word pronunciation · AI-generated Typecast Soye · Non-commercial test audio'};
-  const failed=()=>{if(quizAudio!==audio)return;done();if(status)status.textContent='Could not play audio. Tap Listen to try again.'};
+  const status=$('#quiz-audio-status');if(status)status.textContent=uiText('Playing word pronunciation…');
+  const done=()=>{if(quizAudio!==audio)return;quizAudio=null;if(status)status.textContent=uiText('Word pronunciation · AI-generated Typecast Soye · Non-commercial test audio')};
+  const failed=()=>{if(quizAudio!==audio)return;done();if(status)status.textContent=uiText('Could not play audio. Tap Listen to try again.')};
   audio.onended=done;audio.onerror=failed;audio.play().catch(failed);return;
  }
  }

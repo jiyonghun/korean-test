@@ -23,7 +23,7 @@ function environment() {
     setTimeout(fn) { const id = ++timerId; timers.set(id, fn); return id; },
     clearTimeout(id) { timers.delete(id); },
     document: { hidden: false, addEventListener() {}, querySelector(s) {
-      if (!nodes.has(s)) {const el=element();if(['#photo-data','#audio-data','#extra-card-data','#situation-quiz-data'].includes(s))el.textContent=html.match(new RegExp('<script id="'+s.slice(1)+'" type="application/json">([\\s\\S]*?)<\\/script>'))[1];nodes.set(s,el);} return nodes.get(s);
+      if (!nodes.has(s)) {const el=element();if(['#photo-data','#audio-data','#extra-card-data','#situation-quiz-data','#i18n-data'].includes(s))el.textContent=html.match(new RegExp('<script id="'+s.slice(1)+'" type="application/json">([\\s\\S]*?)<\\/script>'))[1];nodes.set(s,el);} return nodes.get(s);
     } },
     window: { addEventListener() {} },
     localStorage: { getItem: key => stored.get(key) || null, setItem(key, value) {
@@ -231,7 +231,7 @@ const mobileHtml=fs.readFileSync(path.join(__dirname,'design-mobile.html'),'utf8
 const mobilePhotos=JSON.parse(mobileHtml.match(/<script id="photo-data" type="application\/json">([\s\S]*?)<\/script>/)[1]);
 assert.equal(mobilePhotos.length,180);assert.equal(mobilePhotos.every(p=>p.data===p.file&&fs.existsSync(path.join(__dirname,p.file))),true);
 // 음성은 오프라인 재생용으로 내장하므로 화면 자체의 크기와 별도로 검증한다.
-assert.ok(Buffer.byteLength(mobileHtml.replace(/<!-- AUDIO_DATA_START -->[\s\S]*?<!-- AUDIO_DATA_END -->/,'').replace(/<!-- SITUATION_QUIZ_DATA_START -->[\s\S]*?<!-- SITUATION_QUIZ_DATA_END -->/,'').replace(/\/\/ SITUATION_QUIZ_JS_START[\s\S]*?\/\/ SITUATION_QUIZ_JS_END/,'').replace(/\/\* SITUATION_QUIZ_CSS_START \*\/[\s\S]*?\/\* SITUATION_QUIZ_CSS_END \*\//,''))<300000);
+assert.ok(Buffer.byteLength(mobileHtml.replace(/<!-- I18N_DATA_START -->[\s\S]*?<!-- I18N_DATA_END -->/,'').replace(/\/\/ I18N_JS_START[\s\S]*?\/\/ I18N_JS_END/,'').replace(/\/\* I18N_CSS_START \*\/[\s\S]*?\/\* I18N_CSS_END \*\//,'').replace(/<!-- AUDIO_DATA_START -->[\s\S]*?<!-- AUDIO_DATA_END -->/,'').replace(/<!-- SITUATION_QUIZ_DATA_START -->[\s\S]*?<!-- SITUATION_QUIZ_DATA_END -->/,'').replace(/\/\/ SITUATION_QUIZ_JS_START[\s\S]*?\/\/ SITUATION_QUIZ_JS_END/,'').replace(/\/\* SITUATION_QUIZ_CSS_START \*\/[\s\S]*?\/\* SITUATION_QUIZ_CSS_END \*\//,''))<300000);
 const audioManifest=JSON.parse(fs.readFileSync(path.join(__dirname,'assets/audio/manifest.json'),'utf8'));
 for(const page of [html,mobileHtml]){
   const bundle=JSON.parse(page.match(/<script id="audio-data" type="application\/json">([\s\S]*?)<\/script>/)[1]);
