@@ -13,3 +13,11 @@
 ## TDD·커밋 후 리뷰 기록
 
 각 구현 묶음에 Red/Green/회귀 결과, 커밋 후 발견한 결함과 수정 커밋을 추가한다.
+
+## Phase 2·5·6 — 빌드 기반과 순수 규칙의 첫 묶음
+
+- Red: `/private/tmp/sign-android-red.log`에서 구현 전 LearningSession/Rules 부재로 테스트 컴파일 실패 확인.
+- Green: 학습·복습·Undo·퀴즈 순수 규칙 추가 후 `:core:test` 7개 테스트 통과. 100개 고정 시드의 퀴즈 무중복·ID 채점 검사 포함.
+- 공식 Gradle 8.13 wrapper, JDK21·AGP8.13.2·Kotlin2.2.21을 고정했다. Android SDK36은 기존 설치를 사용한다.
+- 아직 app/adapters 구현·APK·기기검증·각 Phase 전체 인수는 미완료다. 이 커밋은 기반과 코어의 첫 검증 단위다.
+- Phase 1 커밋 후 문서 리뷰: 입력 해시·44개 기능 수·과거 규칙과 현재 규칙의 구분 확인, 명백한 동작 버그 없음. 기존 웹 테스트 40개 통과.
