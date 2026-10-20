@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-10-20",
+  "baselineCommit": "1ace749",
+  "sha256": {
+    "design.html": "4882e6915cfd8000f69419a5c9d4d80ae6f1092bcc67597734691ac58eba25d5",
+    "PRD_SRS.md": "9b0512f75c4b2ac3f71c2e7365e999b209f56164d47b5280cd10c437aa750f99",
+    "ANDROID_IMPLEMENTATION_DESIGN.md": "c493e9a44a14cc9987006daa4d687b3e609bfa231d30a8dc3686955f440dc5bd",
+    "ANDROID_IMPLEMENTATION_PLAN.md": "f80e21029dc93e6400095a317d3c7474d51b771d2897d1a8d02a733d267fffe2",
+    "ANDROID_TEST_MATRIX.md": "e2303a0c4a69b8b43a18caa8c2b175ac6e323b972be8bb7916c0b1dacd9faf82"
+  },
+  "features": [
+    {
+      "id": "F01",
+      "behavior": "첫 소개·관심 선택·건너뛰기·온보딩 보존",
+      "phases": "9,19",
+      "verification": "S-01,26"
+    },
+    {
+      "id": "F02",
+      "behavior": "홈·대표 사진·학습/퀴즈 순서·무료 안내·하단 탭",
+      "phases": "9",
+      "verification": "26 화면 비교"
+    },
+    {
+      "id": "F03",
+      "behavior": "관심 설정과 이번 세션 카테고리 분리",
+      "phases": "5,9,11,19",
+      "verification": "L-01~02,S-02"
+    },
+    {
+      "id": "F04",
+      "behavior": "6개 분류·수량·New/Practice/Learned·전체 카드 목록",
+      "phases": "3,10",
+      "verification": "S-03,26"
+    },
+    {
+      "id": "F05",
+      "behavior": "분류별 학습·복습 진입",
+      "phases": "10~11,16",
+      "verification": "26"
+    },
+    {
+      "id": "F06",
+      "behavior": "미리보기·뜻 공개/숨김·로마자·닫기·무판정",
+      "phases": "10,14~15",
+      "verification": "L-14"
+    },
+    {
+      "id": "F07",
+      "behavior": "하/중/상·난이도별 후보 수·기억한 설정",
+      "phases": "5,11",
+      "verification": "L-01~02"
+    },
+    {
+      "id": "F08",
+      "behavior": "복수 분류·전체 선택/해제·0개 차단",
+      "phases": "5,11",
+      "verification": "L-01~02"
+    },
+    {
+      "id": "F09",
+      "behavior": "10/20/30·시간·부족/빈 안내·실제 N·설정 취소",
+      "phases": "5,11",
+      "verification": "L-01~02,26"
+    },
+    {
+      "id": "F10",
+      "behavior": "새 카드 우선·기존 카드 정렬·세션 내 중복 없음",
+      "phases": "5,7,11",
+      "verification": "L-01,D-06"
+    },
+    {
+      "id": "F11",
+      "behavior": "진행세션 충돌·이어하기/새시작/취소",
+      "phases": "7,11,13",
+      "verification": "L-15"
+    },
+    {
+      "id": "F12",
+      "behavior": "사진·목표 테두리·진행·실제 다음 카드 최대2",
+      "phases": "12,14",
+      "verification": "L-03,P-02"
+    },
+    {
+      "id": "F13",
+      "behavior": "왼쪽 뜻 팝업·닫기/다음/완료·처음 뜻 숨김",
+      "phases": "12~13",
+      "verification": "L-04~07"
+    },
+    {
+      "id": "F14",
+      "behavior": "오른쪽 알고 있어요·정확히1회 판정",
+      "phases": "5,7,12~13",
+      "verification": "L-08~11"
+    },
+    {
+      "id": "F15",
+      "behavior": "버튼·외부 키보드 대체, 짧은/취소/대각선 입력",
+      "phases": "12~13,26~27",
+      "verification": "U-01~03"
+    },
+    {
+      "id": "F16",
+      "behavior": "Undo·결과의 마지막 취소·뜻 숨김",
+      "phases": "5,7,13,16",
+      "verification": "L-12~13"
+    },
+    {
+      "id": "F17",
+      "behavior": "중단 확인·저장하고 나가기·홈 이어하기",
+      "phases": "7,13",
+      "verification": "L-15,P-10"
+    },
+    {
+      "id": "F18",
+      "behavior": "학습 결과 집계·더 연습만 재학습·경로별 복귀",
+      "phases": "16",
+      "verification": "S-03,26"
+    },
+    {
+      "id": "F19",
+      "behavior": "즉시 Practice·1/3/7일·현지 날짜·복습 우선순위",
+      "phases": "5,7,16",
+      "verification": "D-01~06"
+    },
+    {
+      "id": "F20",
+      "behavior": "복습 All/분류필터·목록·다음 날짜·빈상태/연결",
+      "phases": "16",
+      "verification": "S-03,26"
+    },
+    {
+      "id": "F21",
+      "behavior": "전체 사진/단어 읽기·자동 확대·수동 우선",
+      "phases": "14",
+      "verification": "P-02,U-04"
+    },
+    {
+      "id": "F22",
+      "behavior": "확대 모달·+/−·배율초기화·더블탭·닫기",
+      "phases": "14",
+      "verification": "P-02,26~27"
+    },
+    {
+      "id": "F23",
+      "behavior": "이미지 실패·재시도·생성정보·권리/가상장면 안내",
+      "phases": "3,14,19",
+      "verification": "P-01~03"
+    },
+    {
+      "id": "F24",
+      "behavior": "Listen 재생/정지·123파일 재사용·180연결",
+      "phases": "3,15",
+      "verification": "P-01,03~07"
+    },
+    {
+      "id": "F25",
+      "behavior": "카드/화면/모달/언어/백그라운드 음성 정지",
+      "phases": "15,25",
+      "verification": "P-04~06"
+    },
+    {
+      "id": "F26",
+      "behavior": "음성 불가/재시도·다른 음성 자동대체 없음",
+      "phases": "15",
+      "verification": "P-03~06"
+    },
+    {
+      "id": "F27",
+      "behavior": "독립 퀴즈·5/10·50free·부족 차단",
+      "phases": "6,17",
+      "verification": "Q-01~02,11"
+    },
+    {
+      "id": "F28",
+      "behavior": "문제·보기 무작위·세션내무중복·세션간재출제",
+      "phases": "6,17~18",
+      "verification": "Q-01~04"
+    },
+    {
+      "id": "F29",
+      "behavior": "상황질문·4보기·즉시 채점/해설·답 잠금·다음",
+      "phases": "6,17",
+      "verification": "Q-03,05~07"
+    },
+    {
+      "id": "F30",
+      "behavior": "퀴즈 근거/전체/확대·정보 펼침·해설의 단어음성",
+      "phases": "14~15,17",
+      "verification": "P-02~06,26"
+    },
+    {
+      "id": "F31",
+      "behavior": "총수/정답수·오답 다시보기·재도전/문항수/홈",
+      "phases": "18",
+      "verification": "Q-08"
+    },
+    {
+      "id": "F32",
+      "behavior": "퀴즈 재개·새 퀴즈 교체 확인·손상/버전 복구",
+      "phases": "8,18",
+      "verification": "Q-04,07,10"
+    },
+    {
+      "id": "F33",
+      "behavior": "퀴즈와 학습/복습/초기화 데이터 독립",
+      "phases": "8,18~19",
+      "verification": "Q-09,L-16"
+    },
+    {
+      "id": "F34",
+      "behavior": "관심·로마자·음성정보/준비수·앱정보·개인정보",
+      "phases": "19",
+      "verification": "S-01~02,26"
+    },
+    {
+      "id": "F35",
+      "behavior": "소개 다시보기·기록초기화 확인/취소/실패",
+      "phases": "8,19",
+      "verification": "L-16,S-01~04"
+    },
+    {
+      "id": "F36",
+      "behavior": "한영 전환·별도 설정보존·기록/채점/순서 불변",
+      "phases": "4,19,25",
+      "verification": "N-03~08"
+    },
+    {
+      "id": "F37",
+      "behavior": "오프라인·전체무료·구매/복원 없음·API키 없음",
+      "phases": "3,19,27,30",
+      "verification": "Q-11,P-07,U-08"
+    },
+    {
+      "id": "F38",
+      "behavior": "저장 실패·연타·원자성·회전/프로세스 복원",
+      "phases": "7~8,13,18,22,27",
+      "verification": "L-09~13,Q-07,P-10"
+    },
+    {
+      "id": "F39",
+      "behavior": "모달 닫기·포커스·배경 조작차단·동작줄이기",
+      "phases": "12~14,17~19,27",
+      "verification": "U-03~05"
+    },
+    {
+      "id": "F40",
+      "behavior": "영어·일본어기본/한국어 유지·문화 현지화",
+      "phases": "4,23~25",
+      "verification": "N-01~12"
+    },
+    {
+      "id": "F41",
+      "behavior": "웹기록 export→Android import·검증/취소/전체교체",
+      "phases": "20~21",
+      "verification": "I-01~11,18"
+    },
+    {
+      "id": "F42",
+      "behavior": "반복import/경합/강제종료·복구·locale 재시도",
+      "phases": "22",
+      "verification": "I-12~17,S-04"
+    },
+    {
+      "id": "F43",
+      "behavior": "경량헥사고날·DI·TDD·DB migration",
+      "phases": "2,5~8,전 Phase",
+      "verification": "A-01~06,U-06"
+    },
+    {
+      "id": "F44",
+      "behavior": "접근성·크기/메모리·실기기·재현빌드",
+      "phases": "26~27,30",
+      "verification": "U-04~08,P-08~10"
+    }
+  ],
+  "counts": {
+    "cards": 180,
+    "quiz": 50,
+    "mp3": 123
+  }
+}

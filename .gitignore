@@ -11,3 +11,11 @@ assets/audio/*.tmp
 .env
 .env.*
 !.env.example
+
+# Android local/build state
+android/.gradle/
+android/.kotlin/
+android/**/build/
+android/local.properties
+android/*.jks
+android/*.keystore
