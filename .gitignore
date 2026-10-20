@@ -19,3 +19,4 @@ android/**/build/
 android/local.properties
 android/*.jks
 android/*.keystore
+__pycache__/

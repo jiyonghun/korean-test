@@ -1,0 +1,152 @@
+{
+  "format": "sign-korean-progress-export",
+  "schemaVersion": 1,
+  "source": "web",
+  "exportedAt": "2026-10-20T00:00:00Z",
+  "catalogVersion": "street-2026-10-20",
+  "quizSemanticsVersion": "1.0.0",
+  "learning": {
+    "onboard": true,
+    "interests": [
+      "shopping"
+    ],
+    "roman": true,
+    "progress": {
+      "verified_1": {
+        "status": "learned",
+        "known": 1,
+        "practice": 0,
+        "streak": 1,
+        "date": "2026-10-21",
+        "last": 100
+      },
+      "verified_8": {
+        "status": "practice",
+        "known": 0,
+        "practice": 1,
+        "streak": 0,
+        "date": "2026-10-20",
+        "last": 200
+      }
+    },
+    "session": {
+      "ids": [
+        "verified_1",
+        "verified_8",
+        "verified_100"
+      ],
+      "index": 2,
+      "name": "Shopping",
+      "source": "home",
+      "face": "front",
+      "actions": [
+        {
+          "id": "verified_1",
+          "j": "known",
+          "before": {
+            "status": "new",
+            "known": 0,
+            "practice": 0,
+            "streak": 0,
+            "date": null,
+            "last": 0
+          }
+        },
+        {
+          "id": "verified_8",
+          "j": "practice",
+          "before": {
+            "status": "new",
+            "known": 0,
+            "practice": 0,
+            "streak": 0,
+            "date": null,
+            "last": 0
+          }
+        }
+      ],
+      "undo": true,
+      "status": "active",
+      "options": {
+        "level": "low",
+        "count": 10,
+        "categories": [
+          "shopping"
+        ]
+      }
+    },
+    "sessionOptions": {
+      "level": "low",
+      "count": 10,
+      "categories": [
+        "shopping"
+      ]
+    },
+    "hints": [
+      "verified_1",
+      "verified_8"
+    ],
+    "lastResult": null,
+    "entitlement": {
+      "product": "full-library-v1",
+      "mode": "demo",
+      "unlocked": true
+    }
+  },
+  "quiz": {
+    "schemaVersion": 1,
+    "count": 10,
+    "session": {
+      "contentVersion": "1.0.0",
+      "questionIds": [
+        "sq_1",
+        "sq_8",
+        "sq_20",
+        "sq_109",
+        "sq_128"
+      ],
+      "choiceOrders": {
+        "sq_1": [
+          "choice_4",
+          "choice_3",
+          "choice_2",
+          "choice_1"
+        ],
+        "sq_8": [
+          "choice_4",
+          "choice_3",
+          "choice_2",
+          "choice_1"
+        ],
+        "sq_20": [
+          "choice_4",
+          "choice_3",
+          "choice_2",
+          "choice_1"
+        ],
+        "sq_109": [
+          "choice_4",
+          "choice_3",
+          "choice_2",
+          "choice_1"
+        ],
+        "sq_128": [
+          "choice_4",
+          "choice_3",
+          "choice_2",
+          "choice_1"
+        ]
+      },
+      "index": 1,
+      "answers": {
+        "sq_1": {
+          "selectedChoiceId": "choice_3"
+        },
+        "sq_8": {
+          "selectedChoiceId": "choice_1"
+        }
+      }
+    }
+  },
+  "uiLanguage": "ko"
+}

@@ -1023,6 +1023,36 @@ setDocumentLanguage();
 function generatedCreditsView(c){return `<div class="modal-layer"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="dialog-title"><h2 id="dialog-title">Image generation details</h2><p lang="ko">${esc(c.korean)}</p><p>Fictional Korean street scene created for learning.</p><p>These images do not document actual shops, current opening hours, schedules or visitor ratings.</p><p class="tiny">Created with OpenAI image generation.</p>${actionButton('Close','closeModal')}</section></div>`}
 
 // I18N_JS_END
+
+// PROGRESS_TRANSFER_BEGIN
+// Pure export contract. Reads only the three explicit progress keys, never writes storage.
+function exportWebProgress(read,exportedAt=new Date().toISOString()) {
+ const keys=['sign-korean-design-v1','sign-korean-situation-quiz-v1','sign-korean-ui-language-v1'];
+ const snapshot=keys.map(read);
+ const parse=(s,empty)=>s===null?empty:JSON.parse(s);
+ const learning=parse(snapshot[0],{}),quiz=parse(snapshot[1],null),language=snapshot[2]||'en';
+ if(!learning||typeof learning!=='object'||Array.isArray(learning)||!['en','ko','ja'].includes(language))throw Error('Invalid progress.');
+ if(learning.progress!==undefined&&(!learning.progress||Array.isArray(learning.progress)||typeof learning.progress!=='object'))throw Error('Invalid progress.');
+ if(quiz!==null&&(!quiz||typeof quiz!=='object'||quiz.schemaVersion!==1))throw Error('Invalid quiz.');
+ if(keys.some((key,i)=>read(key)!==snapshot[i]))throw Error('Records changed. Try again.');
+ const allowed=['onboard','interests','roman','progress','session','sessionOptions','hints','lastResult','entitlement'];
+ const clean=Object.fromEntries(allowed.filter(k=>Object.hasOwn(learning,k)).map(k=>[k,learning[k]]));
+ const data=JSON.stringify({format:'sign-korean-progress-export',schemaVersion:1,source:'web',exportedAt,catalogVersion:'street-2026-10-20',quizSemanticsVersion:'1.0.0',learning:clean,quiz,uiLanguage:language},null,2);
+ if(new TextEncoder().encode(data).length>1048576)throw Error('Progress export is too large.');
+ return data;
+}
+
+const renderBeforeProgressExport=render;
+render=function(){renderBeforeProgressExport();if(screen!=='settings'||typeof document.createElement!=='function')return;
+ const group=document.querySelector('#view .settings-group:last-of-type');if(!group)return;
+ const button=document.createElement('button');button.className='setting';button.dataset.action='exportProgress';button.textContent=uiLanguage==='ko'?'웹 학습 기록 내보내기':'Export learning progress';group.append(button);
+};
+document.addEventListener('click',event=>{if(!event.target.closest('[data-action="exportProgress"]'))return;
+ try{const raw=exportWebProgress(key=>localStorage.getItem(key));const url=URL.createObjectURL(new Blob([raw],{type:'application/json'}));const link=document.createElement('a');link.href=url;link.download='sign-korean-progress.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),10000)}
+ catch(_){toast(uiLanguage==='ko'?'기록을 내보내지 못했습니다. 원본 기록은 유지됩니다.':'Could not export. Original records are unchanged.',true)}
+});
+// PROGRESS_TRANSFER_END
+
 render();if(!storageOK)toast('Browser storage is unavailable. Progress may not persist.',true);
 </script>
 </body>

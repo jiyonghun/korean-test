@@ -1,0 +1,1534 @@
+{
+  "reviewStatus": "ported-pending-educational-review",
+  "cards": {
+    "verified_1": {
+      "gloss": "Pharmacy",
+      "tip": "This is a place to buy medicine and ask a pharmacist for help.",
+      "location": "Seoul · AI scene"
+    },
+    "verified_2": {
+      "gloss": "Restroom",
+      "tip": "Look for this sign when you need a restroom.",
+      "location": "Myeongdong · AI scene"
+    },
+    "verified_4": {
+      "gloss": "Station",
+      "tip": "Read the outlined rectangle, not the whole sign. “역” means “station”.",
+      "location": "Seongsu · AI scene"
+    },
+    "verified_21": {
+      "gloss": "Underground",
+      "tip": "Read the outlined rectangle, not the whole sign. “지하” means “underground”.",
+      "location": "Insadong · AI scene"
+    },
+    "verified_6": {
+      "gloss": "Coffee",
+      "tip": "Read the outlined rectangle, not the whole sign. “커피” means “coffee”.",
+      "location": "Gwangjang Market · AI scene"
+    },
+    "verified_8": {
+      "gloss": "Laundry / dry cleaner",
+      "tip": "Read the outlined rectangle, not the whole sign. “세탁소” means “laundry / dry cleaner”.",
+      "location": "Hongdae · AI scene"
+    },
+    "verified_20": {
+      "gloss": "Clothing alterations",
+      "tip": "Read the outlined rectangle, not the whole sign. “수선” means “clothing alterations”.",
+      "location": "Haeundae · AI scene"
+    },
+    "verified_14": {
+      "gloss": "Construction / architecture",
+      "tip": "Read the outlined rectangle, not the whole sign. “건축” means “construction / architecture”.",
+      "location": "Nampo-dong · AI scene"
+    },
+    "verified_16": {
+      "gloss": "Electrical / electricity",
+      "tip": "Read the outlined rectangle, not the whole sign. “전기” means “electrical / electricity”.",
+      "location": "Jeonju Hanok Village · AI scene"
+    },
+    "verified_17": {
+      "gloss": "Taekwondo",
+      "tip": "Read the outlined rectangle, not the whole sign. “태권도” means “taekwondo”.",
+      "location": "Jeju coast · AI scene"
+    },
+    "verified_15": {
+      "gloss": "Restaurant",
+      "tip": "Read the outlined rectangle, not the whole sign. “식당” means “restaurant”.",
+      "location": "Ikseon-dong · AI scene"
+    },
+    "verified_19": {
+      "gloss": "Stir-fried pork",
+      "tip": "Read the outlined rectangle, not the whole sign. “제육볶음” means “stir-fried pork”.",
+      "location": "Myeongdong · AI scene"
+    },
+    "verified_27": {
+      "gloss": "Coffee shop",
+      "tip": "Read the outlined rectangle, not the whole sign. “커피숍” means “coffee shop”.",
+      "location": "Seongsu · AI scene"
+    },
+    "verified_28": {
+      "gloss": "Bakery",
+      "tip": "Read the outlined rectangle, not the whole sign. “베이커리” means “bakery”.",
+      "location": "Insadong · AI scene"
+    },
+    "verified_13": {
+      "gloss": "Academy / private school",
+      "tip": "Read the outlined rectangle, not the whole sign. “학원” means “academy / private school”.",
+      "location": "Gwangjang Market · AI scene"
+    },
+    "verified_12": {
+      "gloss": "Member",
+      "tip": "Read the outlined rectangle, not the whole sign. “회원” means “member”.",
+      "location": "Hongdae · AI scene"
+    },
+    "verified_3": {
+      "gloss": "Welcome",
+      "tip": "Read the outlined rectangle, not the whole sign. “환영합니다” means “welcome”.",
+      "location": "Haeundae · AI scene"
+    },
+    "verified_24": {
+      "gloss": "Museum",
+      "tip": "Read the outlined rectangle, not the whole sign. “박물관” means “museum”.",
+      "location": "Seoul museum · AI scene"
+    },
+    "verified_25": {
+      "gloss": "Art museum",
+      "tip": "Read the outlined rectangle, not the whole sign. “미술관” means “art museum”.",
+      "location": "Jeonju Hanok Village · AI scene"
+    },
+    "verified_22": {
+      "gloss": "Warning",
+      "tip": "Read the outlined rectangle, not the whole sign. “경고” means “warning”.",
+      "location": "Jeju coast · AI scene"
+    },
+    "verified_23": {
+      "gloss": "Caution",
+      "tip": "Read the outlined rectangle, not the whole sign. “주의” means “caution”.",
+      "location": "Ikseon-dong · AI scene"
+    },
+    "verified_29": {
+      "gloss": "Convenience store",
+      "tip": "Read the outlined rectangle, not the whole sign. “편의점” means “convenience store”.",
+      "location": "Myeongdong · AI scene"
+    },
+    "verified_30": {
+      "gloss": "Budget inn",
+      "tip": "Read the outlined rectangle, not the whole sign. “여인숙” means “budget inn”.",
+      "location": "Seongsu · AI scene"
+    },
+    "verified_31": {
+      "gloss": "Within the city",
+      "tip": "Read the outlined rectangle, not the whole sign. “시내” means “within the city”.",
+      "location": "Insadong · AI scene"
+    },
+    "verified_32": {
+      "gloss": "No parking or stopping",
+      "tip": "Read the outlined rectangle, not the whole sign. “주정차금지” means “no parking or stopping”.",
+      "location": "Gwangjang Market · AI scene"
+    },
+    "verified_33": {
+      "gloss": "Way out",
+      "tip": "Read the outlined rectangle, not the whole sign. “나가는 곳” means “way out”.",
+      "location": "Hongdae · AI scene"
+    },
+    "verified_34": {
+      "gloss": "Boarding gate",
+      "tip": "Read the outlined rectangle, not the whole sign. “탑승구” means “boarding gate”.",
+      "location": "Haeundae · AI scene"
+    },
+    "verified_35": {
+      "gloss": "Market",
+      "tip": "Read the outlined rectangle, not the whole sign. “시장” means “market”.",
+      "location": "Sokcho Market · AI scene"
+    },
+    "verified_36": {
+      "gloss": "Police",
+      "tip": "Read the outlined rectangle, not the whole sign. “경찰” means “police”.",
+      "location": "Jeonju Hanok Village · AI scene"
+    },
+    "verified_37": {
+      "gloss": "Gyeongbokgung Palace",
+      "tip": "Read the outlined rectangle, not the whole sign. “경복궁” means “gyeongbokgung palace”.",
+      "location": "Gyeongbokgung · AI scene"
+    },
+    "verified_100": {
+      "gloss": "Supermarket",
+      "tip": "Read the outlined rectangle, not the whole sign. “마트” means “supermarket”.",
+      "location": "Ikseon-dong · AI scene"
+    },
+    "verified_101": {
+      "gloss": "Recording in progress",
+      "tip": "Read the outlined rectangle, not the whole sign. “촬영중” means “recording in progress”.",
+      "location": "Myeongdong · AI scene"
+    },
+    "verified_102": {
+      "gloss": "Trainers / sneakers",
+      "tip": "Read the outlined rectangle, not the whole sign. “운동화” means “trainers / sneakers”.",
+      "location": "Seongsu · AI scene"
+    },
+    "verified_103": {
+      "gloss": "Lottery ticket",
+      "tip": "Read the outlined rectangle, not the whole sign. “복권” means “lottery ticket”.",
+      "location": "Insadong · AI scene"
+    },
+    "verified_104": {
+      "gloss": "Pork belly",
+      "tip": "Read the outlined rectangle, not the whole sign. “삼겹살” means “pork belly”.",
+      "location": "Gwangjang Market · AI scene"
+    },
+    "verified_105": {
+      "gloss": "Chinese cuisine",
+      "tip": "Read the outlined rectangle, not the whole sign. “중화요리” means “chinese cuisine”.",
+      "location": "Hongdae · AI scene"
+    },
+    "verified_106": {
+      "gloss": "Licensed restaurant",
+      "tip": "Read the outlined rectangle, not the whole sign. “일반음식점” means “licensed restaurant”.",
+      "location": "Haeundae · AI scene"
+    },
+    "verified_107": {
+      "gloss": "Floor",
+      "tip": "Read the outlined rectangle, not the whole sign. “층” means “floor”.",
+      "location": "Nampo-dong · AI scene"
+    },
+    "verified_108": {
+      "gloss": "Repair",
+      "tip": "Read the outlined rectangle, not the whole sign. “수리” means “repair”.",
+      "location": "Jeonju Hanok Village · AI scene"
+    },
+    "verified_109": {
+      "gloss": "Open for business",
+      "tip": "This sign means the shop is open for business.",
+      "location": "Jeju coast · AI scene"
+    },
+    "verified_110": {
+      "gloss": "Blood sausage soup",
+      "tip": "Read the outlined rectangle, not the whole sign. “순대국” means “blood sausage soup”.",
+      "location": "Ikseon-dong · AI scene"
+    },
+    "verified_111": {
+      "gloss": "Licensed restaurant",
+      "tip": "Read the outlined rectangle, not the whole sign. “일반음식점” means “licensed restaurant”.",
+      "location": "Myeongdong · AI scene"
+    },
+    "verified_112": {
+      "gloss": "Spicy seafood noodles",
+      "tip": "Read the outlined rectangle, not the whole sign. “짬뽕” means “spicy seafood noodles”.",
+      "location": "Seongsu · AI scene"
+    },
+    "verified_113": {
+      "gloss": "Billiards hall",
+      "tip": "Read the outlined rectangle, not the whole sign. “당구장” means “billiards hall”.",
+      "location": "Insadong · AI scene"
+    },
+    "verified_114": {
+      "gloss": "Takeaway",
+      "tip": "Choose this if you want your food packed to take away.",
+      "location": "Gwangjang Market · AI scene"
+    },
+    "verified_115": {
+      "gloss": "Hardware",
+      "tip": "Read the outlined rectangle, not the whole sign. “철물” means “hardware”.",
+      "location": "Hongdae · AI scene"
+    },
+    "verified_116": {
+      "gloss": "Personal seal",
+      "tip": "Read the outlined rectangle, not the whole sign. “도장” means “personal seal”.",
+      "location": "Haeundae · AI scene"
+    },
+    "verified_117": {
+      "gloss": "Takeaway available",
+      "tip": "Read the outlined rectangle, not the whole sign. “포장가능” means “takeaway available”.",
+      "location": "Nampo-dong · AI scene"
+    },
+    "verified_118": {
+      "gloss": "Beer",
+      "tip": "Read the outlined rectangle, not the whole sign. “맥주” means “beer”.",
+      "location": "Jeonju Hanok Village · AI scene"
+    },
+    "verified_119": {
+      "gloss": "Korean cuisine",
+      "tip": "Read the outlined rectangle, not the whole sign. “한식” means “korean cuisine”.",
+      "location": "Jeju coast · AI scene"
+    },
+    "verified_120": {
+      "gloss": "Book",
+      "tip": "Read the outlined rectangle, not the whole sign. “책” means “book”.",
+      "location": "Ikseon-dong · AI scene"
+    },
+    "verified_121": {
+      "gloss": "Unlimited refills",
+      "tip": "Read the outlined rectangle, not the whole sign. “무한리필” means “unlimited refills”.",
+      "location": "Myeongdong · AI scene"
+    },
+    "verified_122": {
+      "gloss": "Road / way",
+      "tip": "Read the outlined rectangle, not the whole sign. “길” means “road / way”.",
+      "location": "Seongsu · AI scene"
+    },
+    "verified_123": {
+      "gloss": "Real estate",
+      "tip": "Read the outlined rectangle, not the whole sign. “부동산” means “real estate”.",
+      "location": "Insadong · AI scene"
+    },
+    "verified_124": {
+      "gloss": "Hangover soup",
+      "tip": "Read the outlined rectangle, not the whole sign. “해장국” means “hangover soup”.",
+      "location": "Gwangjang Market · AI scene"
+    },
+    "verified_125": {
+      "gloss": "Pork belly",
+      "tip": "Read the outlined rectangle, not the whole sign. “삼겹살” means “pork belly”.",
+      "location": "Hongdae · AI scene"
+    },
+    "verified_126": {
+      "gloss": "Entrance / exit",
+      "tip": "This marks a doorway used for both entry and exit.",
+      "location": "Haeundae · AI scene"
+    },
+    "verified_127": {
+      "gloss": "Entrance",
+      "tip": "Follow this sign to enter a building or station.",
+      "location": "Nampo-dong · AI scene"
+    },
+    "verified_128": {
+      "gloss": "Holiday",
+      "tip": "Read the outlined rectangle, not the whole sign. “휴일” means “holiday”.",
+      "location": "Jeonju Hanok Village · AI scene"
+    },
+    "verified_129": {
+      "gloss": "Art museum",
+      "tip": "Read the outlined rectangle, not the whole sign. “미술관” means “art museum”.",
+      "location": "Jeju coast · AI scene"
+    },
+    "verified_130": {
+      "gloss": "Fire services",
+      "tip": "Read the outlined rectangle, not the whole sign. “소방” means “fire services”.",
+      "location": "Ikseon-dong · AI scene"
+    },
+    "verified_131": {
+      "gloss": "Centre",
+      "tip": "Read the outlined rectangle, not the whole sign. “센터” means “centre”.",
+      "location": "Myeongdong · AI scene"
+    },
+    "verified_132": {
+      "gloss": "Way out",
+      "tip": "Read the outlined rectangle, not the whole sign. “나가는 곳” means “way out”.",
+      "location": "Seongsu · AI scene"
+    },
+    "verified_133": {
+      "gloss": "Station",
+      "tip": "Read the outlined rectangle, not the whole sign. “역” means “station”.",
+      "location": "Insadong · AI scene"
+    },
+    "verified_134": {
+      "gloss": "No entry",
+      "tip": "Read the outlined rectangle, not the whole sign. “출입금지” means “no entry”.",
+      "location": "Gwangjang Market · AI scene"
+    },
+    "verified_135": {
+      "gloss": "Viewing / visiting",
+      "tip": "Read the outlined rectangle, not the whole sign. “관람” means “viewing / visiting”.",
+      "location": "Hongdae · AI scene"
+    },
+    "verified_136": {
+      "gloss": "Storage",
+      "tip": "Read the outlined rectangle, not the whole sign. “보관” means “storage”.",
+      "location": "Haeundae · AI scene"
+    },
+    "verified_137": {
+      "gloss": "Cultural heritage",
+      "tip": "Read the outlined rectangle, not the whole sign. “문화재” means “cultural heritage”.",
+      "location": "Nampo-dong · AI scene"
+    },
+    "verified_138": {
+      "gloss": "Cultural heritage",
+      "tip": "Read the outlined rectangle, not the whole sign. “문화재” means “cultural heritage”.",
+      "location": "Jeonju Hanok Village · AI scene"
+    },
+    "verified_139": {
+      "gloss": "Road",
+      "tip": "Read the outlined rectangle, not the whole sign. “도로” means “road”.",
+      "location": "Jeju coast · AI scene"
+    },
+    "verified_140": {
+      "gloss": "Set meal",
+      "tip": "Read the outlined rectangle, not the whole sign. “정식” means “set meal”.",
+      "location": "Ikseon-dong · AI scene"
+    },
+    "verified_141": {
+      "gloss": "Culture",
+      "tip": "Read the outlined rectangle, not the whole sign. “문화” means “culture”.",
+      "location": "Myeongdong · AI scene"
+    },
+    "verified_142": {
+      "gloss": "Information / guidance",
+      "tip": "Read the outlined rectangle, not the whole sign. “안내” means “information / guidance”.",
+      "location": "Seongsu · AI scene"
+    },
+    "verified_143": {
+      "gloss": "School",
+      "tip": "Read the outlined rectangle, not the whole sign. “학교” means “school”.",
+      "location": "Insadong · AI scene"
+    },
+    "verified_144": {
+      "gloss": "Prohibited",
+      "tip": "Read the outlined rectangle, not the whole sign. “금지” means “prohibited”.",
+      "location": "Gwangjang Market · AI scene"
+    },
+    "verified_145": {
+      "gloss": "Station",
+      "tip": "Read the outlined rectangle, not the whole sign. “역” means “station”.",
+      "location": "Hongdae · AI scene"
+    },
+    "verified_146": {
+      "gloss": "Menu",
+      "tip": "Read the outlined rectangle, not the whole sign. “메뉴” means “menu”.",
+      "location": "Haeundae · AI scene"
+    },
+    "verified_147": {
+      "gloss": "Smoking",
+      "tip": "Read the outlined rectangle, not the whole sign. “흡연” means “smoking”.",
+      "location": "Nampo-dong · AI scene"
+    },
+    "verified_148": {
+      "gloss": "Welcome",
+      "tip": "Read the outlined rectangle, not the whole sign. “환영합니다” means “welcome”.",
+      "location": "Jeonju Hanok Village · AI scene"
+    },
+    "verified_149": {
+      "gloss": "Fire services",
+      "tip": "Read the outlined rectangle, not the whole sign. “소방” means “fire services”.",
+      "location": "Jeju coast · AI scene"
+    },
+    "verified_150": {
+      "gloss": "Danger",
+      "tip": "Read the outlined rectangle, not the whole sign. “위험” means “danger”.",
+      "location": "Ikseon-dong · AI scene"
+    },
+    "verified_151": {
+      "gloss": "Be careful",
+      "tip": "Read the outlined rectangle, not the whole sign. “조심” means “be careful”.",
+      "location": "Myeongdong · AI scene"
+    },
+    "verified_152": {
+      "gloss": "Park",
+      "tip": "Read the outlined rectangle, not the whole sign. “공원” means “park”.",
+      "location": "Seongsu · AI scene"
+    },
+    "verified_153": {
+      "gloss": "Welcome",
+      "tip": "Read the outlined rectangle, not the whole sign. “환영합니다” means “welcome”.",
+      "location": "Insadong · AI scene"
+    },
+    "verified_154": {
+      "gloss": "Reservation",
+      "tip": "Read the outlined rectangle, not the whole sign. “예약” means “reservation”.",
+      "location": "Gwangjang Market · AI scene"
+    },
+    "verified_155": {
+      "gloss": "Safety",
+      "tip": "Read the outlined rectangle, not the whole sign. “안전” means “safety”.",
+      "location": "Hongdae · AI scene"
+    },
+    "verified_156": {
+      "gloss": "Centre",
+      "tip": "Read the outlined rectangle, not the whole sign. “센터” means “centre”.",
+      "location": "Haeundae · AI scene"
+    },
+    "verified_157": {
+      "gloss": "Hospital",
+      "tip": "Read the outlined rectangle, not the whole sign. “병원” means “hospital”.",
+      "location": "Nampo-dong · AI scene"
+    },
+    "verified_158": {
+      "gloss": "Blood sausage soup",
+      "tip": "Read the outlined rectangle, not the whole sign. “순대국” means “blood sausage soup”.",
+      "location": "Jeonju Hanok Village · AI scene"
+    },
+    "verified_159": {
+      "gloss": "Sale",
+      "tip": "Read the outlined rectangle, not the whole sign. “판매” means “sale”.",
+      "location": "Jeju coast · AI scene"
+    },
+    "verified_160": {
+      "gloss": "Rubbish",
+      "tip": "Read the outlined rectangle, not the whole sign. “쓰레기” means “rubbish”.",
+      "location": "Ikseon-dong · AI scene"
+    },
+    "verified_161": {
+      "gloss": "Pharmacy",
+      "tip": "This is a place to buy medicine and ask a pharmacist for help.",
+      "location": "Myeongdong · AI scene"
+    },
+    "verified_162": {
+      "gloss": "Pork belly",
+      "tip": "Read the outlined rectangle, not the whole sign. “삼겹살” means “pork belly”.",
+      "location": "Seongsu · AI scene"
+    },
+    "verified_163": {
+      "gloss": "Bank",
+      "tip": "Read the outlined rectangle, not the whole sign. “은행” means “bank”.",
+      "location": "Insadong · AI scene"
+    },
+    "verified_164": {
+      "gloss": "Noodles",
+      "tip": "Read the outlined rectangle, not the whole sign. “국수” means “noodles”.",
+      "location": "Gwangjang Market · AI scene"
+    },
+    "verified_165": {
+      "gloss": "Short rib soup",
+      "tip": "Read the outlined rectangle, not the whole sign. “갈비탕” means “short rib soup”.",
+      "location": "Hongdae · AI scene"
+    },
+    "verified_166": {
+      "gloss": "Busan",
+      "tip": "Read the outlined rectangle, not the whole sign. “부산” means “busan”.",
+      "location": "Haeundae · AI scene"
+    },
+    "verified_167": {
+      "gloss": "Fire extinguisher",
+      "tip": "Read the outlined rectangle, not the whole sign. “소화기” means “fire extinguisher”.",
+      "location": "Nampo-dong · AI scene"
+    },
+    "verified_168": {
+      "gloss": "Centre",
+      "tip": "Read the outlined rectangle, not the whole sign. “센터” means “centre”.",
+      "location": "Jeonju Hanok Village · AI scene"
+    },
+    "verified_169": {
+      "gloss": "Coffee",
+      "tip": "Read the outlined rectangle, not the whole sign. “커피” means “coffee”.",
+      "location": "Jeju coast · AI scene"
+    },
+    "verified_170": {
+      "gloss": "Telephone",
+      "tip": "Read the outlined rectangle, not the whole sign. “전화” means “telephone”.",
+      "location": "Ikseon-dong · AI scene"
+    },
+    "verified_171": {
+      "gloss": "Park",
+      "tip": "Read the outlined rectangle, not the whole sign. “공원” means “park”.",
+      "location": "Myeongdong · AI scene"
+    },
+    "verified_172": {
+      "gloss": "Beomeosa Temple",
+      "tip": "Read the outlined rectangle, not the whole sign. “범어사” means “beomeosa temple”.",
+      "location": "Beomeosa · AI scene"
+    },
+    "verified_173": {
+      "gloss": "Art museum",
+      "tip": "Read the outlined rectangle, not the whole sign. “미술관” means “art museum”.",
+      "location": "Insadong · AI scene"
+    },
+    "verified_174": {
+      "gloss": "International finance centre",
+      "tip": "Read the outlined rectangle, not the whole sign. “국제금융센터” means “international finance centre”.",
+      "location": "Gwangjang Market · AI scene"
+    },
+    "verified_175": {
+      "gloss": "Pharmacy",
+      "tip": "This is a place to buy medicine and ask a pharmacist for help.",
+      "location": "Hongdae · AI scene"
+    },
+    "verified_176": {
+      "gloss": "Busan",
+      "tip": "Read the outlined rectangle, not the whole sign. “부산” means “busan”.",
+      "location": "Haeundae · AI scene"
+    },
+    "verified_177": {
+      "gloss": "Sports complex",
+      "tip": "Read the outlined rectangle, not the whole sign. “종합운동장” means “sports complex”.",
+      "location": "Nampo-dong · AI scene"
+    },
+    "verified_178": {
+      "gloss": "Seoul",
+      "tip": "Read the outlined rectangle, not the whole sign. “서울” means “seoul”.",
+      "location": "Jeonju Hanok Village · AI scene"
+    },
+    "verified_179": {
+      "gloss": "Bus",
+      "tip": "Read the outlined rectangle, not the whole sign. “버스” means “bus”.",
+      "location": "Jeju coast · AI scene"
+    },
+    "verified_180": {
+      "gloss": "Busan",
+      "tip": "Read the outlined rectangle, not the whole sign. “부산” means “busan”.",
+      "location": "Ikseon-dong · AI scene"
+    },
+    "verified_181": {
+      "gloss": "University",
+      "tip": "Read the outlined rectangle, not the whole sign. “대학” means “university”.",
+      "location": "Myeongdong · AI scene"
+    },
+    "verified_182": {
+      "gloss": "Towards",
+      "tip": "Read the outlined rectangle, not the whole sign. “방면” means “towards”.",
+      "location": "Seongsu · AI scene"
+    },
+    "verified_183": {
+      "gloss": "Beach (swimming area)",
+      "tip": "Read the outlined rectangle, not the whole sign. “해수욕장” means “beach (swimming area)”.",
+      "location": "Insadong · AI scene"
+    },
+    "verified_184": {
+      "gloss": "Hospital",
+      "tip": "Read the outlined rectangle, not the whole sign. “병원” means “hospital”.",
+      "location": "Gwangjang Market · AI scene"
+    },
+    "verified_185": {
+      "gloss": "Hospital",
+      "tip": "Read the outlined rectangle, not the whole sign. “병원” means “hospital”.",
+      "location": "Hongdae · AI scene"
+    },
+    "verified_186": {
+      "gloss": "Safety",
+      "tip": "Read the outlined rectangle, not the whole sign. “안전” means “safety”.",
+      "location": "Haeundae · AI scene"
+    },
+    "verified_187": {
+      "gloss": "Centre",
+      "tip": "Read the outlined rectangle, not the whole sign. “센터” means “centre”.",
+      "location": "Nampo-dong · AI scene"
+    },
+    "verified_188": {
+      "gloss": "Information / guidance",
+      "tip": "Read the outlined rectangle, not the whole sign. “안내” means “information / guidance”.",
+      "location": "Jeonju Hanok Village · AI scene"
+    },
+    "verified_189": {
+      "gloss": "Busan",
+      "tip": "Read the outlined rectangle, not the whole sign. “부산” means “busan”.",
+      "location": "Jeju coast · AI scene"
+    },
+    "verified_190": {
+      "gloss": "Bus",
+      "tip": "Read the outlined rectangle, not the whole sign. “버스” means “bus”.",
+      "location": "Ikseon-dong · AI scene"
+    },
+    "verified_191": {
+      "gloss": "Information / guidance",
+      "tip": "Read the outlined rectangle, not the whole sign. “안내” means “information / guidance”.",
+      "location": "Myeongdong · AI scene"
+    },
+    "verified_192": {
+      "gloss": "Way out",
+      "tip": "Read the outlined rectangle, not the whole sign. “나가는 곳” means “way out”.",
+      "location": "Seongsu · AI scene"
+    },
+    "verified_193": {
+      "gloss": "Station",
+      "tip": "Read the outlined rectangle, not the whole sign. “역” means “station”.",
+      "location": "Insadong · AI scene"
+    },
+    "verified_194": {
+      "gloss": "Fire extinguisher",
+      "tip": "Read the outlined rectangle, not the whole sign. “소화기” means “fire extinguisher”.",
+      "location": "Gwangjang Market · AI scene"
+    },
+    "verified_195": {
+      "gloss": "Bus terminal",
+      "tip": "Read the outlined rectangle, not the whole sign. “종합버스터미널” means “bus terminal”.",
+      "location": "Hongdae · AI scene"
+    },
+    "verified_196": {
+      "gloss": "Hospital",
+      "tip": "Read the outlined rectangle, not the whole sign. “병원” means “hospital”.",
+      "location": "Haeundae · AI scene"
+    },
+    "verified_197": {
+      "gloss": "Station",
+      "tip": "Read the outlined rectangle, not the whole sign. “역” means “station”.",
+      "location": "Nampo-dong · AI scene"
+    },
+    "verified_198": {
+      "gloss": "Hospital",
+      "tip": "Read the outlined rectangle, not the whole sign. “병원” means “hospital”.",
+      "location": "Jeonju Hanok Village · AI scene"
+    },
+    "verified_199": {
+      "gloss": "Stairs",
+      "tip": "Read the outlined rectangle, not the whole sign. “계단” means “stairs”.",
+      "location": "Jeju coast · AI scene"
+    },
+    "verified_200": {
+      "gloss": "Personal seal",
+      "tip": "Read the outlined rectangle, not the whole sign. “도장” means “personal seal”.",
+      "location": "Ikseon-dong · AI scene"
+    },
+    "verified_201": {
+      "gloss": "Water",
+      "tip": "Read the outlined rectangle, not the whole sign. “물” means “water”.",
+      "location": "Myeongdong · AI scene"
+    },
+    "verified_202": {
+      "gloss": "District office",
+      "tip": "Read the outlined rectangle, not the whole sign. “구청” means “district office”.",
+      "location": "Seongsu · AI scene"
+    },
+    "verified_203": {
+      "gloss": "Research institute",
+      "tip": "Read the outlined rectangle, not the whole sign. “연구원” means “research institute”.",
+      "location": "Insadong · AI scene"
+    },
+    "verified_204": {
+      "gloss": "Sightseeing",
+      "tip": "Read the outlined rectangle, not the whole sign. “관광” means “sightseeing”.",
+      "location": "Gwangjang Market · AI scene"
+    },
+    "verified_205": {
+      "gloss": "Takeaway",
+      "tip": "Choose this if you want your food packed to take away.",
+      "location": "Hongdae · AI scene"
+    },
+    "verified_206": {
+      "gloss": "Meal",
+      "tip": "Read the outlined rectangle, not the whole sign. “식사” means “meal”.",
+      "location": "Haeundae · AI scene"
+    },
+    "verified_207": {
+      "gloss": "Caution",
+      "tip": "Read the outlined rectangle, not the whole sign. “주의” means “caution”.",
+      "location": "Nampo-dong · AI scene"
+    },
+    "verified_208": {
+      "gloss": "Afternoon / PM",
+      "tip": "Read the outlined rectangle, not the whole sign. “오후” means “afternoon / pm”.",
+      "location": "Seoul · AI scene"
+    },
+    "verified_209": {
+      "gloss": "Prohibited",
+      "tip": "Read the outlined rectangle, not the whole sign. “금지” means “prohibited”.",
+      "location": "Jeju coast · AI scene"
+    },
+    "verified_210": {
+      "gloss": "Bread",
+      "tip": "Read the outlined rectangle, not the whole sign. “빵” means “bread”.",
+      "location": "Ikseon-dong · AI scene"
+    },
+    "verified_211": {
+      "gloss": "Advertisement",
+      "tip": "Read the outlined rectangle, not the whole sign. “광고” means “advertisement”.",
+      "location": "Myeongdong · AI scene"
+    },
+    "verified_212": {
+      "gloss": "Masan",
+      "tip": "Read the outlined rectangle, not the whole sign. “마산” means “masan”.",
+      "location": "Seongsu · AI scene"
+    },
+    "verified_213": {
+      "gloss": "Road",
+      "tip": "Read the outlined rectangle, not the whole sign. “도로” means “road”.",
+      "location": "Insadong · AI scene"
+    },
+    "verified_214": {
+      "gloss": "Jangsan",
+      "tip": "Read the outlined rectangle, not the whole sign. “장산” means “jangsan”.",
+      "location": "Gwangjang Market · AI scene"
+    },
+    "verified_215": {
+      "gloss": "Bus",
+      "tip": "Read the outlined rectangle, not the whole sign. “버스” means “bus”.",
+      "location": "Hongdae · AI scene"
+    },
+    "verified_216": {
+      "gloss": "Filming / photography",
+      "tip": "Read the outlined rectangle, not the whole sign. “촬영” means “filming / photography”.",
+      "location": "Haeundae · AI scene"
+    },
+    "verified_217": {
+      "gloss": "Transfer",
+      "tip": "Read the outlined rectangle, not the whole sign. “갈아타는 곳” means “transfer”.",
+      "location": "Nampo-dong · AI scene"
+    },
+    "verified_218": {
+      "gloss": "Busan",
+      "tip": "Read the outlined rectangle, not the whole sign. “부산” means “busan”.",
+      "location": "Jeonju Hanok Village · AI scene"
+    },
+    "verified_219": {
+      "gloss": "Andong",
+      "tip": "Read the outlined rectangle, not the whole sign. “안동” means “andong”.",
+      "location": "Jeju coast · AI scene"
+    },
+    "verified_220": {
+      "gloss": "Beach (swimming area)",
+      "tip": "Read the outlined rectangle, not the whole sign. “해수욕장” means “beach (swimming area)”.",
+      "location": "Ikseon-dong · AI scene"
+    },
+    "verified_221": {
+      "gloss": "Sinhaeundae",
+      "tip": "Read the outlined rectangle, not the whole sign. “신해운대” means “sinhaeundae”.",
+      "location": "Myeongdong · AI scene"
+    },
+    "verified_222": {
+      "gloss": "Jigegol",
+      "tip": "Read the outlined rectangle, not the whole sign. “지게골” means “jigegol”.",
+      "location": "Seongsu · AI scene"
+    },
+    "verified_223": {
+      "gloss": "Usage instructions",
+      "tip": "Read the outlined rectangle, not the whole sign. “이용안내” means “usage instructions”.",
+      "location": "Insadong · AI scene"
+    },
+    "verified_224": {
+      "gloss": "Boarding area",
+      "tip": "Read the outlined rectangle, not the whole sign. “타는 곳” means “boarding area”.",
+      "location": "Gwangjang Market · AI scene"
+    },
+    "verified_225": {
+      "gloss": "Transfer",
+      "tip": "Read the outlined rectangle, not the whole sign. “갈아타는 곳” means “transfer”.",
+      "location": "Hongdae · AI scene"
+    },
+    "verified_226": {
+      "gloss": "Centre",
+      "tip": "Read the outlined rectangle, not the whole sign. “센터” means “centre”.",
+      "location": "Haeundae · AI scene"
+    },
+    "verified_227": {
+      "gloss": "Escalator",
+      "tip": "Read the outlined rectangle, not the whole sign. “에스컬레이터” means “escalator”.",
+      "location": "Nampo-dong · AI scene"
+    },
+    "verified_228": {
+      "gloss": "Information / guidance",
+      "tip": "Read the outlined rectangle, not the whole sign. “안내” means “information / guidance”.",
+      "location": "Jeonju Hanok Village · AI scene"
+    },
+    "verified_229": {
+      "gloss": "Centre",
+      "tip": "Read the outlined rectangle, not the whole sign. “센터” means “centre”.",
+      "location": "Jeju coast · AI scene"
+    },
+    "verified_230": {
+      "gloss": "Ansan",
+      "tip": "Read the outlined rectangle, not the whole sign. “안산” means “ansan”.",
+      "location": "Ikseon-dong · AI scene"
+    },
+    "verified_231": {
+      "gloss": "Gangdong",
+      "tip": "Read the outlined rectangle, not the whole sign. “강동” means “gangdong”.",
+      "location": "Myeongdong · AI scene"
+    },
+    "verified_232": {
+      "gloss": "Entrance",
+      "tip": "Follow this sign to enter a building or station.",
+      "location": "Seongsu · AI scene"
+    },
+    "verified_233": {
+      "gloss": "City hall",
+      "tip": "Read the outlined rectangle, not the whole sign. “시청” means “city hall”.",
+      "location": "Insadong · AI scene"
+    },
+    "verified_234": {
+      "gloss": "Emergency",
+      "tip": "Read the outlined rectangle, not the whole sign. “비상” means “emergency”.",
+      "location": "Gwangjang Market · AI scene"
+    },
+    "verified_235": {
+      "gloss": "City hall",
+      "tip": "Read the outlined rectangle, not the whole sign. “시청” means “city hall”.",
+      "location": "Hongdae · AI scene"
+    },
+    "verified_236": {
+      "gloss": "Market",
+      "tip": "Read the outlined rectangle, not the whole sign. “시장” means “market”.",
+      "location": "Haeundae · AI scene"
+    },
+    "verified_237": {
+      "gloss": "Airport",
+      "tip": "Read the outlined rectangle, not the whole sign. “공항” means “airport”.",
+      "location": "Nampo-dong · AI scene"
+    },
+    "verified_238": {
+      "gloss": "Seoul",
+      "tip": "Read the outlined rectangle, not the whole sign. “서울” means “seoul”.",
+      "location": "Jeonju Hanok Village · AI scene"
+    },
+    "verified_239": {
+      "gloss": "Express bus",
+      "tip": "Read the outlined rectangle, not the whole sign. “고속버스” means “express bus”.",
+      "location": "Jeju coast · AI scene"
+    },
+    "verified_240": {
+      "gloss": "Ssangmun",
+      "tip": "Read the outlined rectangle, not the whole sign. “쌍문” means “ssangmun”.",
+      "location": "Ikseon-dong · AI scene"
+    },
+    "verified_241": {
+      "gloss": "Boarding area",
+      "tip": "Read the outlined rectangle, not the whole sign. “타는 곳” means “boarding area”.",
+      "location": "Myeongdong · AI scene"
+    },
+    "verified_242": {
+      "gloss": "Transfer",
+      "tip": "Read the outlined rectangle, not the whole sign. “갈아타는 곳” means “transfer”.",
+      "location": "Seongsu · AI scene"
+    },
+    "verified_243": {
+      "gloss": "Boarding area",
+      "tip": "Read the outlined rectangle, not the whole sign. “타는 곳” means “boarding area”.",
+      "location": "Insadong · AI scene"
+    },
+    "verified_244": {
+      "gloss": "Route",
+      "tip": "Read the outlined rectangle, not the whole sign. “노선” means “route”.",
+      "location": "Seoul · AI scene"
+    },
+    "verified_245": {
+      "gloss": "Entrance / exit",
+      "tip": "This marks a doorway used for both entry and exit.",
+      "location": "Hongdae · AI scene"
+    },
+    "verified_246": {
+      "gloss": "Wangsimni",
+      "tip": "Read the outlined rectangle, not the whole sign. “왕십리” means “wangsimni”.",
+      "location": "Haeundae · AI scene"
+    },
+    "verified_247": {
+      "gloss": "District office",
+      "tip": "Read the outlined rectangle, not the whole sign. “구청” means “district office”.",
+      "location": "Nampo-dong · AI scene"
+    },
+    "verified_248": {
+      "gloss": "Travel ticket",
+      "tip": "Read the outlined rectangle, not the whole sign. “승차권” means “travel ticket”.",
+      "location": "Jeonju Hanok Village · AI scene"
+    },
+    "verified_249": {
+      "gloss": "Airport",
+      "tip": "Read the outlined rectangle, not the whole sign. “공항” means “airport”.",
+      "location": "Jeju coast · AI scene"
+    }
+  },
+  "quiz": {
+    "sq_1": {
+      "prompt": "You feel unwell and stop at this shop. Which request fits the main sign?",
+      "explanation": "약국 means pharmacy. You can ask about medicine here. The sign does not tell you which medicines are in stock.",
+      "choices": {
+        "choice_1": "Clean a jacket.",
+        "choice_2": "Repair a phone.",
+        "choice_3": "Ask about medicine.",
+        "choice_4": "Shorten a pair of trousers."
+      }
+    },
+    "sq_8": {
+      "prompt": "Your coat is dirty. Which request fits the service advertised on this sign?",
+      "explanation": "세탁소 is a laundry or dry-cleaning shop. Ask about cleaning your clothes and check the service and price with the staff.",
+      "choices": {
+        "choice_1": "Clean my coat.",
+        "choice_2": "Make a copy of my key.",
+        "choice_3": "Repair my phone.",
+        "choice_4": "Cut my hair."
+      }
+    },
+    "sq_20": {
+      "prompt": "Your trousers are too long. Which request fits this shop sign?",
+      "explanation": "수선 refers to repairing or altering clothes on this shop sign. You can ask about shortening trousers. The sign does not give a price.",
+      "choices": {
+        "choice_1": "Wash these trousers.",
+        "choice_2": "Exchange these trousers for a new pair.",
+        "choice_3": "Buy fabric for new trousers.",
+        "choice_4": "Make these trousers shorter."
+      }
+    },
+    "sq_109": {
+      "prompt": "You are deciding whether to visit this shop. What does the lit sign tell you?",
+      "explanation": "영업중 means open for business. This is the status shown in the photo, not a guarantee of current opening hours.",
+      "choices": {
+        "choice_1": "The shop is closed for the day.",
+        "choice_2": "The shop is open for business.",
+        "choice_3": "Visits are by appointment only.",
+        "choice_4": "The shop will open tomorrow."
+      }
+    },
+    "sq_128": {
+      "prompt": "You plan to shop on January 1. According to this notice, what should you expect?",
+      "explanation": "The notice says the store closes on the listed holidays, including 새해(1월 1일), New Year’s Day. This describes the photographed notice, not the store’s current policy.",
+      "choices": {
+        "choice_1": "The store opens one hour later.",
+        "choice_2": "The store stays open all night.",
+        "choice_3": "The store is closed.",
+        "choice_4": "Only customers with reservations may enter."
+      }
+    },
+    "sq_28": {
+      "prompt": "You want bread for breakfast. Which stop fits the sign in this photo?",
+      "explanation": "베이커리 means bakery. This is a place to look for bread and baked goods. The sign does not show which products are available today.",
+      "choices": {
+        "choice_1": "Look for bread at this shop.",
+        "choice_2": "Leave your clothes here for cleaning.",
+        "choice_3": "Buy a train ticket here.",
+        "choice_4": "Ask to book a room here."
+      }
+    },
+    "sq_117": {
+      "prompt": "You want to eat your meal somewhere else. Which request does 포장가능 say is possible?",
+      "explanation": "포장가능 means takeaway is available. You can ask for food to be packed instead of eating there. It does not mean takeaway is free.",
+      "choices": {
+        "choice_1": "Reserve a table for a group.",
+        "choice_2": "Send a parcel from the restaurant.",
+        "choice_3": "Get every menu item for free.",
+        "choice_4": "Have your food packed to take away."
+      }
+    },
+    "sq_121": {
+      "prompt": "You have finished one serving. What does the 무한리필 offer let you ask for?",
+      "explanation": "무한리필 means unlimited refills or servings under the restaurant’s offer. Check which items, prices and conditions apply. It does not mean everything is free.",
+      "choices": {
+        "choice_1": "A refund for an unfinished meal.",
+        "choice_2": "More servings of items included in the offer.",
+        "choice_3": "Every item on the menu free of charge.",
+        "choice_4": "All food packed for takeaway only."
+      }
+    },
+    "sq_32": {
+      "prompt": "You want to stop your car here briefly to wait. What does the sign tell you?",
+      "explanation": "주정차금지 means no stopping or parking. This sign does not show an exception for waiting inside the car.",
+      "choices": {
+        "choice_1": "You may stop if you stay inside the car.",
+        "choice_2": "You may park for one hour.",
+        "choice_3": "Stopping and parking are not allowed.",
+        "choice_4": "Only delivery vehicles may stop."
+      }
+    },
+    "sq_101": {
+      "prompt": "You are about to enter this area. What should you understand from this notice?",
+      "explanation": "CCTV 촬영중 means CCTV recording is in progress. It tells you about recording in the area, not whether someone is watching the cameras live.",
+      "choices": {
+        "choice_1": "Cameras are recording the area.",
+        "choice_2": "Visitors are not allowed to take any photos.",
+        "choice_3": "You must register your own camera.",
+        "choice_4": "Staff will take a portrait of every visitor."
+      }
+    },
+    "sq_134": {
+      "prompt": "You have no permission to enter. What should you do when you see this sign?",
+      "explanation": "무단출입금지 means no entry without permission. An open gate does not mean you have permission to enter.",
+      "choices": {
+        "choice_1": "Enter only at night.",
+        "choice_2": "Enter if the gate is open.",
+        "choice_3": "Follow other visitors inside.",
+        "choice_4": "Do not enter without permission."
+      }
+    },
+    "sq_147": {
+      "prompt": "You are waiting by this entrance and want to smoke. What does this sign require?",
+      "explanation": "흡연금지 means no smoking. 출입구앞 identifies the area in front of the entrance. 흡연 alone means smoking; 금지 makes it a prohibition.",
+      "choices": {
+        "choice_1": "Smoke only while standing.",
+        "choice_2": "Do not smoke at this entrance.",
+        "choice_3": "Smoke only at night.",
+        "choice_4": "Ask another visitor before smoking here."
+      }
+    },
+    "sq_150": {
+      "prompt": "You see this notice beside a structure. What should you understand?",
+      "explanation": "재난위험시설 identifies a facility with a safety risk. The notice asks people nearby to be careful. Do not assume it is safe because people can walk past it. This question describes the notice, not the structure’s current condition.",
+      "choices": {
+        "choice_1": "The structure is newly opened to visitors.",
+        "choice_2": "Parking spaces are reserved here.",
+        "choice_3": "The structure has a safety warning, so take care nearby.",
+        "choice_4": "A public event is taking place here."
+      }
+    },
+    "sq_167": {
+      "prompt": "You need to find the 소화기. Where does the red marker direct you to look?",
+      "explanation": "소화기 means fire extinguisher. The downward arrow marks its location below the sign. This is a location marker, not an instruction on how to use it.",
+      "choices": {
+        "choice_1": "Below the marker.",
+        "choice_2": "Above the marker.",
+        "choice_3": "To the left of the marker.",
+        "choice_4": "To the right of the marker."
+      }
+    },
+    "sq_2": {
+      "prompt": "You need to use the toilet before continuing your trip. Which action fits this sign?",
+      "explanation": "화장실 means restroom or toilet. Use this sign to find toilet facilities. The photo does not show opening hours or an access fee.",
+      "choices": {
+        "choice_1": "Go here to buy a ticket.",
+        "choice_2": "Go here to wait for a train.",
+        "choice_3": "Go here to refill drinking water.",
+        "choice_4": "Look here for the restroom."
+      }
+    },
+    "sq_107": {
+      "prompt": "You are looking for the shop on this sign. Which floor should you go to?",
+      "explanation": "층 means floor, and 2층 means the second floor. Read the number together with 층 to find the correct level.",
+      "choices": {
+        "choice_1": "The first floor.",
+        "choice_2": "The second floor.",
+        "choice_3": "The third floor.",
+        "choice_4": "The basement."
+      }
+    },
+    "sq_127": {
+      "prompt": "You want to enter this building. Which action fits the small sign above the doorway?",
+      "explanation": "입구 means entrance. It identifies where people enter. The sign does not state whether admission requires a ticket.",
+      "choices": {
+        "choice_1": "Use this door only if you are a staff member.",
+        "choice_2": "Use this door to reach a storage room.",
+        "choice_3": "Use this doorway to enter the building.",
+        "choice_4": "Use this door only to leave the building."
+      }
+    },
+    "sq_160": {
+      "prompt": "You have a bag of rubbish. What does this banner tell you to do at this spot?",
+      "explanation": "이곳은 쓰레기를 버리는 곳이 아닙니다 means this is not a place to leave rubbish. Read the whole sentence: 쓰레기 alone does not identify a collection point.",
+      "choices": {
+        "choice_1": "Do not leave your rubbish here.",
+        "choice_2": "Leave it here after dark.",
+        "choice_3": "Leave it beside the steps.",
+        "choice_4": "Leave only food waste here."
+      }
+    },
+    "sq_216": {
+      "prompt": "You want to take a photo of this facility. What does the notice say?",
+      "explanation": "The notice prohibits 무단 사진 촬영, taking photos without permission. Using a phone or turning off the flash does not remove that restriction.",
+      "choices": {
+        "choice_1": "Photos are allowed if you use a phone.",
+        "choice_2": "Photos are allowed if you turn off the flash.",
+        "choice_3": "Only photos of staff are prohibited.",
+        "choice_4": "Do not photograph the facility without permission."
+      }
+    },
+    "sq_135": {
+      "prompt": "You have arrived and want to find your way around. What help does this board provide?",
+      "explanation": "관람안내 means visitor information. The floor maps help visitors understand the layout and plan where to go inside.",
+      "choices": {
+        "choice_1": "Train departure times.",
+        "choice_2": "Visitor information and floor maps.",
+        "choice_3": "Laundry service prices.",
+        "choice_4": "Bus ticket discounts."
+      }
+    },
+    "sq_154": {
+      "prompt": "You are planning a meal for a group. What does this sign invite you to do?",
+      "explanation": "단체예약환영 means group reservations are welcome. Ask about availability and conditions. It does not guarantee a table or a discount.",
+      "choices": {
+        "choice_1": "Arrive without checking because a table is guaranteed.",
+        "choice_2": "Expect a free meal for the whole group.",
+        "choice_3": "Contact the restaurant about a group reservation.",
+        "choice_4": "Order takeaway only."
+      }
+    },
+    "sq_132": {
+      "prompt": "You want to leave the station. Which action matches the yellow sign?",
+      "explanation": "나가는 곳 means way out. The arrow points left in this photo. Follow it to find the exit route.",
+      "choices": {
+        "choice_1": "Follow the left arrow toward the way out.",
+        "choice_2": "Follow the right arrow toward the way out.",
+        "choice_3": "Stay on the platform to change trains.",
+        "choice_4": "Look for a ticket machine at this sign."
+      }
+    },
+    "sq_188": {
+      "prompt": "You want to know when a train will arrive or leave. Which information should you read on this board?",
+      "explanation": "열차시각안내 means train-time information. The board provides train times. You do not need to read a specific departure time to answer this question.",
+      "choices": {
+        "choice_1": "Parking hours.",
+        "choice_2": "Baggage size limits.",
+        "choice_3": "Ticket discount rules.",
+        "choice_4": "Train times."
+      }
+    },
+    "sq_217": {
+      "prompt": "You need to change to Line 3. Which action matches this sign?",
+      "explanation": "갈아타는 곳 means transfer area. The number 3 identifies Line 3. Follow this sign when changing to that line.",
+      "choices": {
+        "choice_1": "Leave the station and find a bus stop.",
+        "choice_2": "Follow the transfer arrow for Line 3.",
+        "choice_3": "Stay on the same train without changing.",
+        "choice_4": "Go to the ticket refund counter."
+      }
+    },
+    "sq_224": {
+      "prompt": "You are ready to board a train. What area does this sign help you find?",
+      "explanation": "타는 곳 identifies the place to board. At a station, it guides passengers toward the train boarding area. Check the destination signs before choosing a direction.",
+      "choices": {
+        "choice_1": "The lost-property office.",
+        "choice_2": "The street exit.",
+        "choice_3": "The train boarding area.",
+        "choice_4": "The ticket refund counter."
+      }
+    },
+    "sq_227": {
+      "prompt": "During the maintenance described in this notice, how are passengers asked to move between levels?",
+      "explanation": "정비안내 is a maintenance notice. It asks passengers to use 계단, the stairs, during maintenance. This refers to the photographed notice, not the escalator’s current condition.",
+      "choices": {
+        "choice_1": "Use the stairs.",
+        "choice_2": "Use the escalator as usual.",
+        "choice_3": "Wait on the escalator.",
+        "choice_4": "Ask staff to restart the escalator immediately."
+      }
+    },
+    "sq_12": {
+      "prompt": "You want to join the music club advertised here. What does the notice invite you to do?",
+      "explanation": "회원을 모집합니다 means the club is recruiting members. The contact details let you ask about joining; the sign does not promise free lessons.",
+      "choices": {
+        "choice_1": "Contact the club about becoming a member.",
+        "choice_2": "Collect a parcel from the shop.",
+        "choice_3": "Apply for a train ticket refund.",
+        "choice_4": "Ask the club to clean your clothes."
+      }
+    },
+    "sq_23": {
+      "prompt": "You are walking while looking at your phone. What change does this notice ask for?",
+      "explanation": "보행 중 스마트폰 주의 warns about smartphone use while walking. Watch your surroundings. It is not a general ban on phones in buildings.",
+      "choices": {
+        "choice_1": "Walk faster while reading your phone.",
+        "choice_2": "Use your phone only in the road.",
+        "choice_3": "Stop using all phones inside buildings.",
+        "choice_4": "Pay attention to your surroundings while walking."
+      }
+    },
+    "sq_24": {
+      "prompt": "You came to see museum exhibits. Which next step fits this entrance sign?",
+      "explanation": "국립중앙박물관 identifies the National Museum of Korea. The sign helps you identify the museum; it does not tell you admission prices or opening hours.",
+      "choices": {
+        "choice_1": "Look for visitor information for the museum.",
+        "choice_2": "Look for a bus boarding queue.",
+        "choice_3": "Ask to book a guest room.",
+        "choice_4": "Ask to wash a coat."
+      }
+    },
+    "sq_29": {
+      "prompt": "You need a shop late at night. What opening schedule is advertised on this sign?",
+      "explanation": "24시 OPEN advertises 24-hour opening at this 편의점, a convenience store. This describes the photographed sign rather than a verified current schedule.",
+      "choices": {
+        "choice_1": "Open for 24 minutes a day.",
+        "choice_2": "Open 24 hours.",
+        "choice_3": "Open only on the 24th of each month.",
+        "choice_4": "Closed every night."
+      }
+    },
+    "sq_30": {
+      "prompt": "You need somewhere to stay overnight. Which request fits this sign?",
+      "explanation": "여인숙 means an inn or lodging house. You can ask about a room, but this sign does not show availability, price or facilities.",
+      "choices": {
+        "choice_1": "Ask to reserve a bowling lane.",
+        "choice_2": "Ask to shorten your trousers.",
+        "choice_3": "Ask whether a room is available.",
+        "choice_4": "Ask to buy a subway pass."
+      }
+    },
+    "sq_31": {
+      "prompt": "You want to travel within the city by bus. What does this stop sign help you find?",
+      "explanation": "시내 버스 identifies city bus service. The sign does not show that every city bus stops here; check the route before boarding.",
+      "choices": {
+        "choice_1": "An intercity train platform.",
+        "choice_2": "An airport check-in desk.",
+        "choice_3": "A taxi-only waiting area.",
+        "choice_4": "A city bus stop."
+      }
+    },
+    "sq_34": {
+      "prompt": "Your ticket is for Gate 1. What boarding time is shown for that gate in this photo?",
+      "explanation": "탑승구 means boarding gate and 탑승시각 means boarding time. Gate 1 shows 15:45; 15:40 belongs to Gate 2. These are the times in the photograph.",
+      "choices": {
+        "choice_1": "15:40.",
+        "choice_2": "14:45.",
+        "choice_3": "15:45.",
+        "choice_4": "16:40."
+      }
+    },
+    "sq_35": {
+      "prompt": "You want to browse market stalls. Which action fits the large entrance sign?",
+      "explanation": "속초관광시장 identifies a market. The sign helps you find the market, but does not state the hours or what each stall sells today.",
+      "choices": {
+        "choice_1": "Join an airport security queue here.",
+        "choice_2": "Go here for a hospital appointment.",
+        "choice_3": "Enter a train boarding gate here.",
+        "choice_4": "Look for the market entrance here."
+      }
+    },
+    "sq_36": {
+      "prompt": "You need to ask where to report a lost item. Which request fits the building sign?",
+      "explanation": "경찰 means police. A police facility is a relevant place to ask about reporting a lost item. The sign does not show a particular service counter or its hours.",
+      "choices": {
+        "choice_1": "Ask the police about making a report.",
+        "choice_2": "Ask for a restaurant menu.",
+        "choice_3": "Ask to repair a washing machine.",
+        "choice_4": "Ask to book a hotel room."
+      }
+    },
+    "sq_102": {
+      "prompt": "Your trainers need cleaning. What service does the main sign advertise?",
+      "explanation": "운동화 means trainers or sneakers, and 빨래방 identifies a laundry. This sign advertises washing trainers, shoes and bedding; ask the staff about your item and the price.",
+      "choices": {
+        "choice_1": "Selling tickets for a sports event.",
+        "choice_2": "Repairing the road outside.",
+        "choice_3": "Washing items such as trainers.",
+        "choice_4": "Taking hotel reservations."
+      }
+    },
+    "sq_108": {
+      "prompt": "You have an electrical item that needs repair. Which enquiry fits the words on this door?",
+      "explanation": "출장 상담 수리 advertises visits, consultation and repair at an electrical business. Ask which repairs they offer; the notice does not guarantee repair of every item.",
+      "choices": {
+        "choice_1": "Ask about repair and a possible visit.",
+        "choice_2": "Ask about a group meal reservation.",
+        "choice_3": "Ask to change a train ticket.",
+        "choice_4": "Ask for museum opening times."
+      }
+    },
+    "sq_118": {
+      "prompt": "You want to order a beer. Which drink listed on the window matches your request?",
+      "explanation": "맥주 means beer. The window lists 소주 and 맥주 as different drinks. It does not show a price or serving size.",
+      "choices": {
+        "choice_1": "A coffee, please.",
+        "choice_2": "A cup of tea, please.",
+        "choice_3": "A beer, please.",
+        "choice_4": "An orange juice, please."
+      }
+    },
+    "sq_142": {
+      "prompt": "You notice an item that seems suspicious in a transport area. What action does the left notice ask you to take?",
+      "explanation": "테러 의심 인물 물품 신고 안내 asks people to report suspected terrorism-related people or items. It says to report promptly using the listed contacts. Follow current local guidance; the app has not verified that the photographed numbers are still current.",
+      "choices": {
+        "choice_1": "Take the item home.",
+        "choice_2": "Leave a note and ignore it.",
+        "choice_3": "Report it promptly using the listed contact information.",
+        "choice_4": "Throw the item into a rubbish bin."
+      }
+    },
+    "sq_151": {
+      "prompt": "You are near this construction area. What risk does the right-hand warning tell you to watch for?",
+      "explanation": "화기주의 and 불조심 warn about ignition sources and fire. This is a safety warning, not information about a service or opening time.",
+      "choices": {
+        "choice_1": "Unlimited food refills.",
+        "choice_2": "A change in train fares.",
+        "choice_3": "A closed museum exhibition.",
+        "choice_4": "Fire and sources of ignition."
+      }
+    },
+    "sq_156": {
+      "prompt": "You are looking for the ASEAN-Korea Centre. Which floor is shown on this sign?",
+      "explanation": "The sign identifies 한-아세안센터 and shows 8F, meaning the eighth floor. It gives a location, not opening hours or permission to enter.",
+      "choices": {
+        "choice_1": "The eighth floor.",
+        "choice_2": "The first floor.",
+        "choice_3": "The third floor.",
+        "choice_4": "The basement."
+      }
+    },
+    "sq_182": {
+      "prompt": "You want to go toward Toseong-dong. Which exits does the overhead sign point you toward?",
+      "explanation": "방면 means toward or in the direction of. The overhead sign pairs 토성동 방면 with exits 5–8 and a right arrow; do not confuse it with the nearby station name.",
+      "choices": {
+        "choice_1": "Exits 1, 2, 3 and 4, to the left.",
+        "choice_2": "Only Exit 8, to the left.",
+        "choice_3": "Exits 5, 6, 7 and 8, to the right.",
+        "choice_4": "Only Exit 5, straight ahead."
+      }
+    },
+    "sq_193": {
+      "prompt": "Your journey continues beyond the station shown as 일광. What does 당역종착 tell you about a train marked this way?",
+      "explanation": "당역종착 means the train terminates at this station. If you need to go farther, check an onward service instead of assuming this train continues.",
+      "choices": {
+        "choice_1": "It skips this station without stopping.",
+        "choice_2": "It finishes its service at this station.",
+        "choice_3": "It is a direct service to the airport.",
+        "choice_4": "It continues through every later station."
+      }
+    },
+    "sq_199": {
+      "prompt": "You need instructions for the portable evacuation stairs. Which notice should you consult?",
+      "explanation": "이동식 피난계단 사용 안내 identifies instructions for portable evacuation stairs. Consult the full notice and staff instructions; this quiz does not teach the operating procedure.",
+      "choices": {
+        "choice_1": "The station-name circle headed 남산.",
+        "choice_2": "The exit-direction sign headed 두실 방면.",
+        "choice_3": "The location marker headed 소화기.",
+        "choice_4": "The notice headed 이동식 피난계단 사용 안내."
+      }
+    },
+    "sq_208": {
+      "prompt": "A teenager plans to use the business at 08:30. Is that within the youth-use hours shown on this notice?",
+      "explanation": "청소년 이용가능시간 refers to the hours when young people may use the business. The visible starting time is 오전 09:00, so 08:30 is before that time. This is not the cosmetics shop’s opening schedule.",
+      "choices": {
+        "choice_1": "No. The listed starting time is 09:00.",
+        "choice_2": "Yes. The notice says access starts at 08:00.",
+        "choice_3": "Yes. The notice says all ages may enter 24 hours a day.",
+        "choice_4": "No. The notice bans teenagers at every time."
+      }
+    },
+    "sq_213": {
+      "prompt": "You want to report a problem with the road. What is the phone number on the blue sign for?",
+      "explanation": "도로 불편신고 identifies reporting road-related problems. The number is part of the photographed notice; the app has not verified that it is still current.",
+      "choices": {
+        "choice_1": "Reserving a restaurant table.",
+        "choice_2": "Reporting road problems.",
+        "choice_3": "Checking a train seat reservation.",
+        "choice_4": "Joining a sports club."
+      }
+    },
+    "sq_234": {
+      "prompt": "During an emergency, you need portable lighting. What does the small label above the equipment identify?",
+      "explanation": "휴대용비상조명등 means portable emergency lighting. Read the equipment instructions and follow staff guidance; the label alone is not an operating manual.",
+      "choices": {
+        "choice_1": "A ticket vending machine.",
+        "choice_2": "A drinking-water tap.",
+        "choice_3": "Portable emergency lights.",
+        "choice_4": "A phone charging station."
+      }
+    },
+    "sq_244": {
+      "prompt": "You need to plan your subway route and check fares. What information does this board provide?",
+      "explanation": "노선도 is a route map and 요금안내도 provides fare information. You can use this board to check routes and fares; this question does not require reading a specific fare.",
+      "choices": {
+        "choice_1": "A route map and fare information.",
+        "choice_2": "Restaurant menus and food prices.",
+        "choice_3": "Hotel rooms and check-in times.",
+        "choice_4": "Laundry services and cleaning prices."
+      }
+    },
+    "sq_248": {
+      "prompt": "Before buying a train ticket, you look at the board marked 승차권 발매현황. What should you check there?",
+      "explanation": "승차권 means travel ticket and 발매현황 refers to ticket sales status. The board shows seat-status information for services. Do not assume a seat is available without checking the relevant service.",
+      "choices": {
+        "choice_1": "Ticket sale and seat-availability information.",
+        "choice_2": "A restaurant’s refill offer.",
+        "choice_3": "A list of hotel room facilities.",
+        "choice_4": "Rules for disposing of rubbish."
+      }
+    },
+    "sq_207": {
+      "prompt": "You are visiting the protected tree described here. What behaviour fits the request near the end of the Korean text?",
+      "explanation": "The notice asks visitors to take special care not to damage the tree. Enjoy the site without harming it; the notice does not say that photography is prohibited.",
+      "choices": {
+        "choice_1": "Scratch your name into the tree.",
+        "choice_2": "Break off a branch as a souvenir.",
+        "choice_3": "Remove part of the bark to examine it.",
+        "choice_4": "Take care not to damage the tree."
+      }
+    }
+  },
+  "ui": {
+    "learn": "Learn Signs",
+    "review": "Review",
+    "settings": "Settings",
+    "quiz": "Situation Quiz",
+    "welcome_title": "Read signs. Feel at home in Korea.",
+    "welcome_body": "Learn the Korean words you will see around you.",
+    "next": "Next",
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "continue": "Continue",
+    "start": "Start",
+    "interests": "Choose your interests",
+    "skip": "Skip — explore everything",
+    "save": "Save",
+    "level": "Difficulty",
+    "low": "Easy",
+    "medium": "Medium",
+    "high": "Hard",
+    "categories": "Categories",
+    "select_all": "Select all",
+    "clear_all": "Clear all",
+    "number": "Number of signs",
+    "available": "Available",
+    "none": "No signs match. Try another difficulty or category.",
+    "shortage": "Fewer signs match. This session uses all available signs, with no repeats.",
+    "session_conflict": "A session is waiting for you. Continue it or start a new session?",
+    "replace": "Start a new session",
+    "question": "What does this sign mean?",
+    "unknown": "I don’t know",
+    "known": "I know this",
+    "undo": "Undo last answer",
+    "listen": "Listen",
+    "playing": "Stop audio",
+    "finish": "Finish session",
+    "paused": "Pause this session?",
+    "leave": "Save and leave",
+    "meaning": "Let’s learn this sign",
+    "practice_tip": "Continue to add this word to your practice list.",
+    "whole_photo": "Whole photo",
+    "focus_word": "Focus on word",
+    "zoom": "Enlarge photo",
+    "credits": "Image generation details",
+    "generated": "Fictional Korean street scenes created with AI for learning. They do not show actual businesses, current schedules or visitor ratings.",
+    "result": "Session complete",
+    "answered": "Answered",
+    "correct": "Correct",
+    "wrong": "Not quite",
+    "repeat": "Practice these again",
+    "change_count": "Choose number of questions",
+    "all": "All",
+    "new": "New",
+    "practice": "Practice",
+    "learned": "Learned",
+    "due": "Ready to review",
+    "empty_review": "You’re all caught up. Try another category or learn more signs.",
+    "next_review": "Next review",
+    "roman": "Show romanization",
+    "privacy": "Privacy and content information",
+    "voice": "Pronunciation voice: Soye · Typecast",
+    "ready": "Audio ready",
+    "version": "App version",
+    "replay": "Replay welcome",
+    "reset": "Reset learning progress",
+    "reset_body": "Remove learning answers and the current learning session? Your interests, preferences, language and quiz stay. This cannot be undone.",
+    "free": "180 signs, free to learn.",
+    "free_body": "All photographs and pronunciation. Unlimited practice.",
+    "quiz_intro": "Read the scene and choose an action. All 50 questions are free.",
+    "quiz_count": "How many questions?",
+    "quiz_retry": "Try a new quiz",
+    "quiz_replace": "Replace your unfinished quiz?",
+    "quiz_invalid": "Saved quiz cannot be resumed. Start a new quiz after confirmation.",
+    "wrong_review": "Review missed questions",
+    "home_title": "It’s all around you.",
+    "home_body": "Get to know the words hiding in plain sight.",
+    "collection": "Choose your surroundings",
+    "transport": "Transport",
+    "food": "Food & cafés",
+    "shopping": "Shopping & daily life",
+    "stays": "Stays & sightseeing",
+    "safety": "Safety",
+    "public": "Public places",
+    "photo_error": "Photo unavailable. Try again.",
+    "audio_error": "Audio unavailable. Tap Listen to try again.",
+    "save_error": "Could not save. Your previous records are safe. Try again.",
+    "retry": "Try again",
+    "import": "Import web progress",
+    "export": "Export progress",
+    "import_intro": "Export from the original browser, then select that JSON file here. This replaces app records after confirmation.",
+    "import_preview": "Check before importing",
+    "import_apply": "Replace records and import",
+    "import_success": "Records imported. Continue learning from Home.",
+    "import_error": "This file cannot be imported. No records were changed.",
+    "restore": "Restore pre-import records",
+    "restore_body": "Replace current records with the saved pre-import snapshot?",
+    "delete_backup": "Delete recovery snapshot",
+    "confirm": "Confirm",
+    "language": "App language",
+    "local_data": "No account, analytics or server upload. Records stay in this app. Uninstalling removes local records. Export files can contain learning history; keep or delete them yourself.",
+    "voice_rights": "Created using Typecast. Existing free-plan recordings are for non-commercial testing. Distribution terms need review before release.",
+    "no_reviews_category": "No reviews in this category",
+    "read_hint": "Swipe left to see the meaning; swipe right if you know it.",
+    "start_learning": "Start a session",
+    "start_quiz": "Start quiz",
+    "minutes": "min",
+    "locale_error": "Records are saved. Language setup is pending; retry to finish.",
+    "storage_error": "Saved records could not be opened. Original files are preserved. Retry or use a repaired app version; no records have been reset.",
+    "image_credit": "Created with OpenAI image generation.",
+    "resume_progress": "Continue · %1$d/%2$d",
+    "review_total": "Review · %1$d",
+    "available_count": "Available: %1$d",
+    "session_estimate": "%1$d · about %2$d min",
+    "start_count": "Start · %1$d",
+    "answered_count": "Answered: %1$d",
+    "known_count": "I know this: %1$d",
+    "practice_count": "Practice again: %1$d",
+    "due_count": "Due for review: %1$d",
+    "position": "%1$d / %2$d",
+    "ready_count": "%1$d / %2$d ready",
+    "correct_count": "Correct: %1$d / %2$d",
+    "current_records": "Current records",
+    "incoming_records": "Records in this file",
+    "quiz_answer_count": "Quiz answers saved: %1$d",
+    "collection_eyebrow": "THE EVERYDAY KOREAN COLLECTION"
+  },
+  "languageName": "English"
+}

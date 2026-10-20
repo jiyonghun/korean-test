@@ -1,10 +1,21 @@
 plugins {
-    id("com.android.application") version "8.13.2" apply false
-    id("com.android.library") version "8.13.2" apply false
-    kotlin("android") version "2.2.21" apply false
-    kotlin("jvm") version "2.2.21" apply false
-    kotlin("plugin.serialization") version "2.2.21" apply false
-    id("org.jetbrains.kotlin.plugin.compose") version "2.2.21" apply false
-    id("com.google.dagger.hilt.android") version "2.57.2" apply false
-    id("com.google.devtools.ksp") version "2.2.21-2.0.4" apply false
+    alias(libs.plugins.android.application) apply false
+    alias(libs.plugins.android.library) apply false
+    alias(libs.plugins.kotlin.android) apply false
+    alias(libs.plugins.kotlin.jvm) apply false
+    alias(libs.plugins.kotlin.serialization) apply false
+    alias(libs.plugins.kotlin.compose) apply false
+    alias(libs.plugins.hilt) apply false
+    alias(libs.plugins.ksp) apply false
+}
+allprojects { dependencyLocking { lockAllConfigurations() } }
+
+
+val formatter by configurations.creating { isTransitive = false }
+dependencies { formatter("com.facebook:ktfmt:0.54:jar-with-dependencies") }
+tasks.register<JavaExec>("formatKotlin") {
+    classpath = formatter
+    mainClass.set("com.facebook.ktfmt.cli.Main")
+    args("--kotlinlang-style")
+    args(fileTree(rootDir) { include("**/src/**/*.kt"); exclude("**/build/**") }.files.map { it.absolutePath }.sorted())
 }
