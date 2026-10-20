@@ -32,6 +32,13 @@ class LearningRulesTest {
         val reset=Rules.resetLearning(s)
         assertTrue(reset.progress.isEmpty()); assertEquals(s.quiz,reset.quiz); assertEquals(s.settings,reset.settings)
     }
+    @Test fun sourceDifficultyIdsAreAcceptedAndExplicitNewCardsStayFirst() {
+        val card=Card("a","public","안내","annae","low","a.jpg","AI",listOf(0f,0f,1f,1f),100,100)
+        val options=SessionOptions(level="low",categories=listOf("public"))
+        assertEquals(listOf(card), Rules.candidates(listOf(card),AppState(),options,"learn",day))
+        val state=AppState(progress=mapOf("a" to Progress(),"b" to Progress(status="learned",last=0)))
+        assertEquals("a",Rules.candidates(listOf(card.copy(id="b"),card),state,options,"learn",day).first().id)
+    }
     @Test fun nextLayersAreActualUpcomingCards() {
         for(n in 1..30) for(i in 0 until n) {
             val s=LearningSession(ids=(0 until n).map(Int::toString), index=i)

@@ -21,10 +21,10 @@ object Rules {
     fun due(p:Progress,today:LocalDate)=p.status=="practice" || p.date?.let{LocalDate.parse(it)<=today}==true
     fun review(cards:List<Card>,state:AppState,today:LocalDate)=cards.filter{state.progress[it.id]?.let{p->due(p,today)}==true}.sortedWith(compareBy<Card>{if(state.progress.getValue(it.id).status=="practice")0 else 1}.thenBy{state.progress.getValue(it.id).date?:""}.thenBy{state.progress.getValue(it.id).last}.thenBy{it.id})
     fun candidates(cards:List<Card>,state:AppState,options:SessionOptions,mode:String,today:LocalDate):List<Card> {
-        require(options.count in listOf(10,20,30)); require(options.level in listOf("easy","medium","hard"));require(options.categories.isNotEmpty() && options.categories.all{it in CATEGORIES})
+        require(options.count in listOf(10,20,30)); require(options.level in listOf("low","medium","high"));require(options.categories.isNotEmpty() && options.categories.all{it in CATEGORIES})
         val allowed=when(mode){"review"->review(cards,state,today).map{it.id}.toSet();"repeat"->state.learning?.actions?.filter{it.j=="practice"}?.map{it.id}?.toSet()?:emptySet();else->cards.map{it.id}.toSet()}
         val selected=cards.filter{it.id in allowed && it.level==options.level && it.category in options.categories}
-        return if(mode=="review")review(selected,state,today) else selected.sortedWith(compareBy<Card>{if(state.progress[it.id]?.status==null)0 else 1}.thenBy{state.progress[it.id]?.last?:0}.thenBy{it.id})
+        return if(mode=="review")review(selected,state,today) else selected.sortedWith(compareBy<Card>{if((state.progress[it.id]?.status?:"new")=="new")0 else 1}.thenBy{state.progress[it.id]?.last?:0}.thenBy{it.id})
     }
     fun startLearning(state:AppState,ids:List<String>,options:SessionOptions,source:String)=state.copy(settings=state.settings.copy(recent=options),learning=LearningSession(ids=ids.distinct().take(options.count),source=source,options=options)).also{require(it.learning!!.ids.isNotEmpty())}
     fun <T> shuffled(items:List<T>,random:RandomSource):List<T> {

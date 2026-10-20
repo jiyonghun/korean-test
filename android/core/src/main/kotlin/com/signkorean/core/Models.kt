@@ -5,7 +5,7 @@ import kotlinx.coroutines.flow.Flow
 import java.time.LocalDate
 
 @Serializable data class Progress(val status:String="new",val known:Int=0,val practice:Int=0,val streak:Int=0,val date:String?=null,val last:Long=0)
-@Serializable data class SessionOptions(val level:String="easy",val count:Int=10,val categories:List<String> = CATEGORIES)
+@Serializable data class SessionOptions(val level:String="low",val count:Int=10,val categories:List<String> = CATEGORIES)
 @Serializable data class Settings(val onboard:Boolean=false,val interests:List<String> = CATEGORIES,val roman:Boolean=false,val recent:SessionOptions=SessionOptions())
 @Serializable data class LearningAction(val id:String,val j:String,val before:Progress?=null)
 @Serializable data class LearningSession(val ids:List<String>,val index:Int=0,val name:String="Mixed signs",val source:String="home",val actions:List<LearningAction> = emptyList(),val undo:Boolean=false,val options:SessionOptions=SessionOptions()) {
