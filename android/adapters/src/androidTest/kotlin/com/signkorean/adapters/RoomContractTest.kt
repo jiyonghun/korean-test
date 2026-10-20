@@ -15,6 +15,45 @@ import org.junit.runner.RunWith
 class RoomContractTest {
     private lateinit var db: LearningDatabase
     private lateinit var store: RoomStateRepository
+    private val catalog =
+        object : ContentCatalog {
+            override val languages = mapOf("en" to "English")
+            override val cards =
+                listOf("a", "b").map {
+                    Card(
+                        it,
+                        "public",
+                        "안내",
+                        "annae",
+                        "low",
+                        "x.jpg",
+                        "AI",
+                        listOf(0f, 0f, 1f, 1f),
+                        100,
+                        100,
+                    )
+                }
+            override val questions =
+                (1..5).map {
+                    Question(
+                        "q$it",
+                        "a",
+                        "Prompt",
+                        listOf("a", "b", "c", "d").map { Choice(it, it) },
+                        "a",
+                        "Explain",
+                        listOf(0f, 0f, 1f, 1f),
+                    )
+                }
+
+            override fun cardText(id: String, locale: String) = CardText("Info", "Tip")
+
+            override fun question(id: String, locale: String) = questions.single { it.id == id }
+
+            override fun audio(korean: String): String? = null
+
+            override fun text(key: String, locale: String) = key
+        }
 
     @Before
     fun prepare() {
@@ -24,13 +63,31 @@ class RoomContractTest {
                     LearningDatabase::class.java,
                 )
                 .build()
-        store = RoomStateRepository(db)
+        store = RoomStateRepository(db, catalog)
     }
 
     @After
     fun close() {
         db.close()
     }
+
+    @Test
+    fun malformedStoredReferencesAreRejectedWithoutDeletingTheRow() =
+        runBlocking<Unit> {
+            val bad = AppState(learning = LearningSession(listOf("unknown")))
+            val payload = kotlinx.serialization.json.Json.encodeToString(bad)
+            db.snapshots().put(SnapshotEntity(revision = 0, payload = payload))
+            try {
+                store.read()
+                fail("Invalid reference accepted")
+            } catch (_: IllegalArgumentException) {}
+            assertEquals(payload, db.snapshots().read()!!.payload)
+            try {
+                store.update { AppState() }
+                fail("Invalid source overwritten")
+            } catch (_: IllegalArgumentException) {}
+            assertEquals(payload, db.snapshots().read()!!.payload)
+        }
 
     @Test
     fun revisionAndOperationReceiptsPreventDuplicateWrites() =
@@ -68,7 +125,14 @@ class RoomContractTest {
                     settings = Settings(onboard = true, roman = true),
                     progress = mapOf("a" to Progress()),
                     learning = LearningSession(listOf("a")),
-                    quiz = QuizSession(listOf("q")),
+                    quiz =
+                        Rules.createQuiz(
+                            catalog.questions,
+                            5,
+                            object : RandomSource {
+                                override fun nextInt(bound: Int) = 0
+                            },
+                        ),
                 )
             }
             val after = store.update { Rules.resetLearning(it) }
@@ -85,7 +149,7 @@ class RoomContractTest {
             val name = "contract-reopen.db"
             context.deleteDatabase(name)
             val disk = Room.databaseBuilder(context, LearningDatabase::class.java, name).build()
-            val r = RoomStateRepository(disk)
+            val r = RoomStateRepository(disk, catalog)
             r.update { it.copy(learning = LearningSession(listOf("a", "b"))) }
             val committed =
                 r.update {
@@ -93,7 +157,7 @@ class RoomContractTest {
                 }
             disk.close()
             val reopened = Room.databaseBuilder(context, LearningDatabase::class.java, name).build()
-            assertEquals(committed, RoomStateRepository(reopened).read())
+            assertEquals(committed, RoomStateRepository(reopened, catalog).read())
             reopened.close()
             context.deleteDatabase(name)
         }
@@ -152,7 +216,7 @@ class RoomContractTest {
                     .openHelperFactory(PreservingOpenHelperFactory())
                     .build()
             try {
-                RoomStateRepository(damaged).read()
+                RoomStateRepository(damaged, catalog).read()
                 fail("Corruption was not detected")
             } catch (_: Exception) {} finally {
                 damaged.close()

@@ -58,6 +58,24 @@ class LegacyImportTest {
         }
 
     @Test
+    fun legacyObjectKeyOrderCannotBypassSemanticDuplicateDetection() {
+        val raw = Json.parseToJsonElement(javaClass.getResource("/web-progress.json")!!.readText())
+        fun reversed(element: JsonElement): JsonElement =
+            when (element) {
+                is JsonObject ->
+                    JsonObject(
+                        element.entries.reversed().associate { it.key to reversed(it.value) }
+                    )
+                is JsonArray -> JsonArray(element.map { reversed(it) })
+                else -> element
+            }
+        assertEquals(
+            WebProgressCodec.inspect(raw.toString().toByteArray(), catalog, 0).digest,
+            WebProgressCodec.inspect(reversed(raw).toString().toByteArray(), catalog, 0).digest,
+        )
+    }
+
+    @Test
     fun realJavascriptExportResumesLearningQuizAndUndo() {
         val file = javaClass.getResource("/web-progress.json")!!.readBytes()
         val p = WebProgressCodec.inspect(file, catalog, 0)

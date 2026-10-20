@@ -37,13 +37,13 @@
 | Q-01 | 자동 확인 | 100 고정 seed, 50개 중 10개 무중복·ID 채점, 콘텐츠 50 free 확인 |
 | Q-02 | 자동 확인 | 지원 외 수·4개 풀·범위 밖 RNG는 거부 |
 | Q-03 | 자동 확인 | 50문항×24선택지순서×4답안=4,800 채점 사례 |
-| Q-04 | 부분 확인 | QuizRulesTest·NativeAdditionalFlowTest; 실제 손상된 퀴즈 DB의 복구 안내 UI는 추가 검증 필요 |
+| Q-04 | 부분 확인 | QuizRulesTest·NativeAdditionalFlowTest; 저장 참조 손상 거부·원본 보존 검사 포함; 손상 퀴즈 전용 재시작 UI는 추가 인수 필요 |
 | Q-05 | 기기·JVM 확인 | 즉시 정오답/해설, 답 잠금·다른 답 재제출 무변경 |
 | Q-06 | 자동 확인 | 미응답 advance 거부·이미 응답한 문항 재채점 차단 |
-| Q-07 | 부분 확인 | QuizRulesTest·NativeAdditionalFlowTest; 실제 손상된 퀴즈 DB의 복구 안내 UI는 추가 검증 필요 |
+| Q-07 | 부분 확인 | QuizRulesTest·NativeAdditionalFlowTest; 저장 참조 손상 거부·원본 보존 검사 포함; 손상 퀴즈 전용 재시작 UI는 추가 인수 필요 |
 | Q-08 | 기기 확인 | 5개 중 4정답 결과·오답 해설 펼침·새 퀴즈 생성 |
 | Q-09 | 기기 확인 | 퀴즈 전체 완료 전후 학습 progress/활성 session 동일 |
-| Q-10 | 부분 확인 | QuizRulesTest·NativeAdditionalFlowTest; 실제 손상된 퀴즈 DB의 복구 안내 UI는 추가 검증 필요 |
+| Q-10 | 부분 확인 | QuizRulesTest·NativeAdditionalFlowTest; 저장 참조 손상 거부·원본 보존 검사 포함; 손상 퀴즈 전용 재시작 UI는 추가 인수 필요 |
 | Q-11 | 콘텐츠·코드 확인 | 50 free·5/10·구매/보상/카테고리 출제 없음 |
 | I-01 | 부분 확인 | LegacyImportTest·TransferTest·TransferRulesTest·NativeAdditionalFlowTest·progress-transfer.test.mjs; SAF 선택기 취소/권한 상실·쓰기 도중 종료의 모든 지점은 미실행 |
 | I-02 | 골든 확인 | 실제 JS export fixture→관심/roman/옵션/quiz 순서/Undo/호환 메타데이터 유지 |
@@ -56,7 +56,7 @@
 | I-09 | 부분 확인 | LegacyImportTest·TransferTest·TransferRulesTest·NativeAdditionalFlowTest·progress-transfer.test.mjs; SAF 선택기 취소/권한 상실·쓰기 도중 종료의 모든 지점은 미실행 |
 | I-10 | 부분 확인 | LegacyImportTest·TransferTest·TransferRulesTest·NativeAdditionalFlowTest·progress-transfer.test.mjs; SAF 선택기 취소/권한 상실·쓰기 도중 종료의 모든 지점은 미실행 |
 | I-11 | 기기 확인 | 읽기→미리보기 취소 무변경→확인 교체→직전 상태 복구 |
-| I-12 | 자동 확인 | semantic digest: export 시각과 공백에 영향 없음·중복 적용 차단 |
+| I-12 | 자동 확인 | semantic digest: export 시각·공백·레거시 객체 키 순서에 영향 없음·중복 적용 차단 |
 | I-13 | 자동 확인 | stale revision 거부와 Room 20개 동시 쓰기 중 1개 성공 |
 | I-14 | 부분 확인 | LegacyImportTest·TransferTest·TransferRulesTest·NativeAdditionalFlowTest·progress-transfer.test.mjs; SAF 선택기 취소/권한 상실·쓰기 도중 종료의 모든 지점은 미실행 |
 | I-15 | 부분 확인 | LegacyImportTest·TransferTest·TransferRulesTest·NativeAdditionalFlowTest·progress-transfer.test.mjs; SAF 선택기 취소/권한 상실·쓰기 도중 종료의 모든 지점은 미실행 |
@@ -70,7 +70,7 @@
 | N-05 | 부분 확인 | 콘텐츠/format 검사·PresentationContractTest·일본어 기기 테스트; 원어민/교육 검수·pseudo locale·전체 화면 큰 글자는 미완료 |
 | N-06 | 부분 확인 | locale acknowledgement 동기/지연 경합·revision 역행 방지, OS 적용 실패는 별도 |
 | N-07 | 부분 확인 | 콘텐츠/format 검사·PresentationContractTest·일본어 기기 테스트; 원어민/교육 검수·pseudo locale·전체 화면 큰 글자는 미완료 |
-| N-08 | 부분 확인 | locale별 숫자 인자 ID/타입 일치·문장 단위 format, 200% 전체 화면은 별도 |
+| N-08 | 부분 확인 | locale별 숫자 인자 ID/타입 일치·문장 단위 format, 280dp/200% 학습 판정 조작은 기기 회귀 추가, 전 화면 인수는 별도 |
 | N-09 | 외부 검수 대기 | 180카드/50퀴즈 en/ja 작성·자체 검토, 원어민/교육자 인수 없음 |
 | N-10 | 외부 검수 대기 | 문화별 상황 설명 작성, 독립 검수자 확인 없음 |
 | N-11 | 부분 확인 | 콘텐츠/format 검사·PresentationContractTest·일본어 기기 테스트; 원어민/교육 검수·pseudo locale·전체 화면 큰 글자는 미완료 |
@@ -86,10 +86,10 @@
 | P-09 | 부분 확인 | Android10/API29·Android16/API36.1 통과, 중간 OS/실제 휴대폰 미검증 |
 | P-10 | 부분 확인 | 실제 force-stop 후 별도 instrumentation 프로세스로 저장 학습/퀴즈 검증; 쓰기 중 모든 시점은 별도 |
 | U-01 | 부분 확인 | 거리/속도 경계·대각선·취소 JVM, 실제 Compose swipe·키보드 통과; 실터치 별도 |
-| U-02 | 부분 확인 | PhotoAndGestureTest·NativeFlowTest·StateMigrationTest·manifest 검사; 실기기 TalkBack/200% 글자/동작줄이기/성능은 미실행 |
-| U-03 | 부분 확인 | PhotoAndGestureTest·NativeFlowTest·StateMigrationTest·manifest 검사; 실기기 TalkBack/200% 글자/동작줄이기/성능은 미실행 |
-| U-04 | 부분 확인 | PhotoAndGestureTest·NativeFlowTest·StateMigrationTest·manifest 검사; 실기기 TalkBack/200% 글자/동작줄이기/성능은 미실행 |
-| U-05 | 부분 확인 | PhotoAndGestureTest·NativeFlowTest·StateMigrationTest·manifest 검사; 실기기 TalkBack/200% 글자/동작줄이기/성능은 미실행 |
+| U-02 | 부분 확인 | PhotoAndGestureTest·NativeFlowTest·StateMigrationTest·manifest 검사; 280dp/200% 학습 화면 자동 조작은 추가 검증. 실제 TalkBack·전 화면 큰 글자·동작줄이기·실기기 성능은 별도 |
+| U-03 | 부분 확인 | PhotoAndGestureTest·NativeFlowTest·StateMigrationTest·manifest 검사; 280dp/200% 학습 화면 자동 조작은 추가 검증. 실제 TalkBack·전 화면 큰 글자·동작줄이기·실기기 성능은 별도 |
+| U-04 | 부분 확인 | PhotoAndGestureTest·NativeFlowTest·StateMigrationTest·manifest 검사; 280dp/200% 학습 화면 자동 조작은 추가 검증. 실제 TalkBack·전 화면 큰 글자·동작줄이기·실기기 성능은 별도 |
+| U-05 | 부분 확인 | PhotoAndGestureTest·NativeFlowTest·StateMigrationTest·manifest 검사; 280dp/200% 학습 화면 자동 조작은 추가 검증. 실제 TalkBack·전 화면 큰 글자·동작줄이기·실기기 성능은 별도 |
 | U-06 | 부분 확인 | JSON v1 문자열 recovery→v2 typed recovery·미지원/손상 원본 보존, SQL 테이블 v2는 아직 없음 |
 | U-07 | 실기기 대기 | 중저사양 휴대폰 Macrobenchmark 수치 없음 |
 | U-08 | 부분 확인 | debug APK·권한/키/SDK 검사, 미검수 release 차단; 정식 AAB/서명 미완료 |

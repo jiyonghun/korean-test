@@ -28,7 +28,8 @@ object AppModule {
 
     @Provides
     @Singleton
-    fun repository(db: LearningDatabase): StateRepository = RoomStateRepository(db)
+    fun repository(db: LearningDatabase, catalog: ContentCatalog): StateRepository =
+        RoomStateRepository(db, catalog)
 
     @Provides
     @Singleton

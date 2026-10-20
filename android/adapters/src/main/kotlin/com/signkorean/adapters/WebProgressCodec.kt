@@ -65,7 +65,23 @@ object WebProgressCodec {
                 importDigests = emptyList(),
                 recovery = null,
             )
-        val canonical = json.encodeToJsonElement(cleaned).canonical()
+        // Legacy compatibility fields contain JSON text; normalize their object keys as well.
+        // Keep original imported metadata intact, using normalization only for the semantic digest.
+        fun normalizedLegacy(value: String?): String? =
+            value?.let { raw ->
+                try {
+                    StrictJsonKeys(raw).check()
+                    json.parseToJsonElement(raw).canonical()
+                } catch (_: Exception) {
+                    raw
+                }
+            }
+        val semantic =
+            cleaned.copy(
+                legacyEntitlement = normalizedLegacy(cleaned.legacyEntitlement),
+                legacyLastResult = normalizedLegacy(cleaned.legacyLastResult),
+            )
+        val canonical = json.encodeToJsonElement(semantic).canonical()
         val digest =
             MessageDigest.getInstance("SHA-256").digest(canonical.toByteArray()).joinToString("") {
                 "%02x".format(it)
@@ -178,7 +194,7 @@ object WebProgressCodec {
     }
 
     fun validate(s: AppState, catalog: ContentCatalog) {
-        require(s.schemaVersion == 2)
+        require(s.schemaVersion == 2 && s.revision >= 0)
         val cards = catalog.cards.associateBy { it.id }
         val questions = catalog.questions.associateBy { it.id }
         require(s.quizCount in listOf(5, 10))
@@ -207,7 +223,7 @@ object WebProgressCodec {
         }
         require(s.progress.keys.all { it in cards })
         s.progress.values.forEach(::validProgress)
-        s.learning?.let { l ->
+        listOfNotNull(s.learning, s.lastResult).forEach { l ->
             require(
                 l.ids.isNotEmpty() &&
                     l.ids.size <= 30 &&

@@ -7,6 +7,15 @@ class ContentTests(unittest.TestCase):
   for locale in ['en','ja','ko']:
    for q in b['questions']:
     self.assertIn(q['correctChoiceId'],b['locales'][locale]['quiz'][q['id']]['choices'])
+ def test_geometry_fixture_tracks_the_current_photo_catalog(self):
+  root=Path(__file__).resolve().parent.parent
+  cards=json.loads((root/'assets/photos/cards.json').read_text())
+  sources={x['file']:x for x in json.loads((root/'assets/photos/sources.json').read_text())}
+  rows=(root/'android/app/src/test/resources/photo-bounds.tsv').read_text().strip().splitlines()
+  self.assertEqual(len(cards),len(rows))
+  for c,line in zip(cards,rows):
+   p=sources[c['photo']]
+   self.assertEqual([float(p['width']),float(p['height']),*map(float,c['box']),float(len(c['korean']))],list(map(float,line.split('\t'))),c['id'])
  def test_numeric_formats_preserve_arguments_in_every_language(self):
   root=Path(__file__).resolve().parent.parent/'content/locales'
   packs={p.stem:json.loads(p.read_text())['ui'] for p in root.glob('*.json')}

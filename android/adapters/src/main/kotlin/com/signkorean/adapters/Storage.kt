@@ -24,7 +24,8 @@ abstract class LearningDatabase : RoomDatabase() {
 }
 
 /** One bounded snapshot row keeps learning, quiz, settings and import rollback atomic. */
-class RoomStateRepository(private val db: LearningDatabase) : StateRepository {
+class RoomStateRepository(private val db: LearningDatabase, private val catalog: ContentCatalog) :
+    StateRepository {
     private val codec = Json { encodeDefaults = true }
     override val states = db.snapshots().observe().map { decode(it) }
 
@@ -34,6 +35,7 @@ class RoomStateRepository(private val db: LearningDatabase) : StateRepository {
         check(state.schemaVersion == 2 && state.revision == row.revision) {
             "Unsupported or inconsistent saved state"
         }
+        WebProgressCodec.validate(state, catalog)
         return state
     }
 
@@ -55,6 +57,7 @@ class RoomStateRepository(private val db: LearningDatabase) : StateRepository {
                     revision = Math.addExact(before.revision, 1),
                     receipts = (before.receipts + listOfNotNull(operationId)).takeLast(512),
                 )
+            WebProgressCodec.validate(next, catalog)
             db.snapshots()
                 .put(SnapshotEntity(revision = next.revision, payload = codec.encodeToString(next)))
             next

@@ -36,16 +36,7 @@ fun SignApp(vm: SignViewModel, onImport: () -> Unit, onExport: () -> Unit) {
     val state by vm.state.collectAsStateWithLifecycle()
     val ui by vm.ui.collectAsStateWithLifecycle()
     val t: (String) -> String = { vm.t(it) }
-    MaterialTheme(
-        colorScheme =
-            lightColorScheme(
-                primary = Ink,
-                secondary = Ink,
-                background = Color.White,
-                surface = Color.White,
-                onPrimary = Color.White,
-            )
-    ) {
+    MaterialTheme(colorScheme = signColorScheme()) {
         val screen = if (!state.settings.onboard && ui.screen == "home") "welcome" else ui.screen
         if (ui.storageError) {
             Page {
@@ -348,6 +339,7 @@ private fun Home(vm: SignViewModel, s: AppState, u: ScreenState, t: (String) -> 
                         t("generated"),
                         Modifier.fillMaxWidth().height(210.dp),
                         contentScale = androidx.compose.ui.layout.ContentScale.Crop,
+                        alignment = Alignment.TopCenter,
                     )
                     Column(
                         Modifier.padding(20.dp),
@@ -495,7 +487,7 @@ private fun Study(
                             true
                         }
                         Key.DirectionRight -> {
-                            if (!preview) vm.judge(Judgment.KNOWN)
+                            if (!preview) vm.judge(Judgment.KNOWN, card.id)
                             true
                         }
                         else -> false
@@ -526,7 +518,7 @@ private fun Study(
         Box(
             Modifier.fillMaxWidth()
                 .height(360.dp)
-                .padding(bottom = 16.dp)
+                .padding(bottom = 24.dp)
                 .testTag("study-photo")
                 .pointerInput(card.id, preview, u.busy) {
                     if (!preview && !u.busy)
@@ -560,7 +552,7 @@ private fun Study(
                                 )
                             dragX = 0f
                             if (accepted && vm.ui.value.modal == null) {
-                                if (dx < 0) vm.showMeaning() else vm.judge(Judgment.KNOWN)
+                                if (dx < 0) vm.showMeaning() else vm.judge(Judgment.KNOWN, card.id)
                             }
                         }
                 }
@@ -574,9 +566,15 @@ private fun Study(
                                 "file:///android_asset/${next.photo}",
                                 null,
                                 Modifier.fillMaxSize()
-                                    .padding(top = ((2 - i) * 8).dp)
-                                    .graphicsLayer { rotationZ = if (i == 0) -2f else 2f }
+                                    .graphicsLayer {
+                                        val depth = (s.learning?.upcoming()?.size ?: 0) - i
+                                        translationY = (depth * 10).dp.toPx()
+                                        scaleX = 1f - depth * .025f
+                                        rotationZ = if (depth == 2) -1f else 1f
+                                    }
                                     .clip(RoundedCornerShape(24.dp))
+                                    .background(Color(0xffe6e6e6))
+                                    .border(1.dp, Color.LightGray, RoundedCornerShape(24.dp))
                                     .clearAndSetSemantics {},
                                 contentScale = androidx.compose.ui.layout.ContentScale.Crop,
                             )
@@ -634,13 +632,25 @@ private fun Study(
             TextButton(onClick = { vm.navigate(u.returnScreen) }) { Text(t("close")) }
         } else
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly) {
-                TextButton(enabled = !u.busy, onClick = { vm.showMeaning() }) {
+                TextButton(
+                    modifier = Modifier.weight(1f),
+                    enabled = !u.busy,
+                    onClick = { vm.showMeaning() },
+                ) {
                     Text("×\n${t("unknown")}")
                 }
-                TextButton(enabled = s.learning?.undo == true && !u.busy, onClick = { vm.undo() }) {
+                TextButton(
+                    modifier = Modifier.weight(1f),
+                    enabled = s.learning?.undo == true && !u.busy,
+                    onClick = { vm.undo() },
+                ) {
                     Text("↶\n${t("undo")}")
                 }
-                Button(enabled = !u.busy, onClick = { vm.judge(Judgment.KNOWN) }) {
+                Button(
+                    modifier = Modifier.weight(1f),
+                    enabled = !u.busy,
+                    onClick = { vm.judge(Judgment.KNOWN, card.id) },
+                ) {
                     Text("✓\n${t("known")}")
                 }
             }
@@ -894,7 +904,7 @@ private fun Modal(vm: SignViewModel, s: AppState, u: ScreenState, t: (String) ->
                         ),
                         !u.busy,
                     ) {
-                        vm.judge(Judgment.PRACTICE)
+                        vm.judge(Judgment.PRACTICE, c.id)
                     }
                 }
             }

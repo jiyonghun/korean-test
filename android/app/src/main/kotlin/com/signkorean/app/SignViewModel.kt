@@ -310,9 +310,13 @@ constructor(
         }
     }
 
-    fun judge(j: Judgment) {
+    fun judge(j: Judgment, expectedCardId: String) {
         val id = currentCard()?.id ?: return
-        if (ui.value.previewId != null || (j == Judgment.PRACTICE && ui.value.meaningCardId != id))
+        if (
+            id != expectedCardId ||
+                ui.value.previewId != null ||
+                (j == Judgment.PRACTICE && ui.value.meaningCardId != id)
+        )
             return
         stop()
         command({ s -> navigate(if (s.learning!!.complete) "result" else "study") }) {

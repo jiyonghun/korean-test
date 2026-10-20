@@ -10,7 +10,7 @@ ViewModel은 Context/Resources/Room/파일 URI를 직접 읽지 않는다. 파�
 
 설계서의 개념 테이블을 그대로 여러 DAO로 늘리는 대신 180개 로컬 콘텐츠의 작은 사용자 상태를 versioned JSON 스냅샷 한 행에 저장한다. 학습·퀴즈·설정은 별도 모델/유스케이스이며 하나의 상태에 들어 있어도 서로의 기록을 수정하지 않는다. 한 Room 트랜잭션 안에서 revision·operation receipt와 함께 쓰므로 import/reset/Undo를 여러 DB/저장소에 걸쳐 부분 적용하지 않는다.
 
-장점은 교체/복구 원자성과 작은 구현 범위다. 단점은 변경 때 전체 상태를 직렬화하는 비용과 행 단위 충돌이다. 현 범위에서 회복 스냅샷은 1개·receipt는 최근512개, import digest는 최근128개로 제한한다. 향후 데이터/동시성이 커지면 StateRepository 계약을 유지한 채 정규화 테이블로 옮긴다. 현재 JSON schema는 v2이며 기존 v1의 문자열 복구본을 타입이 있는 복구본으로 옮긴다. 알 수 없는 버전과 손상 파일은 보존한 채 오류 화면과 재시도를 제공한다. SQL schema는 Room export로 고정한다. destructive migration은 사용하지 않는다.
+장점은 교체/복구 원자성과 작은 구현 범위다. 단점은 변경 때 전체 상태를 직렬화하는 비용과 행 단위 충돌이다. 현 범위에서 회복 스냅샷은 1개·receipt는 최근512개, import digest는 최근128개로 제한한다. 향후 데이터/동시성이 커지면 StateRepository 계약을 유지한 채 정규화 테이블로 옮긴다. 현재 JSON schema는 v2이며 기존 v1의 문자열 복구본을 타입이 있는 복구본으로 옮긴다. 알 수 없는 버전과 손상 파일은 보존한 채 오류 화면과 재시도를 제공한다. SQL schema는 Room export로 고정한다. destructive migration은 사용하지 않는다. 카탈로그를 저장소에 필수 주입하여 DB 읽기와 쓰기 모두에서 참조·진행 순서·날짜를 검사하고, 손상된 원본 행은 보존한다.
 
 ## 3. 다국어 소스와 Android 리소스
 

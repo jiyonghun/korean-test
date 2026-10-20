@@ -78,8 +78,8 @@
 
 - 원본 콘텐츠 검사: 180사진·180카드·50퀴즈·123 MP3, 영어/일본어/한국어 필수 필드 및 숫자 format 인자 일치.
 - 기존 웹: `npm test` 42개, HTML 내장 재실행 byte 동일. 실제 `http://127.0.0.1:8765/` 설정에서 내보내기 파일 다운로드 확인(사용자 파일 원문은 저장소에 넣지 않음).
-- JVM: core 20개, adapters 10개, app 6개 = 36개. 테스트 내부의 조합/seed/사진 크기는 메서드 수와 다르다.
-- 기기: Android10/API29, Android16/API36.1 에뮬레이터. Room 8개와 app 10개가 각 OS에서 통과했다. 후속 변경과 프로세스 별도 실행은 최종 검증 결과에 갱신한다.
+- JVM: core 20개, adapters 11개, app 7개 = 38개. 테스트 내부의 조합/seed/사진 크기는 메서드 수와 다르다.
+- 기기: Android10/API29, Android16/API36.1 에뮬레이터. Room 9개와 app 11개가 각 OS에서 통과했고, 추가 작은 화면/오래된 콜백 회귀를 최종 실행에 포함한다. 최종 수치는 아래 검증 기록과 JSON 결과를 따른다.
 - `./android/verify.sh --connected`: 웹/콘텐츠/경계/JVM/APK/Lint/연결 테스트. `./android/process-test.sh <시험 에뮬레이터 serial>`: seed→force-stop→다른 프로세스 verify.
 - APK: `android/app/build/outputs/apk/debug/app-debug.apk` (debug 서명, 약100MiB). Gradle wrapper 실제 다운로드/실행도 확인했다.
 - Lint: 오류 0, 경고 11(대부분 고정 라이브러리 최신 버전 안내, API33 localeConfig의 구형 OS 무시 등). 경고를 오류 없음과 혼동하지 않는다.
@@ -88,3 +88,32 @@
 ### 남은 최종 인수
 
 독립 원어민/한국어 교육 검수, 기존 비상업 시험 음성의 앱 배포 권리 확인, 실제 휴대폰 청취/접근성/성능·메모리 및 전 화면 HTML 비교, 테스트 추적표의 미실행 변형, 정식 appId/개발자/서명·배포 채널 확정이 남아 있다. `content/release-approvals.json`·언어팩의 검수 완료를 조작하지 않았으며 release 빌드는 해당 게이트에서 차단한다. debug 설치 가능과 정식 배포 가능을 구분한다.
+
+
+## 6f156e0 커밋 후 코드 리뷰·보완
+
+리뷰 대상은 커밋된 core/adapters/app, 교환 포맷과 실제 APK 화면이다. 구현 커밋 후 찾은 명백한 오류와 재현 가능한 경계를 수정했다.
+
+| 결함 | 실패 근거 | 보완 |
+| --- | --- | --- |
+| 저장소가 schema/revision만 확인해 알 수 없는 카드·퀴즈 참조를 확정할 수 있음 | 두 OS의 invalidContentReferencesCannotReplaceCommittedState가 기존 {} 대신 unknown-card 저장으로 실패 | 카탈로그를 필수 주입, 읽기/쓰기 전에 같은 참조·날짜·순서 검증. 손상 원본 행을 삭제/덮어쓰지 않는 Room 회귀 추가 |
+| 레거시 호환 JSON의 키 순서만 달라져도 중복 import digest가 달라짐 | LegacyImportTest의 key-order 회귀 실패 | 원본 호환 문자열은 유지하고 digest 계산에서 객체 키를 재귀 정규화 |
+| Material 기본 보라색이 흑백 선택 탭·컨테이너에 남음 | ThemeContractTest 실패·실제 네이티브 홈 캡처 | 전체 UI 색상 토큰을 명시적인 무채색으로 고정, 사진 색상은 유지 |
+| 뒤 카드의 내부 padding 때문에 더미가 가려지고 로딩 중에는 아예 보이지 않음 | 실제 학습 화면·레이어 크기 리뷰 | 실제 다음 사진 레이어를 아래로 이동, 줄인 폭·테두리·로딩 배경 제공 |
+| 홈 대표 사진이 가운데 crop되어 세탁소 글자를 자름 | 실제 홈 캡처 | 상단 정렬 crop으로 원문 간판 표시 |
+| 280dp·글자 200%에서 알고 있어요 버튼이 표시되지 않음 | 두 OS의 큰 글자 회귀에서 해당 버튼 isDisplayed 실패 | 판정 버튼이 같은 폭을 나눠 쓰고 문구를 줄바꿈하도록 수정 |
+| 이전 카드에 바인딩된 늦은 콜백이 현재 카드를 판정할 가능성 | 기존 ViewModel이 호출 시점의 currentCard ID만 사용함 | UI가 캡처한 expectedCardId를 필수 전달, 불일치 거부·다음 카드 진도 불변 회귀 추가 |
+
+파일 경계/직렬화/트랜잭션/포커스/재생/변경 범위를 다시 읽고 검사했다. 실패 재현과 수정 후 통과는 별개로 기록하며, 실기기/교육 인수 미완료를 이 리뷰로 대신하지 않는다. 최종 결과는 `android/verification/verification-results.json`에 기록한다.
+
+
+## 최종 실행 결과
+
+- JVM **38개**(core20/adapters11/app7), 웹 **42개**, Python 콘텐츠 검사 **3개** 통과.
+- Android10/API29와 Android16/API36.1에서 각각 Room **9개**·앱 **13개** 통과: 총 **44회**, 실패/건너뜀 0. 작은 화면/200% 글자, 이전 카드 콜백, 손상 참조 보존 검사를 포함한다.
+- 최종 APK의 seed→OS force-stop→다른 프로세스 verify를 두 OS에서 각각 실행해 총 **4회** 성공. 쓰기 도중 모든 시점의 강제 종료 전수와 혼동하지 않는다.
+- GitHub Actions 워크플로는 작성했지만 원격 push가 없어 GitHub에서 실행하지 않았다.
+- APK 빌드·Lint 오류0/경고11·의존 경계·기존 HTML 내장 재실행 동일 확인. 미검수 release 게이트의 의도된 차단도 별도 확인했다.
+- 최종 네이티브 캡처에서 실제 더미·흑백 조작 UI·원본 컬러 사진·잘리지 않는 홈 간판을 확인했다. 스크린샷과 APK는 build 산출물이며 Git에 대용량 바이너리를 넣지 않는다.
+- `android/verification/verification-results.json`에 실행 수·실패 수·대상 OS·APK 해시·남은 인수 게이트를 보관했다. **Phase1~30 전체 인수가 끝났다고 표시하지 않는다.**
+- TTS API 호출/음성 재생성·develop/main 병합·원격 push는 실행하지 않았다. 사용자 AGENTS.md 변경과 기존 미추적 메모 2개는 커밋에서 제외했다.

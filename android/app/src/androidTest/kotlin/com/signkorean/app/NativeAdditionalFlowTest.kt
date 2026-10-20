@@ -1,10 +1,19 @@
 package com.signkorean.app
 
 import android.graphics.Bitmap
+import androidx.activity.compose.setContent
 import androidx.appcompat.app.AppCompatDelegate
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.width
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.asAndroidBitmap
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.compose.ui.unit.Density
+import androidx.compose.ui.unit.dp
 import androidx.core.content.FileProvider
 import androidx.core.os.LocaleListCompat
 import androidx.lifecycle.ViewModelProvider
@@ -56,6 +65,66 @@ class NativeAdditionalFlowTest {
         compose.runOnUiThread {
             AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags("en"))
         }
+    }
+
+    @Test
+    fun previousCardCallbackCannotJudgeTheNextCard() {
+        val ids = vm.catalog.cards.take(2).map { it.id }
+        fixture(
+            AppState(settings = Settings(onboard = true), learning = LearningSession(ids)),
+            "study",
+        )
+        val old = vm.state.value.revision
+        compose.runOnIdle { vm.judge(Judgment.KNOWN, ids.first()) }
+        waitSaved(old)
+        compose.runOnIdle { vm.judge(Judgment.KNOWN, ids.first()) }
+        compose.waitUntil(20000) { !vm.ui.value.busy }
+        assertEquals(1, vm.state.value.learning!!.index)
+        assertEquals(1, vm.state.value.progress.getValue(ids.first()).known)
+        assertFalse(ids.last() in vm.state.value.progress)
+    }
+
+    @Test
+    fun largeTextInNarrowViewportKeepsEveryAnswerActionReachable() {
+        fixture(
+            AppState(
+                settings = Settings(onboard = true),
+                learning = LearningSession(listOf(vm.catalog.cards.first().id)),
+            ),
+            "study",
+        )
+        compose.runOnUiThread {
+            compose.activity.setContent {
+                val density = LocalDensity.current.density
+                CompositionLocalProvider(LocalDensity provides Density(density, 2f)) {
+                    Box(Modifier.width(280.dp).fillMaxHeight()) { SignApp(vm, {}, {}) }
+                }
+            }
+        }
+        listOf("×\nI don’t know", "↶\nUndo last answer", "✓\nI know this").forEach { label ->
+            val node = compose.onNodeWithText(label).performScrollTo().assertIsDisplayed()
+            val b = node.getUnclippedBoundsInRoot()
+            assertTrue(
+                "Answer action clipped: $label $b",
+                b.right > b.left && b.left >= 0.dp && b.right <= 280.dp,
+            )
+        }
+        compose.onNodeWithText("✓\nI know this").performClick()
+        compose.waitUntil(20000) { vm.state.value.learning?.complete == true && !vm.ui.value.busy }
+        assertEquals(1, vm.state.value.progress.values.sumOf { it.known })
+    }
+
+    @Test
+    fun invalidContentReferencesCannotReplaceCommittedState() {
+        val before = vm.state.value
+        compose.runOnIdle {
+            vm.command {
+                it.copy(progress = mapOf("unknown-card" to Progress(status = "practice")))
+            }
+        }
+        compose.waitUntil(20000) { !vm.ui.value.busy }
+        assertEquals(before.progress, vm.state.value.progress)
+        assertEquals("save_error", vm.ui.value.notice)
     }
 
     @Test
