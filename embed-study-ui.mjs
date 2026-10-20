@@ -19,4 +19,11 @@ html=html.replace("case 'photoMode':photoFocus=!photoFocus;", "case 'photoMode':
 if(!html.includes('let autoPhotoFocus='))html=html.replace('let photoFocus=false,sheetHidden=true;', 'let photoFocus=false,sheetHidden=true;let autoPhotoFocus=true;');
 html=html.replace('stopAudio();photoFocus=false;sheetHidden=', 'stopAudio();photoFocus=false;autoPhotoFocus=true;sheetHidden=');
 html=html.replace('H=c.photo.height,[x,y,w,h]=c.box,rect=', 'H=c.photo.height,[x,y,w,h]=paddedPhotoBox(c),rect=');
+html=html.replace("case 'closeModal':modal=null;", "case 'closeModal':stopAudio();modal=null;");
+// Learning answers are disclosed by the left-swipe dialog; preview remains inspectable.
+html=html.replace("if(e.target.closest('#flashcard')&&!suppressClick)handle('flip')", "if(screen==='preview'&&e.target.closest('#flashcard')&&!suppressClick)handle('flip')");
+html=html.replaceAll("case 'practice':judge('practice');break;", "case 'practice':requestStudyAnswer();break;");
+html=html.replaceAll("e.preventDefault();judge('practice')", "e.preventDefault();requestStudyAnswer()");
+if(!html.includes("case 'confirmStudyAnswer':"))html=html.replace("case 'known':", "case 'confirmStudyAnswer':confirmStudyAnswer();break;\ncase 'known':");
+html=html.replace("case 'flip':{sheetHidden=false;", "case 'flip':{if(screen==='study'){requestStudyAnswer();break}sheetHidden=false;");
 await fs.writeFile('design.html',html);

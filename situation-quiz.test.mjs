@@ -17,7 +17,8 @@ test('기존 26개와 신규 24개 사진의 4지선다·정답·무료·사진 
 });
 test('추가 전 26문항과 진행 중 저장의 호환성을 유지한다',()=>{
  const previous=JSON.parse(execFileSync('git',['show','f019ef7:assets/quiz/situation-quiz.json'],{encoding:'utf8'}));
- assert.deepEqual(data.questions.slice(0,26),previous.questions);assert.equal(data.contentVersion,previous.contentVersion);
+ const withoutImage=({evidence:{photoSha256,region,...evidence},...question})=>({...question,evidence});
+ assert.deepEqual(data.questions.slice(0,26).map(withoutImage),previous.questions.map(withoutImage));assert.equal(data.contentVersion,previous.contentVersion);
  const oldSession=createQuizSession(previous,10,rng(73));
  assert.deepEqual(validateQuizState({schemaVersion:1,count:10,session:oldSession},data).session,oldSession);
 });

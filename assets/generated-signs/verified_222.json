@@ -1,0 +1,23 @@
+{
+  "id": "verified_222",
+  "file": "assets/photos/photo-222.jpg",
+  "sha256": "7202de40ade255f2ce87652bd3bddd89eeadc44978a4530a83c9d08274d8feb2",
+  "width": 1120,
+  "height": 1400,
+  "ocr": [
+    {
+      "box": [
+        0.4392014553462756,
+        0.4300000001649522,
+        0.09618874277387351,
+        0.01928571428571413
+      ],
+      "confidence": 0.30000001192092896,
+      "text": "2번 출구 ->"
+    }
+  ],
+  "targetMatches": [],
+  "status": "approved",
+  "generatedFileName": "exec-d9f28656-a2da-4e51-aba5-a5f6dc9059f1.png",
+  "ocrStatus": "needs-review"
+}

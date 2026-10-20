@@ -1,0 +1,34 @@
+{
+  "id": "verified_22",
+  "file": "assets/photos/photo-22.jpg",
+  "sha256": "df013ce4451fb588700fd9d29b2ba73205f78dfbb0bc495e2b5aa7a147050196",
+  "width": 1120,
+  "height": 1400,
+  "ocr": [
+    {
+      "box": [
+        0.5408348521641354,
+        0.3575581379495919,
+        0.30127040318080356,
+        0.10174418858119416
+      ],
+      "confidence": 0.5,
+      "text": "경고"
+    }
+  ],
+  "targetMatches": [
+    {
+      "box": [
+        0.5408348521641354,
+        0.3575581379495919,
+        0.30127040318080356,
+        0.10174418858119416
+      ],
+      "confidence": 0.5,
+      "text": "경고"
+    }
+  ],
+  "status": "approved",
+  "generatedFileName": "exec-38b98684-451a-426f-a407-e5a429922628.png",
+  "ocrStatus": "target-detected"
+}

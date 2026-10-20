@@ -1,0 +1,34 @@
+{
+  "id": "verified_2",
+  "file": "assets/photos/photo-02.jpg",
+  "sha256": "c7983b6ab254e53cf57f1182819742f5db7ab804a7027e91771cb1e01fbc11f8",
+  "width": 1120,
+  "height": 1400,
+  "ocr": [
+    {
+      "box": [
+        0.3956442873073713,
+        0.19767441772356853,
+        0.24500906808035722,
+        0.07122093200683588
+      ],
+      "confidence": 0.5,
+      "text": "화 장실"
+    }
+  ],
+  "targetMatches": [
+    {
+      "box": [
+        0.3956442873073713,
+        0.19767441772356853,
+        0.24500906808035722,
+        0.07122093200683588
+      ],
+      "confidence": 0.5,
+      "text": "화 장실"
+    }
+  ],
+  "status": "approved",
+  "generatedFileName": "exec-3ae01d6a-7d24-4440-aacb-8b0270739126.png",
+  "ocrStatus": "target-detected"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "verified_170",
+  "file": "assets/photos/photo-170.jpg",
+  "sha256": "eb5e3011209a9152016fa0a4fdbf07e1d2472746aec100f68c52d9fb565f5cca",
+  "width": 1120,
+  "height": 1400,
+  "ocr": [
+    {
+      "box": [
+        0.7114337561473588,
+        0.6351744164553985,
+        0.030852995600019195,
+        0.011627911840166427
+      ],
+      "confidence": 0.30000001192092896,
+      "text": "ccp"
+    }
+  ],
+  "targetMatches": [],
+  "status": "approved",
+  "generatedFileName": "exec-37830d6d-2543-47e2-8411-87677f099a12.png",
+  "ocrStatus": "needs-review"
+}

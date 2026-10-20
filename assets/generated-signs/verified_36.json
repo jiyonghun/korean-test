@@ -1,0 +1,33 @@
+{
+  "id": "verified_36",
+  "file": "assets/photos/photo-36.jpg",
+  "sha256": "002337231c7b986e87109e8e687b656cc1079ef79baf6b8c6f3c8fb8973fba32",
+  "width": 1120,
+  "height": 1400,
+  "ocr": [
+    {
+      "box": [
+        0.45009074384977604,
+        0.23546511586240304,
+        0.10526315825326099,
+        0.125
+      ],
+      "confidence": 1,
+      "text": "경"
+    },
+    {
+      "box": [
+        0.5807622514859608,
+        0.2369186035046752,
+        0.11252268382481168,
+        0.12354651314871645
+      ],
+      "confidence": 1,
+      "text": "찰"
+    }
+  ],
+  "targetMatches": [],
+  "status": "approved",
+  "generatedFileName": "exec-902421a7-d815-4144-8bd3-56d06c5c654f.png",
+  "ocrStatus": "needs-review"
+}

@@ -7,16 +7,16 @@
     "roman": "yakguk",
     "level": "low",
     "photo": "assets/photos/photo-01.jpg",
-    "location": "Daejeon",
+    "location": "Seoul · AI scene",
     "box": [
-      0.775,
-      0.625,
-      0.19,
-      0.35
+      0.34375000174278847,
+      0.18333333302884613,
+      0.453125,
+      0.1875000000000001
     ],
-    "signText": "건강한약국",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "약국",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_2",
@@ -26,16 +26,16 @@
     "roman": "hwajangsil",
     "level": "low",
     "photo": "assets/photos/photo-02.jpg",
-    "location": "South Korea",
+    "location": "Myeongdong · AI scene",
     "box": [
-      0.014,
-      0.12,
-      0.69,
-      0.75
+      0.3956442873073713,
+      0.19767441772356853,
+      0.24500906808035722,
+      0.07122093200683588
     ],
     "signText": "화장실",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_4",
@@ -45,16 +45,16 @@
     "roman": "yeok",
     "level": "low",
     "photo": "assets/photos/photo-04.jpg",
-    "location": "Chowol Station",
+    "location": "Seongsu · AI scene",
     "box": [
-      0.505,
-      0.154,
-      0.055,
-      0.095
+      0.5063520907838395,
+      0.2441860457273386,
+      0.12704173496791304,
+      0.07703488486153731
     ],
-    "signText": "초월역",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "역",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_21",
@@ -64,16 +64,16 @@
     "roman": "jiha",
     "level": "low",
     "photo": "assets/photos/photo-21.jpg",
-    "location": "Hoegi Station",
+    "location": "Insadong · AI scene",
     "box": [
-      0.902,
-      0.393,
-      0.053,
-      0.036
+      0.5607985481124859,
+      0.20494185947738086,
+      0.1905407496861049,
+      0.08720930371965685
     ],
-    "signText": "청량리(지하)",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "지하",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_6",
@@ -83,16 +83,16 @@
     "roman": "keopi",
     "level": "low",
     "photo": "assets/photos/photo-06.jpg",
-    "location": "Insadong, Seoul",
+    "location": "Gwangjang Market · AI scene",
     "box": [
-      0.667,
-      0.448,
-      0.168,
-      0.16
+      0.39382940529538585,
+      0.1482558137425002,
+      0.28856623513357976,
+      0.11482558114188068
     ],
-    "signText": "스타벅스커피",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "커피",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_8",
@@ -102,16 +102,16 @@
     "roman": "setakso",
     "level": "medium",
     "photo": "assets/photos/photo-08.jpg",
-    "location": "Wonju",
+    "location": "Hongdae · AI scene",
     "box": [
-      0.412,
-      0.184,
-      0.273,
-      0.145
+      0.27586207156831993,
+      0.12500000098223396,
+      0.5281306675502233,
+      0.14857142857142858
     ],
-    "signText": "꿀벌세탁소",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "세탁소",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_20",
@@ -121,16 +121,16 @@
     "roman": "suseon",
     "level": "low",
     "photo": "assets/photos/photo-20.jpg",
-    "location": "Wonju",
+    "location": "Haeundae · AI scene",
     "box": [
-      0.506,
-      0.392,
-      0.186,
-      0.124
+      0.3333333382327125,
+      0.09142857443661645,
+      0.3854166575840542,
+      0.20023809160505024
     ],
-    "signText": "유미수선",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "수선",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_14",
@@ -140,16 +140,16 @@
     "roman": "geonchuk",
     "level": "low",
     "photo": "assets/photos/photo-14.jpg",
-    "location": "Wonju",
+    "location": "Nampo-dong · AI scene",
     "box": [
-      0.588,
-      0.239,
-      0.119,
-      0.092
+      0.3027166240459921,
+      0.16612819218955,
+      0.278446306501116,
+      0.15147541591099334
     ],
-    "signText": "풍림종합건축",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "건축",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_16",
@@ -159,16 +159,16 @@
     "roman": "jeongi",
     "level": "low",
     "photo": "assets/photos/photo-16.jpg",
-    "location": "Wonju",
+    "location": "Jeonju Hanok Village · AI scene",
     "box": [
-      0.783,
-      0.696,
-      0.054,
-      0.104
+      0.3774954599388674,
+      0.20203488486554277,
+      0.31034483228411,
+      0.12796511513846254
     ],
-    "signText": "풍림전기",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "전기",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_17",
@@ -178,16 +178,16 @@
     "roman": "taegwondo",
     "level": "medium",
     "photo": "assets/photos/photo-17.jpg",
-    "location": "Wonju",
+    "location": "Jeju coast · AI scene",
     "box": [
-      0.246,
-      0.093,
-      0.085,
-      0.109
+      0.39382940748385764,
+      0.20494186164932848,
+      0.3520871026175363,
+      0.12791527884347098
     ],
-    "signText": "윤슬태권도장",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "태권도",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_15",
@@ -197,16 +197,16 @@
     "roman": "sikdang",
     "level": "low",
     "photo": "assets/photos/photo-15.jpg",
-    "location": "Wonju",
+    "location": "Ikseon-dong · AI scene",
     "box": [
-      0.154,
-      0.202,
-      0.049,
-      0.096
+      0.44900384345491445,
+      0.169269909325937,
+      0.24730319976806642,
+      0.10336068289620537
     ],
-    "signText": "만나네식당",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "식당",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_19",
@@ -216,16 +216,16 @@
     "roman": "jeyukbokkeum",
     "level": "high",
     "photo": "assets/photos/photo-19.jpg",
-    "location": "Wonju",
+    "location": "Myeongdong · AI scene",
     "box": [
-      0.665,
-      0.595,
-      0.09,
-      0.029
+      0.3393829405983837,
+      0.16999999953858103,
+      0.25589836665562216,
+      0.08145348957606724
     ],
     "signText": "제육볶음",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_27",
@@ -235,16 +235,16 @@
     "roman": "keopisyop",
     "level": "medium",
     "photo": "assets/photos/photo-27.jpg",
-    "location": "South Korea",
+    "location": "Seongsu · AI scene",
     "box": [
-      0.122,
-      0.086,
-      0.797,
-      0.467
+      0.3666061750747707,
+      0.1814285714285715,
+      0.3085299355643137,
+      0.10499999999999998
     ],
     "signText": "커피숍",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_28",
@@ -254,16 +254,16 @@
     "roman": "beikeori",
     "level": "high",
     "photo": "assets/photos/photo-28.jpg",
-    "location": "South Korea",
+    "location": "Insadong · AI scene",
     "box": [
-      0.405,
-      0.024,
-      0.575,
-      0.865
+      0.38594661906358935,
+      0.2153512191380581,
+      0.3800983701433454,
+      0.08493327549525664
     ],
     "signText": "베이커리",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_13",
@@ -273,16 +273,16 @@
     "roman": "hagwon",
     "level": "low",
     "photo": "assets/photos/photo-13.jpg",
-    "location": "Wonju",
+    "location": "Gwangjang Market · AI scene",
     "box": [
-      0.47,
-      0.341,
-      0.126,
-      0.062
+      0.3974591686888335,
+      0.15552325477538254,
+      0.24137930188860218,
+      0.11337209429059703
     ],
-    "signText": "영어 학원",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "학원",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_12",
@@ -292,16 +292,16 @@
     "roman": "hoewon",
     "level": "low",
     "photo": "assets/photos/photo-12.jpg",
-    "location": "Wonju",
+    "location": "Hongdae · AI scene",
     "box": [
-      0.232,
-      0.393,
-      0.124,
-      0.098
+      0.3171879937877759,
+      0.2808759369567001,
+      0.1421962533678327,
+      0.08704996653965547
     ],
     "signText": "회원을 모집합니다",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_3",
@@ -311,16 +311,16 @@
     "roman": "hwanyeonghamnida",
     "level": "high",
     "photo": "assets/photos/photo-03.jpg",
-    "location": "Chuncheon",
+    "location": "Haeundae · AI scene",
     "box": [
-      0.444,
-      0.433,
-      0.389,
-      0.116
+      0.37550926177191685,
+      0.13723983466557876,
+      0.44769638606480183,
+      0.14564631870814737
     ],
-    "signText": "방문을 환영합니다",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "환영합니다",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_24",
@@ -330,16 +330,16 @@
     "roman": "bangmulgwan",
     "level": "medium",
     "photo": "assets/photos/photo-24.jpg",
-    "location": "National Museum, Seoul",
+    "location": "Seoul museum · AI scene",
     "box": [
-      0.667,
-      0.491,
-      0.117,
-      0.089
+      0.5226310527163199,
+      0.21339838431846858,
+      0.316068308694022,
+      0.12955952780587343
     ],
     "signText": "국립중앙박물관",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_25",
@@ -349,16 +349,16 @@
     "roman": "misulgwan",
     "level": "medium",
     "photo": "assets/photos/photo-25.jpg",
-    "location": "Jongno, Seoul",
+    "location": "Jeonju Hanok Village · AI scene",
     "box": [
-      0.572,
-      0.119,
-      0.246,
-      0.449
+      0.39382939752732804,
+      0.2278571433964638,
+      0.24682396480015345,
+      0.08642857142857141
     ],
-    "signText": "종로구립미술관",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "미술관",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_22",
@@ -368,16 +368,16 @@
     "roman": "gyeonggo",
     "level": "low",
     "photo": "assets/photos/photo-22.jpg",
-    "location": "Imjingak",
+    "location": "Jeju coast · AI scene",
     "box": [
-      0.213,
-      0.126,
-      0.312,
-      0.225
+      0.5408348521641354,
+      0.3575581379495919,
+      0.30127040318080356,
+      0.10174418858119416
     ],
     "signText": "경고",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_23",
@@ -387,16 +387,16 @@
     "roman": "juui",
     "level": "low",
     "photo": "assets/photos/photo-23.jpg",
-    "location": "Hankuk University, Seoul",
+    "location": "Ikseon-dong · AI scene",
     "box": [
-      0.601,
-      0.536,
-      0.091,
-      0.031
+      0.6868946294980638,
+      0.38583183522200015,
+      0.12093165942600803,
+      0.0500626346043177
     ],
     "signText": "보행 중 스마트폰 주의",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_29",
@@ -406,16 +406,16 @@
     "roman": "pyeonuijeom",
     "level": "low",
     "photo": "assets/photos/photo-29.jpg",
-    "location": "South Korea",
+    "location": "Myeongdong · AI scene",
     "box": [
-      0.344,
-      0.276,
-      0.552,
-      0.43
+      0.3593466371534597,
+      0.135,
+      0.3847549983433315,
+      0.1528571428571428
     ],
-    "signText": "편의점",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "편의점 / 24시 OPEN",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_30",
@@ -425,16 +425,16 @@
     "roman": "yeoinsuk",
     "level": "medium",
     "photo": "assets/photos/photo-30.jpg",
-    "location": "South Korea",
+    "location": "Seongsu · AI scene",
     "box": [
-      0.183,
-      0.321,
-      0.62,
-      0.327
+      0.3375680547581423,
+      0.10755814016981158,
+      0.35753176552908755,
+      0.10610464913504458
     ],
-    "signText": "신광 여인숙",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "여인숙",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_31",
@@ -444,16 +444,16 @@
     "roman": "sinae",
     "level": "low",
     "photo": "assets/photos/photo-31.jpg",
-    "location": "Masan",
+    "location": "Insadong · AI scene",
     "box": [
-      0.431,
-      0.239,
-      0.154,
-      0.037
+      0.39201451807959203,
+      0.23401162821335697,
+      0.12026226861136297,
+      0.055274085998535116
     ],
     "signText": "시내 버스",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_32",
@@ -463,16 +463,16 @@
     "roman": "jujeongchageumji",
     "level": "high",
     "photo": "assets/photos/photo-32.jpg",
-    "location": "South Korea",
+    "location": "Gwangjang Market · AI scene",
     "box": [
-      0.372,
-      0.499,
-      0.235,
-      0.081
+      0.39745916468525433,
+      0.20928571397729412,
+      0.28312159946986604,
+      0.05088870457240513
     ],
     "signText": "주정차금지",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_33",
@@ -482,16 +482,16 @@
     "roman": "naganeun got",
     "level": "high",
     "photo": "assets/photos/photo-33.jpg",
-    "location": "Busan",
+    "location": "Hongdae · AI scene",
     "box": [
-      0.652,
-      0.064,
-      0.064,
-      0.033
+      0.41848088156885643,
+      0.17291070015684618,
+      0.33265337262834827,
+      0.0743415233067104
     ],
     "signText": "나가는 곳",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_34",
@@ -501,16 +501,16 @@
     "roman": "tapseunggu",
     "level": "medium",
     "photo": "assets/photos/photo-34.jpg",
-    "location": "Seoraksan",
+    "location": "Haeundae · AI scene",
     "box": [
-      0.069,
-      0.225,
-      0.15,
-      0.126
+      0.4373865680660589,
+      0.11918604698688084,
+      0.24564914703369145,
+      0.07867109571184439
     ],
-    "signText": "탑승구 1",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "탑승구 1 / 탑승시각 15:45",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_35",
@@ -520,16 +520,16 @@
     "roman": "sijang",
     "level": "low",
     "photo": "assets/photos/photo-35.jpg",
-    "location": "Sokcho",
+    "location": "Sokcho Market · AI scene",
     "box": [
-      0.63,
-      0.521,
-      0.125,
-      0.141
+      0.62,
+      0.275,
+      0.235,
+      0.11
     ],
-    "signText": "속초관광수산시장",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "속초관광시장",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_36",
@@ -539,16 +539,16 @@
     "roman": "gyeongchal",
     "level": "low",
     "photo": "assets/photos/photo-36.jpg",
-    "location": "Hadong",
+    "location": "Jeonju Hanok Village · AI scene",
     "box": [
-      0.505,
-      0.579,
-      0.04,
-      0.033
+      0.44,
+      0.23,
+      0.28,
+      0.11
     ],
     "signText": "경찰",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_37",
@@ -558,16 +558,16 @@
     "roman": "gyeongbokgung",
     "level": "medium",
     "photo": "assets/photos/photo-37.jpg",
-    "location": "Gyeongbokgung, Seoul",
+    "location": "Gyeongbokgung · AI scene",
     "box": [
-      0.369,
-      0.27,
-      0.087,
-      0.225
+      0.12885662511545967,
+      0.5085714285714286,
+      0.3539019993373326,
+      0.09928571428571431
     ],
     "signText": "경복궁",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_100",
@@ -577,16 +577,16 @@
     "roman": "mateu",
     "level": "low",
     "photo": "assets/photos/photo-100.jpg",
-    "location": "South Korea",
+    "location": "Ikseon-dong · AI scene",
     "box": [
-      0.736453125,
-      0.07308333333333339,
-      0.13373437499999996,
-      0.11216666666666664
+      0.41293661848822905,
+      0.2552237245990532,
+      0.2685083389282227,
+      0.11436688559395936
     ],
-    "signText": ")농협하나로마트",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "마트",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_101",
@@ -596,16 +596,16 @@
     "roman": "chwaryeongjung",
     "level": "high",
     "photo": "assets/photos/photo-101.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Myeongdong · AI scene",
     "box": [
-      0.33888447582781983,
-      0.33617717388425905,
-      0.029318225630585948,
-      0.024692195228955494
+      0.45637763513453594,
+      0.4571618152110948,
+      0.25602876118251255,
+      0.07986241476876399
     ],
     "signText": "CCTV 촬영중",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_102",
@@ -615,16 +615,16 @@
     "roman": "undonghwa",
     "level": "medium",
     "photo": "assets/photos/photo-102.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Seongsu · AI scene",
     "box": [
-      0.1731779976698824,
-      0.2827629323345042,
-      0.1556863534345816,
-      0.1579318845806218
+      0.20319574427847706,
+      0.24137999403942434,
+      0.170015253339495,
+      0.11527159009660992
     ],
-    "signText": "운동화•구두 • 이불 빨래방",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "운동화·구두·이불 빨래방",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_103",
@@ -634,16 +634,16 @@
     "roman": "bokgwon",
     "level": "medium",
     "photo": "assets/photos/photo-103.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Insadong · AI scene",
     "box": [
-      0.44808548065796017,
-      0.06912973296554614,
-      0.04833259186148642,
-      0.06785487338621177
+      0.45024530181747247,
+      0.1813995849958432,
+      0.31018883841378353,
+      0.16249449593680243
     ],
-    "signText": "주백복권방 T.833-0410",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "복권",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_104",
@@ -653,16 +653,16 @@
     "roman": "samgyeopsal",
     "level": "medium",
     "photo": "assets/photos/photo-104.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Gwangjang Market · AI scene",
     "box": [
-      0.45875393972224326,
-      0.5228071200879727,
-      0.055340780101005904,
-      0.03612110564460669
+      0.34374998894676023,
+      0.17071428327276317,
+      0.46354168483189173,
+      0.1751190512520927
     ],
-    "signText": "생삼겹살",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "삼겹살",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_105",
@@ -672,16 +672,16 @@
     "roman": "junghwayori",
     "level": "medium",
     "photo": "assets/photos/photo-105.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Hongdae · AI scene",
     "box": [
-      0.26737259643206507,
-      0.0570576952375057,
-      0.1584155417847019,
-      0.1633607490726262
+      0.29668099983217716,
+      0.148256746565252,
+      0.46913555690220426,
+      0.16655293055943088
     ],
-    "signText": "중화요리 호호차이나",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "중화요리",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_106",
@@ -691,16 +691,16 @@
     "roman": "ilbaneumsikjeom",
     "level": "high",
     "photo": "assets/photos/photo-106.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Haeundae · AI scene",
     "box": [
-      0.515886323058048,
-      0.42803998835563883,
-      0.13241569258419128,
-      0.06987080844344062
+      0.4479135941949893,
+      0.14666815809396883,
+      0.4136800084795271,
+      0.121355094909668
     ],
     "signText": "일반음식점",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_107",
@@ -710,16 +710,16 @@
     "roman": "cheung",
     "level": "low",
     "photo": "assets/photos/photo-107.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Nampo-dong · AI scene",
     "box": [
-      0.5530206109259999,
-      0.25239534957316456,
-      0.05424295084843178,
-      0.046864499366968904
+      0.55,
+      0.16714285714285715,
+      0.09065335627142568,
+      0.09739202640042455
     ],
     "signText": "2층",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_108",
@@ -729,16 +729,16 @@
     "roman": "suri",
     "level": "medium",
     "photo": "assets/photos/photo-108.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Jeonju Hanok Village · AI scene",
     "box": [
-      0.6186696117353518,
-      0.7179517710123845,
-      0.07051050533618008,
-      0.03706905488969858
+      0.5660884424948498,
+      0.24281454019334436,
+      0.18431913512093678,
+      0.09506314413888117
     ],
     "signText": "출장 상담 수리",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_109",
@@ -748,16 +748,16 @@
     "roman": "yeongeopjung",
     "level": "medium",
     "photo": "assets/photos/photo-109.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Jeju coast · AI scene",
     "box": [
-      0.23731007761627906,
-      0.5366976744186046,
-      0.042821705119509085,
-      0.02702129513643048
+      0.40707101236638693,
+      0.2081860226260982,
+      0.2568838255746024,
+      0.07914266313825336
     ],
     "signText": "영업중",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_110",
@@ -767,16 +767,16 @@
     "roman": "sundaeguk",
     "level": "medium",
     "photo": "assets/photos/photo-110.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Ikseon-dong · AI scene",
     "box": [
-      0.49281728956916127,
-      0.15070249580186557,
-      0.3894951224290528,
-      0.20277539847522608
+      0.39382940350020734,
+      0.16857142598574681,
+      0.4337568010602678,
+      0.12939369201660156
     ],
-    "signText": "송학순대국",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "순대국",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_111",
@@ -786,16 +786,16 @@
     "roman": "ilbaneumsikjeom",
     "level": "high",
     "photo": "assets/photos/photo-111.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Myeongdong · AI scene",
     "box": [
-      0.6453815277594036,
-      0.3269554410829847,
-      0.060799443568290035,
-      0.027339118067249313
+      0.35208711925658226,
+      0.18428571428571427,
+      0.3702359335763114,
+      0.10642857142857143
     ],
     "signText": "일반음식점",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_112",
@@ -805,16 +805,16 @@
     "roman": "jjamppong",
     "level": "medium",
     "photo": "assets/photos/photo-112.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Seongsu · AI scene",
     "box": [
-      0.49935265533989337,
-      0.347360492237202,
-      0.042278481694171255,
-      0.04302749966379871
+      0.48341610268909413,
+      0.18426745839913616,
+      0.25460771833147317,
+      0.11871960231236045
     ],
-    "signText": "강릉교동짬뽕본점",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "짬뽕",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_113",
@@ -824,16 +824,16 @@
     "roman": "danggujang",
     "level": "medium",
     "photo": "assets/photos/photo-113.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Insadong · AI scene",
     "box": [
-      0.5258726430458496,
-      0.33772492888657113,
-      0.31512227399311943,
-      0.1102345560838337
+      0.32304899893839,
+      0.15406976654324722,
+      0.4047186987740653,
+      0.15552325657435828
     ],
-    "signText": "AVLR 당구장",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "당구장",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_114",
@@ -843,16 +843,16 @@
     "roman": "pojang",
     "level": "low",
     "photo": "assets/photos/photo-114.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Gwangjang Market · AI scene",
     "box": [
-      0.49288880931543055,
-      0.47175516690200947,
-      0.09257591666219955,
-      0.0769652890921182
+      0.5045372043145225,
+      0.167142857761563,
+      0.28312159946986604,
+      0.12646179199218754
     ],
     "signText": "포장",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_115",
@@ -862,16 +862,16 @@
     "roman": "cheolmul",
     "level": "medium",
     "photo": "assets/photos/photo-115.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Hongdae · AI scene",
     "box": [
-      0.38318755847105584,
-      0.13851506382446643,
-      0.14860547391604634,
-      0.10745666012354194
+      0.27083332464819887,
+      0.13333332970028833,
+      0.49479168483189173,
+      0.19595238821847105
     ],
-    "signText": "지약 철물•설비",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "철물",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_116",
@@ -881,16 +881,16 @@
     "roman": "dojang",
     "level": "medium",
     "photo": "assets/photos/photo-116.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Haeundae · AI scene",
     "box": [
-      0.140410852751938,
-      0.38698837209302317,
-      0.06607751877906978,
-      0.035629894885899516
+      0.38467006872991477,
+      0.14318828056072763,
+      0.39883747100830075,
+      0.21348122732979913
     ],
     "signText": "도장",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_117",
@@ -900,16 +900,16 @@
     "roman": "pojang ganeung",
     "level": "high",
     "photo": "assets/photos/photo-117.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Nampo-dong · AI scene",
     "box": [
-      0.6765614917641009,
-      0.7496893164310073,
-      0.04531451711937717,
-      0.027704700212339617
+      0.3738656933536668,
+      0.17428571428571427,
+      0.3647912979125977,
+      0.11214285714285721
     ],
     "signText": "포장가능",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_118",
@@ -919,16 +919,16 @@
     "roman": "maekju",
     "level": "low",
     "photo": "assets/photos/photo-118.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Jeonju Hanok Village · AI scene",
     "box": [
-      0.7728661896432211,
-      0.7431446755050005,
-      0.053899482735114246,
-      0.03154108236964637
+      0.5787946402238445,
+      0.215000001171733,
+      0.17438140596662255,
+      0.08441860198974616
     ],
-    "signText": "소주 /맥주",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "소주 / 맥주",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_119",
@@ -938,16 +938,16 @@
     "roman": "hansik",
     "level": "medium",
     "photo": "assets/photos/photo-119.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Jeju coast · AI scene",
     "box": [
-      0.4321724108559821,
-      0.2618602940687068,
-      0.04062605009611575,
-      0.043497042598768965
+      0.3882038533883157,
+      0.2119978610939327,
+      0.25536684308733265,
+      0.11251835414341516
     ],
-    "signText": "한식요리전문점",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "한식",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_120",
@@ -957,16 +957,16 @@
     "roman": "chaek",
     "level": "low",
     "photo": "assets/photos/photo-120.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Ikseon-dong · AI scene",
     "box": [
-      0.434705823448242,
-      0.44786016618022884,
-      0.07082021094707308,
-      0.09442694792943074
+      0.4301270419136923,
+      0.1991279069767442,
+      0.10163339326477111,
+      0.12936046439760984
     ],
-    "signText": "심다 책방",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "책",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_121",
@@ -976,16 +976,16 @@
     "roman": "muhanripil",
     "level": "high",
     "photo": "assets/photos/photo-121.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Myeongdong · AI scene",
     "box": [
-      0.4563750006835937,
-      0.5585,
-      0.07787499910156248,
-      0.04758333333333331
+      0.4410163308648358,
+      0.20639535015216204,
+      0.3103448322841099,
+      0.12646179199218754
     ],
     "signText": "무한리필",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_122",
@@ -995,16 +995,16 @@
     "roman": "gil",
     "level": "low",
     "photo": "assets/photos/photo-122.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Seongsu · AI scene",
     "box": [
-      0.44870799587657395,
-      0.2874429529903155,
-      0.04070009990970341,
-      0.0395991547780683
+      0.36479128878402906,
+      0.17296511627906974,
+      0.20508166832425884,
+      0.09011627846899228
     ],
-    "signText": "우산초교길",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "길",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_123",
@@ -1014,16 +1014,16 @@
     "roman": "budongsan",
     "level": "medium",
     "photo": "assets/photos/photo-123.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Insadong · AI scene",
     "box": [
-      0.41230165049956374,
-      0.7099705834707558,
-      0.1880145330075142,
-      0.1633956783370546
+      0.3539019939848168,
+      0.17714285714285716,
+      0.40834846496582033,
+      0.10928571428571432
     ],
-    "signText": "우산부동산",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "부동산",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_124",
@@ -1033,16 +1033,16 @@
     "roman": "haejangguk",
     "level": "medium",
     "photo": "assets/photos/photo-124.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Gwangjang Market · AI scene",
     "box": [
-      0.23797973344692755,
-      0.0608348943462218,
-      0.393310217829264,
-      0.35618029813864194
+      0.28124999785156257,
+      0.12916666706597224,
+      0.515625,
+      0.1875
     ],
     "signText": "해장국",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_125",
@@ -1052,16 +1052,16 @@
     "roman": "samgyeopsal",
     "level": "medium",
     "photo": "assets/photos/photo-125.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Hongdae · AI scene",
     "box": [
-      0.13137500058035714,
-      0.6335,
-      0.04662499941964285,
-      0.03300000000000003
+      0.3390797120700853,
+      0.12308784347597812,
+      0.47832006726946147,
+      0.22928439549037383
     ],
     "signText": "삼겹살",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_126",
@@ -1071,16 +1071,16 @@
     "roman": "churipgu",
     "level": "medium",
     "photo": "assets/photos/photo-126.jpg",
-    "location": "South Korea",
+    "location": "Haeundae · AI scene",
     "box": [
-      0.310245632661602,
-      0.4787407772991994,
-      0.0689306954331696,
-      0.025398068091521675
+      0.5499092547998919,
+      0.23110465049453466,
+      0.30308529990059985,
+      0.07703488486153742
     ],
-    "signText": "정면의 중앙과 양 옆으로 출입구가 나있고 가운데 출입구 위로 장미꽃 모양의 창을 설치했다.",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "출입구",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_127",
@@ -1090,16 +1090,16 @@
     "roman": "ipgu",
     "level": "low",
     "photo": "assets/photos/photo-127.jpg",
-    "location": "South Korea",
+    "location": "Nampo-dong · AI scene",
     "box": [
-      0.7501250002734375,
-      0.5126666666666667,
-      0.027874999726562488,
-      0.02674999999999994
+      0.4812499975932395,
+      0.2542857168974064,
+      0.1993307658604213,
+      0.0945514896937778
     ],
     "signText": "입구",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_128",
@@ -1109,16 +1109,16 @@
     "roman": "hyuil",
     "level": "medium",
     "photo": "assets/photos/photo-128.jpg",
-    "location": "South Korea",
+    "location": "Jeonju Hanok Village · AI scene",
     "box": [
-      0.3582639650859779,
-      0.3303634551242731,
-      0.08997673501571019,
-      0.04101504704356196
+      0.5417410714285714,
+      0.25,
+      0.13660714285714282,
+      0.07285714285714284
     ],
-    "signText": "다음의 휴일날 폐점합니다:",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "다음의 휴일날 폐점합니다 / 새해(1월 1일)",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_129",
@@ -1128,16 +1128,16 @@
     "roman": "misulgwan",
     "level": "medium",
     "photo": "assets/photos/photo-129.jpg",
-    "location": "South Korea",
+    "location": "Jeju coast · AI scene",
     "box": [
-      0.42894444444444446,
-      0.575746835443038,
-      0.11711111111111105,
-      0.05863291139240512
+      0.5426497238602922,
+      0.1685714285714286,
+      0.31760436466762,
+      0.10499999999999998
     ],
-    "signText": "국립현대미술관 덕수궁관",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "미술관",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_130",
@@ -1147,16 +1147,16 @@
     "roman": "sobang",
     "level": "medium",
     "photo": "assets/photos/photo-130.jpg",
-    "location": "South Korea",
+    "location": "Ikseon-dong · AI scene",
     "box": [
-      0.593875001140625,
-      0.4690679156908666,
-      0.10795312385937506,
-      0.07591569086651051
+      0.4337568114316732,
+      0.12642857225425608,
+      0.2377495356968471,
+      0.09450165884835382
     ],
-    "signText": "소방서",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "소방",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_131",
@@ -1166,16 +1166,16 @@
     "roman": "senteo",
     "level": "medium",
     "photo": "assets/photos/photo-131.jpg",
-    "location": "South Korea",
+    "location": "Myeongdong · AI scene",
     "box": [
-      0.42434375,
-      0.48717341640706124,
-      0.11146875,
-      0.054728971962616835
+      0.4792141846482104,
+      0.22107807651959543,
+      0.24073871885027198,
+      0.11265002114432199
     ],
-    "signText": "(무역센터)",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "센터",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_132",
@@ -1185,16 +1185,16 @@
     "roman": "naganeun got",
     "level": "medium",
     "photo": "assets/photos/photo-132.jpg",
-    "location": "South Korea",
+    "location": "Seongsu · AI scene",
     "box": [
-      0.17335659022932814,
-      0.24014519906323184,
-      0.16685271183785527,
-      0.061864168618266935
+      0.3956442903932128,
+      0.2542857141833095,
+      0.3248638698032924,
+      0.05821428571428566
     ],
     "signText": "나가는 곳",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_133",
@@ -1204,16 +1204,16 @@
     "roman": "yeok",
     "level": "low",
     "photo": "assets/photos/photo-133.jpg",
-    "location": "South Korea",
+    "location": "Insadong · AI scene",
     "box": [
-      0.52278125,
-      0.1668333333333334,
-      0.04584374823437509,
-      0.08091666666666664
+      0.5517241380099425,
+      0.23691860465116277,
+      0.18330308450248545,
+      0.07412790665444902
     ],
-    "signText": "창등역",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "역",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_134",
@@ -1223,16 +1223,16 @@
     "roman": "churipgeumji",
     "level": "high",
     "photo": "assets/photos/photo-134.jpg",
-    "location": "South Korea",
+    "location": "Gwangjang Market · AI scene",
     "box": [
-      0.7350983320596164,
-      0.3870452347387441,
-      0.07520224431920564,
-      0.049023935051089484
+      0.5323412615541312,
+      0.36464385040944847,
+      0.24645769936697826,
+      0.08222968237740647
     ],
     "signText": "무단출입금지",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_135",
@@ -1242,16 +1242,16 @@
     "roman": "gwallam",
     "level": "medium",
     "photo": "assets/photos/photo-135.jpg",
-    "location": "Seoul, South Korea",
+    "location": "Hongdae · AI scene",
     "box": [
-      0.34226409938907354,
-      0.10693351686831742,
-      0.06762049802597275,
-      0.04099485248234491
+      0.42351864760362645,
+      0.2195198726224804,
+      0.24568541390555243,
+      0.09634060450962612
     ],
     "signText": "관람안내",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_136",
@@ -1261,16 +1261,16 @@
     "roman": "bogwan",
     "level": "medium",
     "photo": "assets/photos/photo-136.jpg",
-    "location": "South Korea",
+    "location": "Haeundae · AI scene",
     "box": [
-      0.36809375,
-      0.40016666666666667,
-      0.03881250000000003,
-      0.03300000000000003
+      0.5396309919433033,
+      0.20769676703687134,
+      0.2780408041817801,
+      0.10746870858328683
     ],
-    "signText": "간행하기 위해 만든 책판 262매가 보관되어 있다.",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "보관",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_137",
@@ -1280,16 +1280,16 @@
     "roman": "munhwajae",
     "level": "high",
     "photo": "assets/photos/photo-137.jpg",
-    "location": "South Korea",
+    "location": "Nampo-dong · AI scene",
     "box": [
-      0.426296875,
-      0.2689166666666667,
-      0.041156250000000005,
-      0.028833333333333266
+      0.41016333669274363,
+      0.26857142912879106,
+      0.3738656997680664,
+      0.11805647713797429
     ],
-    "signText": "경상남도 유형문화재 제79호",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "문화재",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_138",
@@ -1299,16 +1299,16 @@
     "roman": "munhwajae",
     "level": "high",
     "photo": "assets/photos/photo-138.jpg",
-    "location": "South Korea",
+    "location": "Jeonju Hanok Village · AI scene",
     "box": [
-      0.8423125,
-      0.29576580796252927,
-      0.047015625000000005,
-      0.03141920374707263
+      0.3371635692056129,
+      0.22652795050752206,
+      0.3346638815743583,
+      0.10191846575055807
     ],
-    "signText": "전라남도 유형문화재 제64호",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "문화재",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_139",
@@ -1318,16 +1318,16 @@
     "roman": "doro",
     "level": "low",
     "photo": "assets/photos/photo-139.jpg",
-    "location": "South Korea",
+    "location": "Jeju coast · AI scene",
     "box": [
-      0.3188749903142452,
-      0.8314166666666667,
-      0.14818749031424522,
-      0.12466666666666659
+      0.3938294089279828,
+      0.11773255921677495,
+      0.23049000331333702,
+      0.07441029684884215
     ],
-    "signText": "한국도로공사",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "도로",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_140",
@@ -1337,16 +1337,16 @@
     "roman": "jeongsik",
     "level": "medium",
     "photo": "assets/photos/photo-140.jpg",
-    "location": "Seoul, South Korea",
+    "location": "Ikseon-dong · AI scene",
     "box": [
-      0.5881818604658631,
-      0.8511461739507824,
-      0.03922202064486491,
-      0.024798481098304292
+      0.4101633419938088,
+      0.16714285714285715,
+      0.24863883427211214,
+      0.11214285714285721
     ],
-    "signText": "LKOREAN BREAKFAST(한국식 아침정식)",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "정식",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_141",
@@ -1356,16 +1356,16 @@
     "roman": "munhwa",
     "level": "medium",
     "photo": "assets/photos/photo-141.jpg",
-    "location": "Seoul, South Korea",
+    "location": "Myeongdong · AI scene",
     "box": [
-      0.3798125,
-      0.3824168618266979,
-      0.034125000000000016,
-      0.03610304449648716
+      0.3901996449814878,
+      0.2221428571428572,
+      0.3012704031808036,
+      0.13857142857142857
     ],
-    "signText": "(문화인]",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "문화",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_142",
@@ -1375,16 +1375,16 @@
     "roman": "annae",
     "level": "medium",
     "photo": "assets/photos/photo-142.jpg",
-    "location": "South Korea",
+    "location": "Seongsu · AI scene",
     "box": [
-      0.2610625,
-      0.22099999999999997,
-      0.07474999857421882,
-      0.05800000000000005
+      0.7091351076899725,
+      0.12541079931695953,
+      0.15280141830444338,
+      0.08554814474923278
     ],
-    "signText": "물품 신고 안내",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "테러 의심 인물 물품 신고 안내",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_143",
@@ -1394,16 +1394,16 @@
     "roman": "hakgyo",
     "level": "low",
     "photo": "assets/photos/photo-143.jpg",
-    "location": "South Korea",
+    "location": "Insadong · AI scene",
     "box": [
-      0.3298125,
-      0.45902250803858524,
-      0.0684999970982143,
-      0.08195498392282952
+      0.44646097658358935,
+      0.2776162810862035,
+      0.2468239648001534,
+      0.09309800284249437
     ],
-    "signText": "정암 전인기독학교",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "학교",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_144",
@@ -1413,16 +1413,16 @@
     "roman": "geumji",
     "level": "medium",
     "photo": "assets/photos/photo-144.jpg",
-    "location": "South Korea",
+    "location": "Gwangjang Market · AI scene",
     "box": [
-      0.3678790323468608,
-      0.055439299785852936,
-      0.07250024706032127,
-      0.03688293158545908
+      0.4137931048593059,
+      0.4735714289302111,
+      0.24863883427211214,
+      0.08456810542515347
     ],
-    "signText": "판이금지구 전류진적비",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "금지",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_145",
@@ -1432,16 +1432,16 @@
     "roman": "yeok",
     "level": "low",
     "photo": "assets/photos/photo-145.jpg",
-    "location": "South Korea",
+    "location": "Hongdae · AI scene",
     "box": [
-      0.6291353065539113,
-      0.3790985915492957,
-      0.02502748312896408,
-      0.041802816901408524
+      0.5680580763322883,
+      0.19767441860465118,
+      0.08711433717208383,
+      0.0799418601017442
     ],
-    "signText": "오금역",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "역",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_146",
@@ -1451,16 +1451,16 @@
     "roman": "menyu",
     "level": "low",
     "photo": "assets/photos/photo-146.jpg",
-    "location": "Seoul, South Korea",
+    "location": "Haeundae · AI scene",
     "box": [
-      0.36130249242561663,
-      0.7574731554355776,
-      0.11542332363719415,
-      0.055908507265386986
+      0.5022222393060704,
+      0.18790673093419552,
+      0.16967464174543112,
+      0.06889286586216525
     ],
-    "signText": "시금니쳐 메뉴",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "메뉴",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_147",
@@ -1470,16 +1470,16 @@
     "roman": "heubyeon",
     "level": "medium",
     "photo": "assets/photos/photo-147.jpg",
-    "location": "South Korea",
+    "location": "Nampo-dong · AI scene",
     "box": [
-      0.3692222230555555,
-      0.6417845433255269,
-      0.15594574569444453,
-      0.10811709601873543
+      0.4481565743186201,
+      0.3877491625507743,
+      0.12914496149335586,
+      0.05558994293212882
     ],
-    "signText": "흡연금지",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "출입구앞 흡연금지",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_148",
@@ -1489,16 +1489,16 @@
     "roman": "hwanyeonghamnida",
     "level": "high",
     "photo": "assets/photos/photo-148.jpg",
-    "location": "Seoul, South Korea",
+    "location": "Jeonju Hanok Village · AI scene",
     "box": [
-      0.509109375,
-      0.41474999999999995,
-      0.176703124921875,
-      0.055916666666666726
+      0.39382940901389907,
+      0.2221428568612438,
+      0.37931033543178017,
+      0.0903571428571428
     ],
-    "signText": "오신것을 환영합니다",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "환영합니다",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_149",
@@ -1508,16 +1508,16 @@
     "roman": "sobang",
     "level": "medium",
     "photo": "assets/photos/photo-149.jpg",
-    "location": "South Korea",
+    "location": "Jeju coast · AI scene",
     "box": [
-      0.5933605095032445,
-      0.7156342965714796,
-      0.11148727925161517,
-      0.08467373019156432
+      0.5045371997645477,
+      0.1757142857142857,
+      0.2504537309919085,
+      0.10214285714285709
     ],
-    "signText": "경기도 과천소방서",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "소방",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_150",
@@ -1527,16 +1527,16 @@
     "roman": "wiheom",
     "level": "medium",
     "photo": "assets/photos/photo-150.jpg",
-    "location": "South Korea",
+    "location": "Ikseon-dong · AI scene",
     "box": [
-      0.28889453125,
-      0.22881249999999997,
-      0.05990625000000005,
-      0.043937500000000074
+      0.6495234890016048,
+      0.3878650587675425,
+      0.12689244406563893,
+      0.07405790056501127
     ],
-    "signText": "재난위험시설(D등급) 지정 안내 표지판",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "재난위험시설 / 항상 주의하시기 바랍니다",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_151",
@@ -1546,16 +1546,16 @@
     "roman": "josim",
     "level": "medium",
     "photo": "assets/photos/photo-151.jpg",
-    "location": "South Korea",
+    "location": "Myeongdong · AI scene",
     "box": [
-      0.816140625,
-      0.427924882629108,
-      0.05717187476562502,
-      0.050253521126760514
+      0.6140625015603133,
+      0.4069767439970926,
+      0.14637306758335655,
+      0.07302325657435826
     ],
-    "signText": "불조심",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "화기주의 / 불조심",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_152",
@@ -1565,16 +1565,16 @@
     "roman": "gongwon",
     "level": "low",
     "photo": "assets/photos/photo-152.jpg",
-    "location": "South Korea",
+    "location": "Seongsu · AI scene",
     "box": [
-      0.3733671875,
-      0.18569555035128804,
-      0.15912500000000007,
-      0.12275409836065576
+      0.5335753161775886,
+      0.23401162834502598,
+      0.16696914945329944,
+      0.08455980028424936
     ],
-    "signText": "폐철도부지 공원화사업",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "공원",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_153",
@@ -1584,16 +1584,16 @@
     "roman": "hwanyeonghamnida",
     "level": "high",
     "photo": "assets/photos/photo-153.jpg",
-    "location": "South Korea",
+    "location": "Insadong · AI scene",
     "box": [
-      0.5153594033122063,
-      0.30641666666666667,
-      0.41576559512529365,
-      0.13508333333333333
+      0.4053172710427478,
+      0.1924548994679358,
+      0.4547157696315221,
+      0.11859761919294076
     ],
-    "signText": "여심청에 오신것을 환영합니다",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "환영합니다",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_154",
@@ -1603,16 +1603,16 @@
     "roman": "yeyak",
     "level": "medium",
     "photo": "assets/photos/photo-154.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Gwangjang Market · AI scene",
     "box": [
-      0.8084267040879287,
-      0.26432400003490386,
-      0.05345861007249919,
-      0.048190174238523564
+      0.43801954616290256,
+      0.18912596596820064,
+      0.22004162924630305,
+      0.13876626150948657
     ],
     "signText": "단체예약환영",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_155",
@@ -1622,16 +1622,16 @@
     "roman": "anjeon",
     "level": "medium",
     "photo": "assets/photos/photo-155.jpg",
-    "location": "South Korea",
+    "location": "Hongdae · AI scene",
     "box": [
-      0.629396005229327,
-      0.3209503086772313,
-      0.035269938496872766,
-      0.03874950820807832
+      0.29830924044634577,
+      0.18356714329736157,
+      0.31746226719447546,
+      0.12538710457938063
     ],
-    "signText": "• 철도 근접공사 중 전차선에 접촉되면 안전사고가 발생되어 열차운행 중단과",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "안전",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_156",
@@ -1641,16 +1641,16 @@
     "roman": "senteo",
     "level": "medium",
     "photo": "assets/photos/photo-156.jpg",
-    "location": "Seoul, South Korea",
+    "location": "Haeundae · AI scene",
     "box": [
-      0.69153125,
-      0.5314166666666666,
-      0.05521874999999998,
-      0.045499999999999985
+      0.6631602823659666,
+      0.18206979295104686,
+      0.12764607838221964,
+      0.07621427263532365
     ],
-    "signText": "한-아세안 센터 8F",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "한-아세안센터 8F",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_157",
@@ -1660,16 +1660,16 @@
     "roman": "byeongwon",
     "level": "low",
     "photo": "assets/photos/photo-157.jpg",
-    "location": "South Korea",
+    "location": "Nampo-dong · AI scene",
     "box": [
-      0.630203125,
-      0.51475,
-      0.1868593719791667,
-      0.17049999999999998
+      0.5022321365876169,
+      0.16642857142857137,
+      0.252976199558803,
+      0.16285714285714292
     ],
-    "signText": "국군춘천병원",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "병원",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_158",
@@ -1679,16 +1679,16 @@
     "roman": "sundaeguk",
     "level": "medium",
     "photo": "assets/photos/photo-158.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Jeonju Hanok Village · AI scene",
     "box": [
-      0.5764913341257522,
-      0.7874917288218484,
-      0.04358397549351378,
-      0.034196523741251816
+      0.3938294061341573,
+      0.19912790681379988,
+      0.3321234021868025,
+      0.10319767543247771
     ],
-    "signText": "순대국 전문점",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "순대국",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_159",
@@ -1698,16 +1698,16 @@
     "roman": "panmae",
     "level": "medium",
     "photo": "assets/photos/photo-159.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Jeju coast · AI scene",
     "box": [
-      0.16868129260079828,
-      0.41876834792042217,
-      0.1516264284124968,
-      0.12228441042231686
+      0.5067977718902188,
+      0.1793830581536069,
+      0.285395131792341,
+      0.14802528381347657
     ],
-    "signText": "!가전판매장",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "판매",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_160",
@@ -1717,16 +1717,16 @@
     "roman": "sseuregi",
     "level": "medium",
     "photo": "assets/photos/photo-160.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Ikseon-dong · AI scene",
     "box": [
-      0.32538973551988604,
-      0.7668333333333334,
-      0.11170902824401852,
-      0.12466666666666659
+      0.5734382299809059,
+      0.4037913408775178,
+      0.13182559694562646,
+      0.042410118920462425
     ],
-    "signText": "이곳은 쓰레기를 버리는 곳이 아닙니",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "이곳은 쓰레기를 버리는 곳이 아닙니다",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_161",
@@ -1736,16 +1736,16 @@
     "roman": "yakguk",
     "level": "low",
     "photo": "assets/photos/photo-161.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Myeongdong · AI scene",
     "box": [
-      0.7171712603214128,
-      0.1496165360097319,
-      0.21176623990539234,
-      0.24063346372577676
+      0.4374999954586938,
+      0.12916667046340224,
+      0.3645833424159459,
+      0.20011904035295758
     ],
-    "signText": "동약국",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "약국",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_162",
@@ -1755,16 +1755,16 @@
     "roman": "samgyeopsal",
     "level": "medium",
     "photo": "assets/photos/photo-162.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Seongsu · AI scene",
     "box": [
-      0.22492567698625313,
-      0.43889550903819186,
-      0.1858742494062436,
-      0.06838313001419238
+      0.36458334027550104,
+      0.15416666485014419,
+      0.35416665758405413,
+      0.17083333696637826
     ],
     "signText": "삼겹살",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_163",
@@ -1774,16 +1774,16 @@
     "roman": "eunhaeng",
     "level": "low",
     "photo": "assets/photos/photo-163.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Insadong · AI scene",
     "box": [
-      0.41587206926317566,
-      0.1741361612624298,
-      0.2911190686953401,
-      0.17811295036715746
+      0.4957396144793963,
+      0.2641353551203427,
+      0.18813701357160295,
+      0.10316321781703408
     ],
-    "signText": "§신한은행",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "은행",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_164",
@@ -1793,16 +1793,16 @@
     "roman": "guksu",
     "level": "low",
     "photo": "assets/photos/photo-164.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Gwangjang Market · AI scene",
     "box": [
-      0.46139549505381805,
-      0.6211340457125433,
-      0.03072376402684357,
-      0.037338351244806
+      0.3593749988020834,
+      0.1500000016776336,
+      0.35937500000000006,
+      0.14166666303362174
     ],
-    "signText": "두부전•잔치국수",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "국수",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_165",
@@ -1812,16 +1812,16 @@
     "roman": "galbitang",
     "level": "medium",
     "photo": "assets/photos/photo-165.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Hongdae · AI scene",
     "box": [
-      0.7548125000520833,
-      0.2230833333333333,
-      0.041937499401041634,
-      0.035083333333333355
+      0.4264972831899966,
+      0.14214285831436713,
+      0.3357531683785575,
+      0.12093853541782928
     ],
     "signText": "갈비탕",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_166",
@@ -1831,16 +1831,16 @@
     "roman": "busan",
     "level": "low",
     "photo": "assets/photos/photo-166.jpg",
-    "location": "Busan, South Korea",
+    "location": "Haeundae · AI scene",
     "box": [
-      0.2731680613402042,
-      0.30765353453406974,
-      0.2962440479496449,
-      0.17302069548601062
+      0.35170372116644455,
+      0.2735691425879736,
+      0.18388338088989253,
+      0.06603330884660985
     ],
-    "signText": "부산역",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "부산",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_167",
@@ -1850,16 +1850,16 @@
     "roman": "sohwagi",
     "level": "high",
     "photo": "assets/photos/photo-167.jpg",
-    "location": "Busan, South Korea",
+    "location": "Nampo-dong · AI scene",
     "box": [
-      0.8423125003125,
-      0.5085,
-      0.06693749912946423,
-      0.035083333333333355
+      0.5312904392692701,
+      0.1506918666277277,
+      0.2297164916992187,
+      0.07626444680350164
     ],
     "signText": "소화기",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_168",
@@ -1869,16 +1869,16 @@
     "roman": "senteo",
     "level": "medium",
     "photo": "assets/photos/photo-168.jpg",
-    "location": "Busan, South Korea",
+    "location": "Jeonju Hanok Village · AI scene",
     "box": [
-      0.5987896755585295,
-      0.08589913174889707,
-      0.045780443813732696,
-      0.05306021649174775
+      0.45580169587039143,
+      0.28233918293471416,
+      0.22942096165248327,
+      0.09070127759660984
     ],
-    "signText": "고객서비스센터",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "센터",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_169",
@@ -1888,16 +1888,16 @@
     "roman": "keopi",
     "level": "low",
     "photo": "assets/photos/photo-169.jpg",
-    "location": "Seoul, South Korea",
+    "location": "Jeju coast · AI scene",
     "box": [
-      0.4241018672236796,
-      0.3563670605003282,
-      0.029302733340819065,
-      0.03664539668051536
+      0.4791288586140334,
+      0.19186046283506475,
+      0.20326678412301202,
+      0.09599668230329239
     ],
-    "signText": "커피전문점",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "커피",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_170",
@@ -1907,16 +1907,16 @@
     "roman": "jeonhwa",
     "level": "low",
     "photo": "assets/photos/photo-170.jpg",
-    "location": "Seoul, South Korea",
+    "location": "Ikseon-dong · AI scene",
     "box": [
-      0.25770190792060554,
-      0.4559258480801991,
-      0.07650781126542189,
-      0.05291068991868697
+      0.47,
+      0.205,
+      0.235,
+      0.1
     ],
-    "signText": "전 화기",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "전화",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_171",
@@ -1926,16 +1926,16 @@
     "roman": "gongwon",
     "level": "low",
     "photo": "assets/photos/photo-171.jpg",
-    "location": "Busan, South Korea",
+    "location": "Myeongdong · AI scene",
     "box": [
-      0.44725300110523736,
-      0.47689633079489613,
-      0.06729334151191868,
-      0.0738318441269028
+      0.42468240154633685,
+      0.19331395288311137,
+      0.30852993556431363,
+      0.10319767543247771
     ],
-    "signText": "[부산시민공원 •송상현광장|",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "공원",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_172",
@@ -1945,16 +1945,16 @@
     "roman": "beomeosa",
     "level": "high",
     "photo": "assets/photos/photo-172.jpg",
-    "location": "South Korea",
+    "location": "Beomeosa · AI scene",
     "box": [
-      0.3985625,
-      0.35016666666666674,
-      0.18099999897058822,
-      0.08924999999999994
+      0.36116152150983033,
+      0.2250000004954622,
+      0.4083484649658203,
+      0.15581395285470145
     ],
     "signText": "범어사",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_173",
@@ -1964,16 +1964,16 @@
     "roman": "misulgwan",
     "level": "medium",
     "photo": "assets/photos/photo-173.jpg",
-    "location": "South Korea",
+    "location": "Insadong · AI scene",
     "box": [
-      0.563796875,
-      0.48350000000000004,
-      0.05932031250000003,
-      0.05174999999999996
+      0.4591651555972766,
+      0.1800000016475436,
+      0.37386569976806644,
+      0.12523255484444762
     ],
-    "signText": "| 시립미술관 |",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "미술관",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_174",
@@ -1983,16 +1983,16 @@
     "roman": "gukjegeumyungsenteo",
     "level": "high",
     "photo": "assets/photos/photo-174.jpg",
-    "location": "Busan, South Korea",
+    "location": "Gwangjang Market · AI scene",
     "box": [
-      0.282,
-      0.388,
-      0.208,
-      0.128
+      0.34242743342472964,
+      0.14363884935258187,
+      0.5260984693254744,
+      0.18066005706787103
     ],
-    "signText": "국제금융센터 • 부산은행",
-    "reviewed_at": "2026-10-15",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "국제금융센터",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_175",
@@ -2002,16 +2002,16 @@
     "roman": "yakguk",
     "level": "low",
     "photo": "assets/photos/photo-175.jpg",
-    "location": "South Korea",
+    "location": "Hongdae · AI scene",
     "box": [
-      0.7305034432425495,
-      0.5217710777807782,
-      0.06321103664365835,
-      0.0564529299072134
+      0.48647695585378486,
+      0.16757586045009476,
+      0.3308624540056501,
+      0.1932749394008091
     ],
-    "signText": "홍익약국",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "약국",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_176",
@@ -2021,16 +2021,16 @@
     "roman": "busan",
     "level": "low",
     "photo": "assets/photos/photo-176.jpg",
-    "location": "Busan, South Korea",
+    "location": "Haeundae · AI scene",
     "box": [
-      0.33440252007826604,
-      0.5337361261808307,
-      0.10287604679624934,
-      0.07724213220525289
+      0.39382939981880927,
+      0.17999999992211424,
+      0.2123411996023996,
+      0.08598837171282092
     ],
-    "signText": "부산여자대학",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "부산",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_177",
@@ -2040,16 +2040,16 @@
     "roman": "jonghabundongjang",
     "level": "high",
     "photo": "assets/photos/photo-177.jpg",
-    "location": "Busan, South Korea",
+    "location": "Nampo-dong · AI scene",
     "box": [
-      0.24700000326171878,
-      0.35016666666666674,
-      0.5278749967382812,
-      0.17049999999999998
+      0.3847550042576654,
+      0.2671428571428571,
+      0.38475497109549384,
+      0.06285714285714294
     ],
     "signText": "종합운동장",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_178",
@@ -2059,16 +2059,16 @@
     "roman": "seoul",
     "level": "low",
     "photo": "assets/photos/photo-178.jpg",
-    "location": "Busan, South Korea",
+    "location": "Jeonju Hanok Village · AI scene",
     "box": [
-      0.419243458206491,
-      0.21600419458392395,
-      0.14058364395119582,
-      0.13418576584321218
+      0.4791288542747788,
+      0.2107142845296066,
+      0.18471043450491764,
+      0.08434385572160985
     ],
-    "signText": "서울(경부) 선산휴게소",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "서울",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_179",
@@ -2078,16 +2078,16 @@
     "roman": "beoseu",
     "level": "low",
     "photo": "assets/photos/photo-179.jpg",
-    "location": "Busan, South Korea",
+    "location": "Jeju coast · AI scene",
     "box": [
-      0.8086371870308144,
-      0.5897670755884646,
-      0.06407337401915125,
-      0.07573283736227387
+      0.4954627973205017,
+      0.200581395298434,
+      0.15426496778215681,
+      0.0625
     ],
-    "signText": "순환버스",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "버스",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_180",
@@ -2097,16 +2097,16 @@
     "roman": "busan",
     "level": "low",
     "photo": "assets/photos/photo-180.jpg",
-    "location": "Busan, South Korea",
+    "location": "Ikseon-dong · AI scene",
     "box": [
-      0.35755110073234264,
-      0.293593392072639,
-      0.1292470506225158,
-      0.07927785258092568
+      0.5027223207244979,
+      0.1947674435080088,
+      0.17942053931100033,
+      0.09594684055873326
     ],
-    "signText": "부산진구",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "부산",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_181",
@@ -2116,16 +2116,16 @@
     "roman": "daehak",
     "level": "medium",
     "photo": "assets/photos/photo-181.jpg",
-    "location": "South Korea",
+    "location": "Myeongdong · AI scene",
     "box": [
-      0.521609375,
-      0.53975,
-      0.12670312499999992,
-      0.07883333333333342
+      0.5099818496889662,
+      0.27761628121423865,
+      0.19056261607578817,
+      0.0973837171282087
     ],
-    "signText": "동주대학",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "대학",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_182",
@@ -2135,16 +2135,16 @@
     "roman": "bangmyeon",
     "level": "medium",
     "photo": "assets/photos/photo-182.jpg",
-    "location": "South Korea",
+    "location": "Seongsu · AI scene",
     "box": [
-      0.3831025823134572,
-      0.10643208526261172,
-      0.06524000674265129,
-      0.04774391660711064
+      0.5823660736786197,
+      0.17285714385240114,
+      0.1308825629098075,
+      0.048073087419782445
     ],
-    "signText": "토성동 방면",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "토성동 방면 / 5 6 7 8 →",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_183",
@@ -2154,16 +2154,16 @@
     "roman": "haesuyokjang",
     "level": "high",
     "photo": "assets/photos/photo-183.jpg",
-    "location": "South Korea",
+    "location": "Insadong · AI scene",
     "box": [
-      0.4849989004053641,
-      0.3550959407696035,
-      0.1260920214269854,
-      0.08460224233052382
+      0.3935807323743327,
+      0.22604565696746604,
+      0.4324392591203962,
+      0.10023426600864949
     ],
-    "signText": "다대포해수욕장",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "해수욕장",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_184",
@@ -2173,16 +2173,16 @@
     "roman": "byeongwon",
     "level": "low",
     "photo": "assets/photos/photo-184.jpg",
-    "location": "South Korea",
+    "location": "Gwangjang Market · AI scene",
     "box": [
-      0.49075,
-      0.4668333333333333,
-      0.04584374999999996,
-      0.04341666666666666
+      0.43683036168416334,
+      0.09571428571428575,
+      0.30796130044119696,
+      0.18785714285714283
     ],
-    "signText": "| 우리원병원|",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "병원",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_185",
@@ -2192,16 +2192,16 @@
     "roman": "byeongwon",
     "level": "low",
     "photo": "assets/photos/photo-185.jpg",
-    "location": "South Korea",
+    "location": "Hongdae · AI scene",
     "box": [
-      0.5204374925494194,
-      0.5085,
-      0.033343748137354856,
-      0.03716666666666668
+      0.5144250001077249,
+      0.10537134732503295,
+      0.29238091877528594,
+      0.16747804369245256
     ],
-    "signText": "| 엔케이 • 강동병원 |",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "병원",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_186",
@@ -2211,16 +2211,16 @@
     "roman": "anjeon",
     "level": "medium",
     "photo": "assets/photos/photo-186.jpg",
-    "location": "South Korea",
+    "location": "Haeundae · AI scene",
     "box": [
-      0.8312651210551137,
-      0.17229996376583778,
-      0.057003918140441034,
-      0.05015087064613477
+      0.40794608559067475,
+      0.3434458624414466,
+      0.2370904105050224,
+      0.08243195669991632
     ],
-    "signText": "안전• 편리• 품",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "안전",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_187",
@@ -2230,16 +2230,16 @@
     "roman": "senteo",
     "level": "medium",
     "photo": "assets/photos/photo-187.jpg",
-    "location": "South Korea",
+    "location": "Nampo-dong · AI scene",
     "box": [
-      0.4440703085884452,
-      0.14808333333333334,
-      0.021234373882412894,
-      0.035083333333333355
+      0.6632414527679077,
+      0.22516888123881462,
+      0.23113994598388665,
+      0.11447085244315014
     ],
-    "signText": "휴메트로 클센터 1544-5005",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "센터",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_188",
@@ -2249,16 +2249,16 @@
     "roman": "annae",
     "level": "medium",
     "photo": "assets/photos/photo-188.jpg",
-    "location": "South Korea",
+    "location": "Jeonju Hanok Village · AI scene",
     "box": [
-      0.1782200576146432,
-      0.38878333395638864,
-      0.0252424421007221,
-      0.03147665372393693
+      0.6557229733568645,
+      0.17630235477622458,
+      0.11768118994576593,
+      0.058831781659807514
     ],
-    "signText": "열치시각안내",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "열차시각안내",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_189",
@@ -2268,16 +2268,16 @@
     "roman": "busan",
     "level": "low",
     "photo": "assets/photos/photo-189.jpg",
-    "location": "South Korea",
+    "location": "Jeju coast · AI scene",
     "box": [
-      0.3965853722944649,
-      0.45207331114243887,
-      0.058333495872881,
-      0.06417085977743653
+      0.39382939669192435,
+      0.2063953480946541,
+      0.38838476453508647,
+      0.08146179471697135
     ],
-    "signText": "|부산고려병원|",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "부산",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_190",
@@ -2287,16 +2287,16 @@
     "roman": "beoseu",
     "level": "low",
     "photo": "assets/photos/photo-190.jpg",
-    "location": "South Korea",
+    "location": "Ikseon-dong · AI scene",
     "box": [
-      0.5246191787601698,
-      0.2831518401343076,
-      0.12665549905097861,
-      0.05772632766231456
+      0.4428312172050401,
+      0.1875,
+      0.13430126735142306,
+      0.05535714285714288
     ],
-    "signText": "을버 스",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "버스",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_191",
@@ -2306,16 +2306,16 @@
     "roman": "annae",
     "level": "medium",
     "photo": "assets/photos/photo-191.jpg",
-    "location": "South Korea",
+    "location": "Myeongdong · AI scene",
     "box": [
-      0.0595,
-      0.35850000000000004,
-      0.046625,
-      0.04133333333333322
+      0.5287167141608261,
+      0.18176822273779658,
+      0.25970366341727114,
+      0.10376658848353792
     ],
-    "signText": "공사안내문",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "안내",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_192",
@@ -2325,16 +2325,16 @@
     "roman": "naganeun got",
     "level": "medium",
     "photo": "assets/photos/photo-192.jpg",
-    "location": "South Korea",
+    "location": "Seongsu · AI scene",
     "box": [
-      0.05012500059374999,
-      0.6501666666666667,
-      0.05287499906250002,
-      0.02675000000000005
+      0.3532145818579776,
+      0.18353972273133157,
+      0.33693907601492745,
+      0.0756944383893694
     ],
     "signText": "나가는 곳",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_193",
@@ -2344,16 +2344,16 @@
     "roman": "yeok",
     "level": "low",
     "photo": "assets/photos/photo-193.jpg",
-    "location": "South Korea",
+    "location": "Insadong · AI scene",
     "box": [
-      0.7504221965492387,
-      0.46267532980450365,
-      0.04134339896434147,
-      0.09158257705658324
+      0.7011160714285715,
+      0.2064285714285714,
+      0.06830357142857135,
+      0.07285714285714295
     ],
-    "signText": "당역종착",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "일광 / 당역종착",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_194",
@@ -2363,16 +2363,16 @@
     "roman": "sohwagi",
     "level": "high",
     "photo": "assets/photos/photo-194.jpg",
-    "location": "South Korea",
+    "location": "Gwangjang Market · AI scene",
     "box": [
-      0.87981250053125,
-      0.77725,
-      0.07318749865625007,
-      0.035083333333333355
+      0.5898366645669683,
+      0.1918604655598486,
+      0.17604355130876814,
+      0.05385381971086767
     ],
     "signText": "소화기",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_195",
@@ -2382,16 +2382,16 @@
     "roman": "jonghabbeoseuteomineol",
     "level": "high",
     "photo": "assets/photos/photo-195.jpg",
-    "location": "South Korea",
+    "location": "Hongdae · AI scene",
     "box": [
-      0.3662510724064174,
-      0.5355323222971524,
-      0.29795071359765035,
-      0.08564859017692228
+      0.39564427342806424,
+      0.19186046441533522,
+      0.4283121653965541,
+      0.06104651314871645
     ],
-    "signText": "|종합버스터미널",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "종합버스터미널",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_196",
@@ -2401,16 +2401,16 @@
     "roman": "byeongwon",
     "level": "low",
     "photo": "assets/photos/photo-196.jpg",
-    "location": "South Korea",
+    "location": "Haeundae · AI scene",
     "box": [
-      0.506870806676053,
-      0.47891694906214677,
-      0.049343208167061614,
-      0.04380615246731512
+      0.5094282418261411,
+      0.22958664381987348,
+      0.26780602591378344,
+      0.09512856619698662
     ],
-    "signText": "하나병원|",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "병원",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_197",
@@ -2420,16 +2420,16 @@
     "roman": "yeok",
     "level": "low",
     "photo": "assets/photos/photo-197.jpg",
-    "location": "South Korea",
+    "location": "Nampo-dong · AI scene",
     "box": [
-      0.1007109375,
-      0.34391666666666665,
-      0.03041406249999999,
-      0.05174999999999996
+      0.5553539021415608,
+      0.2267441860465116,
+      0.10163339342286748,
+      0.07703488341279074
     ],
-    "signText": "신평역",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "역",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_198",
@@ -2439,16 +2439,16 @@
     "roman": "byeongwon",
     "level": "low",
     "photo": "assets/photos/photo-198.jpg",
-    "location": "South Korea",
+    "location": "Jeonju Hanok Village · AI scene",
     "box": [
-      0.5093260943088324,
-      0.45701119322520534,
-      0.06417692378778483,
-      0.04724819866053909
+      0.41666666250596923,
+      0.20416666536296468,
+      0.31335566384451735,
+      0.1336904798235211
     ],
-    "signText": "해동병원",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "병원",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_199",
@@ -2458,16 +2458,16 @@
     "roman": "gyedan",
     "level": "low",
     "photo": "assets/photos/photo-199.jpg",
-    "location": "South Korea",
+    "location": "Jeju coast · AI scene",
     "box": [
-      0.76496875,
-      0.6168333333333333,
-      0.029242187500000072,
-      0.04341666666666666
+      0.6384517678280722,
+      0.13009906963767903,
+      0.07991769654410219,
+      0.057527640206473274
     ],
     "signText": "이동식 피난계단 사용 안내",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_200",
@@ -2477,16 +2477,16 @@
     "roman": "dojang",
     "level": "medium",
     "photo": "assets/photos/photo-200.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Ikseon-dong · AI scene",
     "box": [
-      0.3774008165107534,
-      0.03788785914780035,
-      0.12368075188246708,
-      0.11868934343352178
+      0.47436102917476847,
+      0.17787003382310917,
+      0.2818597793579101,
+      0.11650100708007827
     ],
-    "signText": "윤슬태권도장",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "도장",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_201",
@@ -2496,16 +2496,16 @@
     "roman": "mul",
     "level": "low",
     "photo": "assets/photos/photo-201.jpg",
-    "location": "South Korea",
+    "location": "Myeongdong · AI scene",
     "box": [
-      0.35481248211860655,
-      0.6153078324225865,
-      0.20912498509883887,
-      0.19743533697632065
+      0.4537205083992741,
+      0.13517441860465118,
+      0.14882032608348456,
+      0.11191860420348831
     ],
-    "signText": "연근 물김차",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "물",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_202",
@@ -2515,16 +2515,16 @@
     "roman": "gucheong",
     "level": "medium",
     "photo": "assets/photos/photo-202.jpg",
-    "location": "South Korea",
+    "location": "Seongsu · AI scene",
     "box": [
-      0.2157001081779009,
-      0.29232174575579273,
-      0.07516490719712163,
-      0.0658907369402697
+      0.39382939606010986,
+      0.2192857142857143,
+      0.25045373099190854,
+      0.14142857142857146
     ],
-    "signText": "마산회원구청",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "구청",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_203",
@@ -2534,16 +2534,16 @@
     "roman": "yeonguwon",
     "level": "high",
     "photo": "assets/photos/photo-203.jpg",
-    "location": "South Korea",
+    "location": "Insadong · AI scene",
     "box": [
-      0.6934060248152288,
-      0.6041577245785247,
-      0.10305045757209241,
-      0.0878952311414547
+      0.3938294006320837,
+      0.19476744185230543,
+      0.35027223314557754,
+      0.10465116228376126
     ],
-    "signText": "한국전자통신연구원",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "연구원",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_204",
@@ -2553,16 +2553,16 @@
     "roman": "gwangwang",
     "level": "medium",
     "photo": "assets/photos/photo-204.jpg",
-    "location": "South Korea",
+    "location": "Gwangjang Market · AI scene",
     "box": [
-      0.443875,
-      0.2887400468384075,
-      0.037250000000000005,
-      0.03141920374707263
+      0.31941923710295317,
+      0.15552325662051247,
+      0.33030853271484373,
+      0.1280481719970703
     ],
-    "signText": "명동관 광특구",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "관광",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_205",
@@ -2572,16 +2572,16 @@
     "roman": "pojang",
     "level": "low",
     "photo": "assets/photos/photo-205.jpg",
-    "location": "Seoul, South Korea",
+    "location": "Hongdae · AI scene",
     "box": [
-      0.775099486582873,
-      0.025254308269203943,
-      0.031442006798034994,
-      0.028944848179134005
+      0.36458332965340523,
+      0.15416666719551286,
+      0.3177083424159459,
+      0.13749999999999996
     ],
-    "signText": "포장이 완료되면",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "포장",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_206",
@@ -2591,16 +2591,16 @@
     "roman": "siksa",
     "level": "low",
     "photo": "assets/photos/photo-206.jpg",
-    "location": "South Korea",
+    "location": "Haeundae · AI scene",
     "box": [
-      0.19283333647222214,
-      0.567875,
-      0.19874089568882294,
-      0.23612500000000003
+      0.3974591601792887,
+      0.1613372066409089,
+      0.25045373099190843,
+      0.11651993887765066
     ],
-    "signText": "식사됩니다",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "식사",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_207",
@@ -2610,16 +2610,16 @@
     "roman": "juui",
     "level": "medium",
     "photo": "assets/photos/photo-207.jpg",
-    "location": "South Korea",
+    "location": "Nampo-dong · AI scene",
     "box": [
-      0.25715097783964447,
-      0.7258590103877808,
-      0.035308239253805385,
-      0.03519843604314832
+      0.7342247931605986,
+      0.43794676632805796,
+      0.125369085584368,
+      0.05894333430698939
     ],
-    "signText": "나무에 손상이 기지 않도록 각별히 주의하여 주시기 바랍니다.",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "나무에 손상이 가지 않도록 각별히 주의",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_208",
@@ -2629,16 +2629,16 @@
     "roman": "ohu",
     "level": "low",
     "photo": "assets/photos/photo-208.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Seoul · AI scene",
     "box": [
-      0.9229878404436671,
-      0.4659217504017309,
-      0.027150694395103314,
-      0.039997206259733686
+      0.6775269532968397,
+      0.4662832579281011,
+      0.07720834187098913,
+      0.056081891741071366
     ],
-    "signText": "전 09:00~오후 10:0",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "청소년 이용가능시간 / 오전 09:00 ~ 오후 10:00",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_209",
@@ -2648,16 +2648,16 @@
     "roman": "geumji",
     "level": "medium",
     "photo": "assets/photos/photo-209.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Jeju coast · AI scene",
     "box": [
-      0.13938104569462462,
-      0.47467997789518923,
-      0.03582408396855996,
-      0.03262985055143963
+      0.3684210529314224,
+      0.4084302300354423,
+      0.27949183327811106,
+      0.11046512058803015
     ],
-    "signText": "• 도박,사행 행위의 금지",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "금지",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_210",
@@ -2667,16 +2667,16 @@
     "roman": "ppang",
     "level": "low",
     "photo": "assets/photos/photo-210.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Ikseon-dong · AI scene",
     "box": [
-      0.7508759689922481,
-      0.37100000026833624,
-      0.0873953482110913,
-      0.061779069353756766
+      0.5027223233860513,
+      0.19040697674418605,
+      0.14337567955665032,
+      0.15261627797965116
     ],
     "signText": "빵",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_211",
@@ -2686,16 +2686,16 @@
     "roman": "gwanggo",
     "level": "medium",
     "photo": "assets/photos/photo-211.jpg",
-    "location": "Wonju, South Korea",
+    "location": "Myeongdong · AI scene",
     "box": [
-      0.271609375,
-      0.2230833333333333,
-      0.11127343750000002,
-      0.16841666666666666
+      0.3938293993866797,
+      0.20203488337068976,
+      0.33030853271484373,
+      0.11367940085274841
     ],
-    "signText": "정우 광고기획",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "광고",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_212",
@@ -2705,16 +2705,16 @@
     "roman": "masan",
     "level": "medium",
     "photo": "assets/photos/photo-212.jpg",
-    "location": "Busan, South Korea",
+    "location": "Seongsu · AI scene",
     "box": [
-      0.453250000234375,
-      0.35016666666666674,
-      0.151312498546875,
-      0.07883333333333331
+      0.3938294015383423,
+      0.12642856904783528,
+      0.3233580998011997,
+      0.09886213030133928
     ],
     "signText": "마산",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_213",
@@ -2724,16 +2724,16 @@
     "roman": "doro",
     "level": "low",
     "photo": "assets/photos/photo-213.jpg",
-    "location": "Busan, South Korea",
+    "location": "Insadong · AI scene",
     "box": [
-      0.329711969409355,
-      0.4538865979313609,
-      0.040186604452744634,
-      0.06861862733335955
+      0.3611615247048953,
+      0.11918604595063165,
+      0.11138311794825967,
+      0.050872094290597136
     ],
-    "signText": "도로 불편신고",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "도로 불편신고 / 080-523-1111",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_214",
@@ -2743,16 +2743,16 @@
     "roman": "jangsan",
     "level": "medium",
     "photo": "assets/photos/photo-214.jpg",
-    "location": "South Korea",
+    "location": "Gwangjang Market · AI scene",
     "box": [
-      0.32356250243749995,
-      0.2543333333333333,
-      0.3716249975625,
-      0.18300000000000005
+      0.5087053570237413,
+      0.2398255805615045,
+      0.20998792648315434,
+      0.07122093200683599
     ],
     "signText": "장산",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_215",
@@ -2762,16 +2762,16 @@
     "roman": "beoseu",
     "level": "low",
     "photo": "assets/photos/photo-215.jpg",
-    "location": "Busan, South Korea",
+    "location": "Hongdae · AI scene",
     "box": [
-      0.673671063747414,
-      0.6583212271998898,
-      0.08217547538633763,
-      0.06535704818270771
+      0.39927404885689555,
+      0.21071428571428574,
+      0.2014519010271345,
+      0.07428571428571418
     ],
-    "signText": "순 환 Ama 버스",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "버스",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_216",
@@ -2781,16 +2781,16 @@
     "roman": "chwaryeong",
     "level": "medium",
     "photo": "assets/photos/photo-216.jpg",
-    "location": "South Korea",
+    "location": "Haeundae · AI scene",
     "box": [
-      0.6546171875,
-      0.48350000000000004,
-      0.12553124999999998,
-      0.11424999999999996
+      0.5484375,
+      0.475,
+      0.0920758928571428,
+      0.03928571428571426
     ],
-    "signText": "이 시설물(자비)의 무단 사진 촬영을 금함.",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "이 시설물(장비)의 무단 사진 촬영을 금함",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_217",
@@ -2800,16 +2800,16 @@
     "roman": "garataneun got",
     "level": "high",
     "photo": "assets/photos/photo-217.jpg",
-    "location": "South Korea",
+    "location": "Nampo-dong · AI scene",
     "box": [
-      0.2999547715211535,
-      0.2991252507110327,
-      0.3829029594685636,
-      0.12049949843904995
+      0.46885704999445504,
+      0.2373619548452348,
+      0.3361229624067034,
+      0.06333254132952015
     ],
-    "signText": "갈아타는 곳",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "3 / 갈아타는 곳",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_218",
@@ -2819,16 +2819,16 @@
     "roman": "busan",
     "level": "low",
     "photo": "assets/photos/photo-218.jpg",
-    "location": "Busan, South Korea",
+    "location": "Jeonju Hanok Village · AI scene",
     "box": [
-      0.401687500234375,
-      0.37725,
-      0.14076562476562499,
-      0.10383333333333333
+      0.4410163342355006,
+      0.25142857142857145,
+      0.17081402369907916,
+      0.07285714285714284
     ],
-    "signText": "부산진",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "부산",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_219",
@@ -2838,16 +2838,16 @@
     "roman": "andong",
     "level": "medium",
     "photo": "assets/photos/photo-219.jpg",
-    "location": "Busan, South Korea",
+    "location": "Jeju coast · AI scene",
     "box": [
-      0.44387500071022723,
-      0.3335,
-      0.0841249992897728,
-      0.055916666666666726
+      0.5190562643226171,
+      0.20494186046273033,
+      0.20728302001953125,
+      0.08866279057094029
     ],
     "signText": "안동",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_220",
@@ -2857,16 +2857,16 @@
     "roman": "haesuyokjang",
     "level": "high",
     "photo": "assets/photos/photo-220.jpg",
-    "location": "Busan, South Korea",
+    "location": "Ikseon-dong · AI scene",
     "box": [
-      0.559725410960411,
-      0.32634106965931275,
-      0.120193235287267,
-      0.1725837948206146
+      0.2740472015003781,
+      0.18285714188253976,
+      0.5698729378836496,
+      0.12818937029157373
     ],
-    "signText": "다대포해수욕장",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "해수욕장",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_221",
@@ -2876,16 +2876,16 @@
     "roman": "sinhaeundae",
     "level": "high",
     "photo": "assets/photos/photo-221.jpg",
-    "location": "South Korea",
+    "location": "Myeongdong · AI scene",
     "box": [
-      0.4173125011888587,
-      0.33766666666666667,
-      0.29662499873641307,
-      0.1607777777777778
+      0.3887274586156794,
+      0.24524916336350788,
+      0.3213936260768346,
+      0.09575110299246647
     ],
     "signText": "신해운대",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_222",
@@ -2895,16 +2895,16 @@
     "roman": "jigegol",
     "level": "medium",
     "photo": "assets/photos/photo-222.jpg",
-    "location": "Busan, South Korea",
+    "location": "Seongsu · AI scene",
     "box": [
-      0.3860625013932291,
-      0.27805128205128204,
-      0.1731874986067709,
-      0.17649816849816846
+      0.457,
+      0.225,
+      0.065,
+      0.165
     ],
     "signText": "지게골",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_223",
@@ -2914,16 +2914,16 @@
     "roman": "iyongannae",
     "level": "high",
     "photo": "assets/photos/photo-223.jpg",
-    "location": "South Korea",
+    "location": "Insadong · AI scene",
     "box": [
-      0.7514821328457174,
-      0.8861288449957989,
-      0.10891733051483998,
-      0.05429379337760787
+      0.5020112618898912,
+      0.25653572671684743,
+      0.20640935216631218,
+      0.04929371425083706
     ],
-    "signText": "편의시설 이용안내",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "이용안내",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_224",
@@ -2933,16 +2933,16 @@
     "roman": "taneun got",
     "level": "medium",
     "photo": "assets/photos/photo-224.jpg",
-    "location": "South Korea",
+    "location": "Gwangjang Market · AI scene",
     "box": [
-      0.4730469057881247,
-      0.6979703714828781,
-      0.15703118706388952,
-      0.07697592394926833
+      0.44775843329185555,
+      0.2932873954260554,
+      0.4438660757882254,
+      0.08784381321498325
     ],
     "signText": "타는 곳",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_225",
@@ -2952,16 +2952,16 @@
     "roman": "garataneun got",
     "level": "high",
     "photo": "assets/photos/photo-225.jpg",
-    "location": "South Korea",
+    "location": "Hongdae · AI scene",
     "box": [
-      0.2729765625,
-      0.48558333333333326,
-      0.2643984375,
-      0.08091666666666675
+      0.3928178127615833,
+      0.21472764654857313,
+      0.36104443413870674,
+      0.07358910969325472
     ],
-    "signText": "2호선 갈아타는 곳",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "갈아타는 곳",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_226",
@@ -2971,16 +2971,16 @@
     "roman": "senteo",
     "level": "medium",
     "photo": "assets/photos/photo-226.jpg",
-    "location": "Busan, South Korea",
+    "location": "Haeundae · AI scene",
     "box": [
-      0.3330870717676874,
-      0.7616202476258801,
-      0.017816177179571235,
-      0.033601717356281924
+      0.5081503770141993,
+      0.19793897953773065,
+      0.23874376841953815,
+      0.10655264173235213
     ],
-    "signText": "후이트로 콜센터 1544-5005",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "센터",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_227",
@@ -2990,16 +2990,16 @@
     "roman": "eseukalleiteo",
     "level": "high",
     "photo": "assets/photos/photo-227.jpg",
-    "location": "South Korea",
+    "location": "Nampo-dong · AI scene",
     "box": [
-      0.32043750218749995,
-      0.7314166666666667,
-      0.06049218531250006,
-      0.02674999999999994
+      0.41597069751554494,
+      0.13047659899942776,
+      0.353087534223284,
+      0.07509634017944333
     ],
-    "signText": "에스컬레이터의 안전한 이용을 위하여 다음과 같이",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "에스컬레이터 / 정비안내 / 계단을 이용하여 주시기 바랍니다",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_228",
@@ -3009,16 +3009,16 @@
     "roman": "annae",
     "level": "medium",
     "photo": "assets/photos/photo-228.jpg",
-    "location": "South Korea",
+    "location": "Jeonju Hanok Village · AI scene",
     "box": [
-      0.15403125,
-      0.51475,
-      0.03803124678125003,
-      0.03299999999999992
+      0.5398948972159648,
+      0.22696278927378932,
+      0.22238535199846543,
+      0.13540288652692523
     ],
-    "signText": "이동식 피난계단 사용 안내",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "안내",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_229",
@@ -3028,16 +3028,16 @@
     "roman": "senteo",
     "level": "medium",
     "photo": "assets/photos/photo-229.jpg",
-    "location": "South Korea",
+    "location": "Jeju coast · AI scene",
     "box": [
-      0.4624296875,
-      0.17725000000000002,
-      0.021039062499999983,
-      0.030916666666666592
+      0.4699670341294923,
+      0.24115796656350885,
+      0.2691797256469726,
+      0.0951754651750838
     ],
-    "signText": "휴메트로 골센터 1544-5005",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "센터",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_230",
@@ -3047,16 +3047,16 @@
     "roman": "ansan",
     "level": "medium",
     "photo": "assets/photos/photo-230.jpg",
-    "location": "South Korea",
+    "location": "Ikseon-dong · AI scene",
     "box": [
-      0.44075,
-      0.271,
-      0.11537499908854176,
-      0.07883333333333331
+      0.2813067143361984,
+      0.2192857142857143,
+      0.19056261607578828,
+      0.07000000000000006
     ],
     "signText": "안산",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_231",
@@ -3066,16 +3066,16 @@
     "roman": "gangdong",
     "level": "medium",
     "photo": "assets/photos/photo-231.jpg",
-    "location": "South Korea",
+    "location": "Myeongdong · AI scene",
     "box": [
-      0.3845968996770026,
-      0.3970538641686183,
-      0.2908837193475451,
-      0.10839962420347471
+      0.531760435168889,
+      0.2034883715506417,
+      0.1806279591151646,
+      0.061046513148716564
     ],
     "signText": "강동",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_232",
@@ -3085,16 +3085,16 @@
     "roman": "ipgu",
     "level": "low",
     "photo": "assets/photos/photo-232.jpg",
-    "location": "South Korea",
+    "location": "Seongsu · AI scene",
     "box": [
-      0.8358585691412193,
-      0.4282267082215543,
-      0.05640128726056337,
-      0.05052823608005075
+      0.46279491966634306,
+      0.2848837211919759,
+      0.1578947339739118,
+      0.06831395285470154
     ],
-    "signText": "대모산입구",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "입구",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_233",
@@ -3104,16 +3104,16 @@
     "roman": "sicheong",
     "level": "medium",
     "photo": "assets/photos/photo-233.jpg",
-    "location": "South Korea",
+    "location": "Insadong · AI scene",
     "box": [
-      0.3324430257990316,
-      0.6606003569811001,
-      0.08003499042874812,
-      0.06886711510675225
+      0.38974487515184697,
+      0.22925723454220526,
+      0.2625037057059152,
+      0.14887464250837046
     ],
-    "signText": "하남시청",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "시청",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_234",
@@ -3123,16 +3123,16 @@
     "roman": "bisang",
     "level": "high",
     "photo": "assets/photos/photo-234.jpg",
-    "location": "South Korea",
+    "location": "Gwangjang Market · AI scene",
     "box": [
-      0.7444609375,
-      0.8876666666666667,
-      0.028851562499999983,
-      0.02674999999999994
+      0.556004639033306,
+      0.17720319753364389,
+      0.09730683054242817,
+      0.05678133828299381
     ],
     "signText": "휴대용비상조명등",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_235",
@@ -3142,16 +3142,16 @@
     "roman": "sicheong",
     "level": "medium",
     "photo": "assets/photos/photo-235.jpg",
-    "location": "South Korea",
+    "location": "Hongdae · AI scene",
     "box": [
-      0.36653125,
-      0.27516666666666667,
-      0.12201562500000002,
-      0.12049999999999994
+      0.5068021485691747,
+      0.27381186607280195,
+      0.18236872809273863,
+      0.08028376443045482
     ],
-    "signText": "하남시청 (덕풍•신장)",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "시청",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_236",
@@ -3161,16 +3161,16 @@
     "roman": "sijang",
     "level": "low",
     "photo": "assets/photos/photo-236.jpg",
-    "location": "South Korea",
+    "location": "Haeundae · AI scene",
     "box": [
-      0.5617246956506589,
-      0.26503811633833174,
-      0.05545494511053228,
-      0.06668785820013357
+      0.35353520507255437,
+      0.20491689443909955,
+      0.4270945957728794,
+      0.21608980451311388
     ],
-    "signText": "석남 (거북시장)",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "시장",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_237",
@@ -3180,16 +3180,16 @@
     "roman": "gonghang",
     "level": "low",
     "photo": "assets/photos/photo-237.jpg",
-    "location": "South Korea",
+    "location": "Nampo-dong · AI scene",
     "box": [
-      0.36496875,
-      0.6085,
-      0.11146874983072919,
-      0.09758333333333324
+      0.6333938335764909,
+      0.16569767552398984,
+      0.2196007183619908,
+      0.09011627742222383
     ],
-    "signText": "김포공항",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "공항",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_238",
@@ -3199,16 +3199,16 @@
     "roman": "seoul",
     "level": "low",
     "photo": "assets/photos/photo-238.jpg",
-    "location": "South Korea",
+    "location": "Jeonju Hanok Village · AI scene",
     "box": [
-      0.579,
-      0.283,
-      0.057,
-      0.049
+      0.39,
+      0.195,
+      0.25,
+      0.1
     ],
-    "signText": "봉화산(서울의료원)",
-    "reviewed_at": "2026-10-15",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "서울",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_239",
@@ -3218,16 +3218,16 @@
     "roman": "gosokbeoseu",
     "level": "high",
     "photo": "assets/photos/photo-239.jpg",
-    "location": "South Korea",
+    "location": "Jeju coast · AI scene",
     "box": [
-      0.016,
-      0.29,
-      0.108,
-      0.041
+      0.4715161097218352,
+      0.1382721792970324,
+      0.2769362722124372,
+      0.07299973351614819
     ],
-    "signText": "• • 고속버스터미널 (경부선,호남선,영동선)",
-    "reviewed_at": "2026-10-15",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "고속버스",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_240",
@@ -3237,16 +3237,16 @@
     "roman": "ssangmun",
     "level": "medium",
     "photo": "assets/photos/photo-240.jpg",
-    "location": "South Korea",
+    "location": "Ikseon-dong · AI scene",
     "box": [
-      0.40397674465116284,
-      0.2183837214534884,
-      0.26956588971576223,
-      0.08655304669639452
+      0.5263157894703971,
+      0.15697674380584414,
+      0.23230490003313342,
+      0.08159468514578683
     ],
     "signText": "쌍문",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_241",
@@ -3256,16 +3256,16 @@
     "roman": "taneun got",
     "level": "medium",
     "photo": "assets/photos/photo-241.jpg",
-    "location": "South Korea",
+    "location": "Myeongdong · AI scene",
     "box": [
-      0.41418750112980773,
-      0.08558333333333334,
-      0.16849999875,
-      0.08508333333333329
+      0.45906407037886804,
+      0.239535650658118,
+      0.3450297491891044,
+      0.07761474336896623
     ],
     "signText": "타는 곳",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_242",
@@ -3275,16 +3275,16 @@
     "roman": "garataneun got",
     "level": "high",
     "photo": "assets/photos/photo-242.jpg",
-    "location": "South Korea",
+    "location": "Seongsu · AI scene",
     "box": [
-      0.3359667067185708,
-      0.164155596087745,
-      0.41869158914074517,
-      0.12793880767384946
+      0.42987029224164053,
+      0.254711565699967,
+      0.4233810016087123,
+      0.06615826742989683
     ],
     "signText": "갈아타는 곳",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_243",
@@ -3294,16 +3294,16 @@
     "roman": "taneun got",
     "level": "medium",
     "photo": "assets/photos/photo-243.jpg",
-    "location": "South Korea",
+    "location": "Insadong · AI scene",
     "box": [
-      0.6272871453576031,
-      0.3444197463659996,
-      0.1707540543603746,
-      0.08880667123261299
+      0.44987930360145784,
+      0.20764917299439423,
+      0.26057949066162106,
+      0.08082758222307473
     ],
-    "signText": "부산김해경전철 타는 곳",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "타는 곳",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_244",
@@ -3313,16 +3313,16 @@
     "roman": "noseon",
     "level": "medium",
     "photo": "assets/photos/photo-244.jpg",
-    "location": "South Korea",
+    "location": "Seoul · AI scene",
     "box": [
-      0.1298125,
-      0.25641666666666674,
-      0.14545312500000002,
-      0.07883333333333331
+      0.26860254289896346,
+      0.20058139497490046,
+      0.10595102991376604,
+      0.05668604714529857
     ],
-    "signText": "선노선도 및 요금안내도",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "노선도 및 요금안내도",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_245",
@@ -3332,16 +3332,16 @@
     "roman": "churipgu",
     "level": "medium",
     "photo": "assets/photos/photo-245.jpg",
-    "location": "South Korea",
+    "location": "Hongdae · AI scene",
     "box": [
-      0.364829462426516,
-      0.11693023278041925,
-      0.08584495613217175,
-      0.04579069621001619
+      0.49183303546425755,
+      0.26428571428571423,
+      0.3121597017560686,
+      0.09357142857142864
     ],
     "signText": "출입구",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_246",
@@ -3351,16 +3351,16 @@
     "roman": "wangsimni",
     "level": "high",
     "photo": "assets/photos/photo-246.jpg",
-    "location": "South Korea",
+    "location": "Haeundae · AI scene",
     "box": [
-      0.39856250125000003,
-      0.37516666666666665,
-      0.13099999875,
-      0.07466666666666666
+      0.3938294005241758,
+      0.2557142857142858,
+      0.29009917122977125,
+      0.0714285714285714
     ],
     "signText": "왕십리",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_247",
@@ -3370,16 +3370,16 @@
     "roman": "gucheong",
     "level": "medium",
     "photo": "assets/photos/photo-247.jpg",
-    "location": "South Korea",
+    "location": "Nampo-dong · AI scene",
     "box": [
-      0.5750068118299824,
-      0.4699903950069352,
-      0.06560897710100799,
-      0.07532725009125107
+      0.393829398330435,
+      0.15843023183904403,
+      0.35753176552908755,
+      0.12656976972307477
     ],
-    "signText": "< 영등포구청",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "구청",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_248",
@@ -3389,16 +3389,16 @@
     "roman": "seungchagwon",
     "level": "high",
     "photo": "assets/photos/photo-248.jpg",
-    "location": "South Korea",
+    "location": "Jeonju Hanok Village · AI scene",
     "box": [
-      0.5219167222078357,
-      0.22219314081479957,
-      0.04328492220398039,
-      0.04031359949956337
+      0.39004239419744763,
+      0.17223371800996523,
+      0.21024874278477262,
+      0.0718185642787389
     ],
-    "signText": "KORAL 승차권 발매현황",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "승차권 발매현황",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
     "id": "verified_249",
@@ -3408,15 +3408,15 @@
     "roman": "gonghang",
     "level": "low",
     "photo": "assets/photos/photo-249.jpg",
-    "location": "South Korea",
+    "location": "Jeju coast · AI scene",
     "box": [
-      0.2235625,
-      0.396,
-      0.08100000000000002,
-      0.09688888888888891
+      0.3938294018555654,
+      0.227857142707519,
+      0.2369741712297712,
+      0.08464285714285713
     ],
-    "signText": "인천공항 2터미널",
-    "reviewed_at": "2026-10-07",
-    "review_method": "Visual inspection of original photograph and boxed word"
+    "signText": "공항",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   }
 ]

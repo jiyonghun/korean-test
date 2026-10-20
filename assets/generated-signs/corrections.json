@@ -1,0 +1,8 @@
+{
+  "verified_37": {
+    "scene": "Fictional Gyeongbokgung Palace entrance in Seoul",
+    "location": "Gyeongbokgung · AI scene",
+    "prompt": "Use case: photorealistic-natural. Create ONE vertical 4:5 full-color travel street scene at a fictionalized but geographically plausible entrance to Gyeongbokgung Palace in SEOUL, South Korea. A Korean palace gate and tiled palace walls are visible behind an urban pedestrian pavement and a few distant visitors. Main subject is a believable installed official entrance sign, large and unobstructed, reading EXACTLY '경복궁' in correct clear Hangul. Frame the whole physical sign and enough palace/street context to understand this is a PALACE entrance, not a restaurant or shop. Natural day light, realistic photography and textures. No ocean, beach, Jeju basalt, cafe or storefront interpretation. No English translation, no added digital captions, no app UI, no watermark. Do not claim this is a documentary photograph.",
+    "reason": "Replace the geographically misleading seaside storefront with a palace entrance."
+  }
+}

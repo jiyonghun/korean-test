@@ -1,0 +1,34 @@
+{
+  "id": "verified_3",
+  "file": "assets/photos/photo-03.jpg",
+  "sha256": "846d9e380074914a477d9aba810c1affa58fd404d39b9554403b20a78124d44a",
+  "width": 1120,
+  "height": 1400,
+  "ocr": [
+    {
+      "box": [
+        0.37550926177191685,
+        0.13723983466557876,
+        0.44769638606480183,
+        0.14564631870814737
+      ],
+      "confidence": 1,
+      "text": "환영합니다"
+    }
+  ],
+  "targetMatches": [
+    {
+      "box": [
+        0.37550926177191685,
+        0.13723983466557876,
+        0.44769638606480183,
+        0.14564631870814737
+      ],
+      "confidence": 1,
+      "text": "환영합니다"
+    }
+  ],
+  "status": "approved",
+  "generatedFileName": "exec-984b96b5-a638-4085-95c1-c9d3ab089e86.png",
+  "ocrStatus": "target-detected"
+}

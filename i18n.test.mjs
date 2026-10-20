@@ -16,7 +16,7 @@ function browserModel(store=new Map()){
 test('한국어·영어 전환은 별도 설정만 저장하고 새로고침 후 복원한다',()=>{
  const e=browserModel();e.run("handle('skip');handle('daily');handle('launchSession')");
  const before=e.json('state'),keys=new Map(e.store);
- e.run("handle('language')");assert.equal(e.run('uiLanguage'),'ko');assert.match(e.run("$('#view').innerHTML"),/뜻 보기/);assert.deepEqual(e.json('state'),before);
+ e.run("handle('language')");assert.equal(e.run('uiLanguage'),'ko');assert.match(e.run("$('#view').innerHTML"),/이 간판은 무슨 뜻일까요/);assert.deepEqual(e.json('state'),before);
  for(const [key,value] of keys)assert.equal(e.store.get(key),value);
  assert.equal(e.store.get('sign-korean-ui-language-v1'),'ko');assert.equal(browserModel(e.store).run('uiLanguage'),'ko');
  e.run("handle('language')");assert.equal(e.run('uiLanguage'),'en');assert.deepEqual(e.json('state'),before);
@@ -50,4 +50,32 @@ test('180개 카드의 한국어 화면에서 사진·단어·뜻·발음 참조
   const view=e.run("$('#view').innerHTML");assert.match(view,/발음 듣기/);assert.ok(view.includes('data-action="listen"'));assert.ok(view.includes(c.korean));
   assert.equal(e.run('currentCard().meaning'),c.meaning);assert.match(e.run('uiText(currentCard().tip)'),/[가-힣]/);
  }
+});
+test('카드 더미는 실제 다음 카드만 표시하고 마지막 카드에서는 사라진다',()=>{
+ const e=browserModel();e.run("handle('skip');startSession(cards.slice(0,3).map(c=>c.id),'Recall','home',true,{count:3,level:'low',categories:cats.map(c=>c.id)})");
+ assert.equal((e.run('studyDeckStart(false)').match(/class="deck-layer /g)||[]).length,2);
+ assert.ok(e.run('studyDeckStart(false).includes(signImage(byId[state.session.ids[1]]))'));
+ e.run('state.session.index=1');assert.equal((e.run('studyDeckStart(false)').match(/class="deck-layer /g)||[]).length,1);
+ e.run('state.session.index=2');assert.equal((e.run('studyDeckStart(false)').match(/class="deck-layer /g)||[]).length,0);
+});
+test('모르겠어요는 먼저 뜻을 공개하고 다음 카드에서만 복습을 기록한다',()=>{
+ const e=browserModel();e.run("handle('skip');startSession(['verified_1','verified_8'],'Recall','home',true,{count:2,level:'low',categories:cats.map(c=>c.id)})");
+ assert.doesNotMatch(e.run("$('#view').innerHTML"),/class="meaning"|class="hangul"/);
+ const before=e.json('state');e.run("handle('practice')");assert.equal(e.run('modal'),'studyAnswer');assert.deepEqual(e.json('state'),before);assert.match(e.run("$('#overlay').innerHTML"),/Pharmacy/);
+ e.run("handle('closeModal')");assert.deepEqual(e.json('state'),before);assert.equal(e.run('modal'),null);
+ e.run("handle('practice')");e.fail(true);e.run("handle('confirmStudyAnswer')");assert.deepEqual(e.json('state'),before);assert.equal(e.run('modal'),'studyAnswer');
+ e.fail(false);e.run("handle('confirmStudyAnswer');handle('confirmStudyAnswer')");assert.equal(e.run('state.session.index'),1);assert.equal(e.run('state.session.actions.length'),1);assert.equal(e.run("progress('verified_1').status"),'practice');
+});
+
+test('학습 사진을 가볍게 눌러도 답이 열리지 않고 왼쪽 방향키로 뜻을 확인한다',()=>{
+ const e=browserModel();e.run("handle('skip');startSession(['verified_1'],'Recall','home',true)");
+ const before=e.json('state'),target={closest:s=>s==='#flashcard'?{}:null};
+ for(const handler of e.events.click)handler({target});assert.equal(e.run('modal'),null);assert.deepEqual(e.json('state'),before);
+ for(const handler of e.events.keydown)handler({key:'ArrowLeft',target,preventDefault(){}});assert.equal(e.run('modal'),'studyAnswer');assert.deepEqual(e.json('state'),before);
+ e.run("handle('closeModal');handle('preview','verified_1')");for(const handler of e.events.click)handler({target});assert.match(e.run("$('#view').innerHTML"),/class="meaning">Pharmacy/);
+});
+
+test('생성 장면 출처 표시는 이미지 URL·내장 바이트를 바꾸지 않는다',()=>{
+ const e=browserModel();const output=e.run(`generatedSceneDisclosure('<img src="data:image/jpeg;base64,License" alt="Real photograph"><p>License</p>')`);
+ assert.match(output,/src="data:image\/jpeg;base64,License"/);assert.match(output,/alt="AI-generated street scene"/);assert.match(output,/<p>Generation details<\/p>/);
 });

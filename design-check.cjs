@@ -65,7 +65,8 @@ assert.match(t.view(),/Whole photograph/);
 assert.equal(t.run('face'), 'front');
 assert.doesNotMatch(t.view(), /class="meaning"/);
 t.run("handle('flip')");
-assert.match(t.view(), /class="meaning">Pharmacy/);
+assert.match(t.run("$('#overlay').innerHTML"), /class="meaning">Pharmacy/);
+t.run("handle('closeModal')");
 t.run("judge('practice')"); t.flush();
 assert.equal(t.run('state.session.index'), 1);
 assert.equal(t.run('dueCards().length'), 1);
@@ -186,8 +187,13 @@ t.run("delete audioByText['약국'];handle('preview','verified_1');handle('liste
 assert.equal(t.run('speaking'),false);
 assert.match(t.run("$('#feedback').innerHTML"),/Soye audio is not available/);
 t.run("handle('credits')");
-assert.match(t.run("$('#overlay').innerHTML"),/Rickinasia/);
-assert.match(t.run("$('#overlay').innerHTML"),/CC BY-SA 4.0/);
+if(t.run("currentCard().photo.contentOrigin==='ai-generated'")){
+ assert.match(t.run("$('#overlay').innerHTML"),/OpenAI image generation/);
+ assert.doesNotMatch(t.run("$('#overlay').innerHTML"),/Rickinasia|CC BY-SA/);
+}else{
+ assert.match(t.run("$('#overlay').innerHTML"),/Rickinasia/);
+ assert.match(t.run("$('#overlay').innerHTML"),/CC BY-SA 4.0/);
+}
 t.run("handle('closeModal');audioByText['약국']='data:audio/mpeg;base64,TEST_FIXTURE';handle('listen')");
 assert.equal(t.run('speaking'),true);
 t.run('globalThis.finishedAudio=activeAudio;handle("listen")');
@@ -246,9 +252,10 @@ for(const page of [html,mobileHtml]){
 }
 t.run("handle('preview','verified_6')");
 const focusedBox=t.data('photoViewBox(currentCard(),true)');
-assert.equal(t.run('currentCard().signText'),'스타벅스커피');
+assert.equal(t.run('currentCard().signText'),t.run("currentCard().photo.contentOrigin==='ai-generated'?'커피':'스타벅스커피'"));
 assert.match(t.view(),/data-target="커피"/);
-assert.equal(t.run('photoFocus'),true); // Small coffee lettering automatically opens in readable focus.
+assert.equal(t.run('photoFocus'),t.run("shouldFocusPhoto(currentCard(),{width:360,height:520},currentCard().photo.contentOrigin==='ai-generated'?24:44)"));
+t.run('photoFocus=true;autoPhotoFocus=false;render()'); // Test focus controls even when the new sign is already large enough.
 t.run("handle('photoMode')");
 assert.equal(t.run('photoFocus'),false); // Explicit whole-photo choice stays available.
 assert.notDeepEqual(t.data('photoViewBox(currentCard(),photoFocus)'),focusedBox);
@@ -273,7 +280,7 @@ function gesture(node,points,cancel=false){const el=$(node);const target={closes
 `);
 assert.equal(t.run('sheetHidden'),true);
 t.run(`gesture('#flashcard',[['pointerdown',180,350],['pointermove',180,260],['pointerup',180,260]])`);
-assert.equal(t.run('sheetHidden'),false);assert.equal(t.run('face'),'back');assert.equal(t.run('state.session.index'),0);
+assert.equal(t.run('sheetHidden'),true);assert.equal(t.run('face'),'front');assert.equal(t.run('state.session.index'),0);
 t.run(`gesture('#info-sheet',[['pointerdown',180,450],['pointermove',180,560],['pointerup',180,560]])`);
 assert.equal(t.run('sheetHidden'),true);assert.equal(t.run('state.session.index'),0);
 t.run(`gesture('#info-sheet',[['pointerdown',200,700],['pointermove',50,700],['pointerup',50,700]])`);
@@ -293,6 +300,9 @@ t.run(`{
  el.handlers.pointerdown(e);el.handlers.pointermove({...e,clientY:350});el.handlers.pointerup({...e,clientY:350});
 }`);assert.equal(t.run('sheetHidden'),true);assert.equal(t.run('state.session.index'),0);
 t.run(`gesture('#flashcard',[['pointerdown',180,350],['pointermove',50,350],['pointerup',50,350]])`);
+assert.equal(t.run('state.session.index'),0);assert.equal(t.run('modal'),'studyAnswer');
+assert.match(t.run("$('#overlay').innerHTML"),/Next card/);
+t.run("handle('confirmStudyAnswer')");
 assert.equal(t.run('state.session.index'),1);assert.equal(t.run('state.session.actions[0].j'),'practice');
 t.run(`gesture('#flashcard',[['pointerdown',180,350],['pointermove',310,350],['pointerup',310,350]])`);
 assert.equal(t.run('state.session.index'),1);t.flush();

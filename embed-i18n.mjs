@@ -8,7 +8,7 @@ block(/\/\/ I18N_JS_START[\s\S]*?\/\/ I18N_JS_END/,'// I18N_JS_START\n'+(await f
 html=html.replace("$('#view').innerHTML=(fns[screen]||homeView)();","$('#view').innerHTML=localizeUI((fns[screen]||homeView)());");
 // Navigation and overlays have their own render paths.
 if(!html.includes("$('#nav').innerHTML=localizeUI(tabs?"))html=html.replace(/(\$\('#nav'\)\.innerHTML=)(tabs\?[^\n]+):'';/,(_,a,b)=>a+'localizeUI('+b+":'');");
-html=html.replace('function renderOverlay(){const layer=', 'function renderOverlayContent(){const layer=');
+if(!html.includes('function renderOverlayContent(){const layer='))html=html.replace('function renderOverlay(){const layer=', 'function renderOverlayContent(){const layer=');
 html=html.replace('${esc(msg)}</div>`;toastTimer=', '${esc(uiText(msg))}</div>`;toastTimer=');
 html=html.replace("${on?'Playing…':'Listen'}", "${uiText(on?'Playing…':'Listen')}");
 html=html.replace("stamp.textContent=dx<0?'Practice again':'I know this'", "stamp.textContent=uiText(dx<0?'Practice again':'I know this')");

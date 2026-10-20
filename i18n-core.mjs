@@ -25,6 +25,10 @@ export function translateUiText(text,language,catalog){
  [/^Listen to word: (.+)$/,'단어 발음 듣기: $1'],[/^Listen to (.+)$/,'$1 발음 듣기'],
  [/^Sign text: (.+)$/,'사진 속 문구: $1'],[/^Photo: (.+)$/,'사진: $1'],
  [/^(.+) — read the marked word$/,'$1 — 표시된 단어를 읽어보세요'],
+ [/^AI-generated scene\. The outlined rectangle marks (.+)\.$/,'AI로 생성한 거리 장면입니다. 테두리는 $1 부분을 표시합니다.'],
+ [/^Street scene showing (.+)\. (.+)$/,'$1 거리 장면. $2'],
+ [/^Korean street scene in (.+)$/,'$1 카테고리의 한국 거리 장면'],
+ [/^(\d+) street-scene cards$/,'거리 장면 카드 $1개'],
  [/^Real photograph\. The outlined rectangle marks (.+)\.$/,'실제 사진입니다. 테두리는 $1 부분을 표시합니다.'],
  [/^Photograph of (.+)\. (.+)$/,'$1 사진. $2'],
  [/^Real Korean photograph in (.+)$/,'$1 카테고리의 실제 한국 사진'],
@@ -34,7 +38,7 @@ export function translateUiText(text,language,catalog){
  ];
  for(const [pattern,replacement] of rules)if(pattern.test(trimmed)){
   let result=trimmed.replace(pattern,replacement);
-  if(trimmed.startsWith('Photograph of ')){const split=result.indexOf(' 사진. ');result=result.slice(0,split+5)+translateUiText(result.slice(split+5),language,catalog)}
+  if(trimmed.startsWith('Photograph of ')||trimmed.startsWith('Street scene showing ')){const marker=trimmed.startsWith('Street scene showing ')?' 거리 장면. ':' 사진. ';const split=result.indexOf(marker)+marker.length;result=result.slice(0,split)+translateUiText(result.slice(split),language,catalog)}
   return text.replace(trimmed,result);
  }
  const arrow=trimmed.match(/^(.+?) ([↗→›])$/);

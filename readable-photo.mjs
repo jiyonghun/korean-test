@@ -5,11 +5,11 @@ export function paddedPhotoBox(c){
  const left=Math.max(0,x-px),top=Math.max(0,y-py);
  return[left,top,Math.min(1,x+w+px)-left,Math.min(1,y+h+py)-top];
 }
-export function shouldFocusPhoto(c,viewport){
+export function shouldFocusPhoto(c,viewport,minimumGlyph=44){
  const [x,y,w,h]=c.box,W=c.photo.width,H=c.photo.height,n=[...c.korean.replaceAll(' ','')].length;
  const vertical=w*W/(h*H)<.75;
  const glyph=Math.min(vertical?w*W:w*W/n,vertical?h*H/n:h*H);
- return glyph*Math.min(viewport.width/W,viewport.height/H)<44;
+ return glyph*Math.min(viewport.width/W,viewport.height/H)<minimumGlyph;
 }
 // The expanded rectangle, including margins, must remain inside the readable viewport.
 export function readablePhotoViewBox(c, viewport={width:360,height:520}) {

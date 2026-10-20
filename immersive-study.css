@@ -26,3 +26,17 @@
 .immersive .annotated-photo{top:44px;height:calc(100% - 44px)}
 .immersive .study-action-row .judge>span:last-child{color:#111}#overlay .target-rectangle{stroke:#111}
 @media(max-height:650px){.info-sheet{max-height:190px}}
+
+/* The visible cards are the actual next cards; the last card has no phantom pile. */
+.immersive .study-deck{position:absolute;inset:calc(var(--study-top) + 8px) 22px calc(var(--study-bottom) + var(--sheet-size,145px) + 26px);isolation:isolate}
+.immersive .study-deck .photo-stage{inset:0;z-index:2}
+.deck-layer{position:absolute;inset:0;border:1px solid #bbb;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 3px 7px #00000012;pointer-events:none}
+.deck-layer img{width:100%;height:100%;object-fit:contain;filter:brightness(.93)}
+.deck-layer-1{transform:translate(5px,10px) rotate(1.5deg);z-index:1}.deck-layer-2{transform:translate(-3px,19px) rotate(-1.5deg);z-index:0}
+.info-sheet.recall-question{padding:16px 18px}.recall-question h2{font-size:19px;line-height:1.3;margin:5px 0}.recall-question p{font-size:12px;line-height:1.5;color:#666;margin:6px 0 0}
+.study-answer-layer{align-items:flex-end!important;padding:12px!important;background:#0007}
+.study-answer{width:100%;max-height:85dvh;overflow:auto;border-radius:26px 26px 16px 16px!important;animation:answer-rise .28s cubic-bezier(.2,.8,.2,1)}
+.study-answer h2[lang="ko"]{font-size:34px;line-height:1.3;overflow-wrap:anywhere;margin:16px 0 6px}.study-answer .meaning{font-size:24px;line-height:1.35}.study-answer .listen{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin:16px 0;border:1px solid #bbb;border-radius:12px;min-height:44px;background:#f5f5f5;color:#111}.study-answer .listen svg{width:20px;height:20px}.study-answer .tiny{margin-bottom:16px}
+@keyframes answer-rise{from{transform:translateY(50px);opacity:0}to{transform:translateY(0);opacity:1}}
+@media(prefers-reduced-motion:reduce){.study-answer{animation:none}.photo-stage{transition:none!important}}
+@media(max-height:650px){.info-sheet.recall-question{padding:10px 14px}.recall-question h2{font-size:16px}.recall-question p{font-size:11px}}

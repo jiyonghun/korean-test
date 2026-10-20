@@ -1,0 +1,23 @@
+{
+  "id": "verified_238",
+  "file": "assets/photos/photo-238.jpg",
+  "sha256": "bcc2b3d457df635b88d4595e5375028c8a50ca5937b12fc44ef058fa20c5550d",
+  "width": 1120,
+  "height": 1400,
+  "ocr": [
+    {
+      "box": [
+        0.39382940256301524,
+        0.19912788373263446,
+        0.3666061673845564,
+        0.09156981331961489
+      ],
+      "confidence": 0.30000001192092896,
+      "text": "' 롱t"
+    }
+  ],
+  "targetMatches": [],
+  "status": "approved",
+  "generatedFileName": "exec-a30f69b5-69ea-4f4b-8ca4-800bdcfe0291.png",
+  "ocrStatus": "needs-review"
+}

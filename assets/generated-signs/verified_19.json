@@ -1,0 +1,34 @@
+{
+  "id": "verified_19",
+  "file": "assets/photos/photo-19.jpg",
+  "sha256": "a309c9452f77bed1403813555f1ac64a08239ffa298a1821f797b7c78496fceb",
+  "width": 1120,
+  "height": 1400,
+  "ocr": [
+    {
+      "box": [
+        0.3393829405983837,
+        0.16999999953858103,
+        0.25589836665562216,
+        0.08145348957606724
+      ],
+      "confidence": 1,
+      "text": "제육볶음"
+    }
+  ],
+  "targetMatches": [
+    {
+      "box": [
+        0.3393829405983837,
+        0.16999999953858103,
+        0.25589836665562216,
+        0.08145348957606724
+      ],
+      "confidence": 1,
+      "text": "제육볶음"
+    }
+  ],
+  "status": "approved",
+  "generatedFileName": "exec-f1a40038-2e2c-471e-84d8-0385a82dcef4.png",
+  "ocrStatus": "target-detected"
+}

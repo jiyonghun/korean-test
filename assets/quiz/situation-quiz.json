@@ -14,12 +14,12 @@
       "evidence": {
         "text": "약국",
         "region": [
-          0.7408,
-          0.562,
-          0.2584000000000001,
-          0.43799999999999994
+          0.28375000174278847,
+          0.12333333302884614,
+          0.5731249999999999,
+          0.3075000000000001
         ],
-        "photoSha256": "cb91b23934be41c3714bd61c023522e3895a36cfc4018c1febf6dd79a111f6a0"
+        "photoSha256": "973ae329d888ba7d5421b1f67e92d3c0ca82c38533d5a4ae774599fd476d8c8e"
       },
       "prompt": "You feel unwell and stop at this shop. Which request fits the main sign?",
       "choices": [
@@ -55,12 +55,12 @@
       "evidence": {
         "text": "세탁소",
         "region": [
-          0.36285999999999996,
-          0.15789999999999998,
-          0.37128000000000005,
-          0.1972
+          0.21586207156831994,
+          0.06500000098223396,
+          0.6481306675502234,
+          0.26857142857142857
         ],
-        "photoSha256": "913d64a3973b540f56eea4baaaddb8e104012054a7090f62c4e9e0004cbff2cf"
+        "photoSha256": "5773df2c56305b9b3ef8910ea420a324db9d4ff2ca66896972ca88e1a5c59bc2"
       },
       "prompt": "Your coat is dirty. Which request fits the service advertised on this sign?",
       "choices": [
@@ -96,12 +96,12 @@
       "evidence": {
         "text": "수선",
         "region": [
-          0.47252,
-          0.36968,
-          0.2529599999999999,
-          0.16864
+          0.2733333382327125,
+          0.03142857443661645,
+          0.5054166575840542,
+          0.32023809160505023
         ],
-        "photoSha256": "f7dc7b1c066c46321e0e58a074096ffe9acd3f6cd78df4847ee63730e2b2566a"
+        "photoSha256": "b39a75a12e7e4b33ff4f8ccc9257573dbbc8af4c134e0d1fa52660b798c1f143"
       },
       "prompt": "Your trousers are too long. Which request fits this shop sign?",
       "choices": [
@@ -137,12 +137,12 @@
       "evidence": {
         "text": "영업중",
         "region": [
-          0.2,
-          0.5,
-          0.09,
-          0.09
+          0.3720710198598086,
+          0.17318602459949076,
+          0.3268838119506837,
+          0.14914265768868593
         ],
-        "photoSha256": "7c6ddc13f20470e62706e8b2d7e2694f53ef84d82a246ddf2d5338a76e807026"
+        "photoSha256": "618194e4e80bc645c0494cd47ebe2b02c1d2d05eeb11bc225f8db2d8cd671096"
       },
       "prompt": "You are deciding whether to visit this shop. What does the lit sign tell you?",
       "choices": [
@@ -178,12 +178,12 @@
       "evidence": {
         "text": "다음의 휴일날 폐점합니다 / 새해(1월 1일)",
         "region": [
-          0.23,
-          0.15,
-          0.49,
-          0.75
+          0.3588294052707939,
+          0.21499999969157982,
+          0.40575316837855746,
+          0.3229069776370622
         ],
-        "photoSha256": "3b54fb97c9045be272b309dfd39280ba18cf30f75a1bfa674619458c6eee2e8f"
+        "photoSha256": "5c203a297cd131d9fbaca1ff57e899cbf1a63ae62176dd5516ed4acf8e845288"
       },
       "prompt": "You plan to shop on January 1. According to this notice, what should you expect?",
       "choices": [
@@ -219,12 +219,12 @@
       "evidence": {
         "text": "베이커리",
         "region": [
-          0,
-          0,
-          1,
-          1
+          0.35094661906358937,
+          0.1803512191380581,
+          0.4500983701433454,
+          0.15493327549525668
         ],
-        "photoSha256": "263736d205c280addcbbd963be74955292bebf355fec984019f5ad01df57399f"
+        "photoSha256": "1178d93832c019d04ca2c414be6c9ccf14630ca4cbd6046efb2c15dd92a8aff1"
       },
       "prompt": "You want bread for breakfast. Which stop fits the sign in this photo?",
       "choices": [
@@ -260,12 +260,12 @@
       "evidence": {
         "text": "포장가능",
         "region": [
-          0.65,
-          0.71,
-          0.14,
-          0.12
+          0.33886569309062886,
+          0.13928571515334634,
+          0.43479129791259774,
+          0.18214285714285713
         ],
-        "photoSha256": "c79278380edfa12594ed0dafbf8705fd825ce7244bae7d27a59a5a4ab2030e69"
+        "photoSha256": "40d27c68352e424a46fb059f31cbec0fe295c6dfdeb92bdb9877c38469923f2c"
       },
       "prompt": "You want to eat your meal somewhere else. Which request does 포장가능 say is possible?",
       "choices": [
@@ -301,12 +301,12 @@
       "evidence": {
         "text": "무한리필",
         "region": [
-          0.44,
-          0.53,
-          0.13,
-          0.13
+          0.4060163311701912,
+          0.1713953498986938,
+          0.38034483228411,
+          0.19646179199218758
         ],
-        "photoSha256": "11b937981fffbe0c4a5e346764a4a249be8f37b3efbdb8e3bf2551bdcba8b592"
+        "photoSha256": "64a3119b7c30b6dd4f0ef0439dbf6425fa313195acb1831800767bc8cced1ada"
       },
       "prompt": "You have finished one serving. What does the 무한리필 offer let you ask for?",
       "choices": [
@@ -342,12 +342,12 @@
       "evidence": {
         "text": "주정차금지",
         "region": [
-          0.28,
-          0.28,
-          0.44,
-          0.55
+          0.36245916538303424,
+          0.17428571455690503,
+          0.3531215994698661,
+          0.12088870457240528
         ],
-        "photoSha256": "7bca360a024df28153d4262174e80feeb45ffa1dd54de0c0bf336fded4cda5c9"
+        "photoSha256": "da315f40b5634320b2e5a5efb18d5fff5138f73c69333662528bbc801deea658"
       },
       "prompt": "You want to stop your car here briefly to wait. What does the sign tell you?",
       "choices": [
@@ -383,12 +383,12 @@
       "evidence": {
         "text": "CCTV 촬영중",
         "region": [
-          0.32,
-          0.3,
-          0.12,
-          0.16
+          0.4213776399473631,
+          0.3550350067051834,
+          0.3260287475585938,
+          0.21698922127815323
         ],
-        "photoSha256": "dc71cb30341d39a7a1f5fcb595f165af090e13e9f74090372580fce1c4b26990"
+        "photoSha256": "db015cc35cc0aab3098f11c3082036b40d98484573e0fe34529ec244b7069f8d"
       },
       "prompt": "You are about to enter this area. What should you understand from this notice?",
       "choices": [
@@ -424,12 +424,12 @@
       "evidence": {
         "text": "무단출입금지",
         "region": [
-          0.66,
-          0.2,
-          0.25,
-          0.33
+          0.3586148340180414,
+          0.3291729780497564,
+          0.4551841245378766,
+          0.1527005549839564
         ],
-        "photoSha256": "2c674f010e99a5581a5463323eab542315f924ef564533c59ccbb15f57b026dd"
+        "photoSha256": "3d67d2c8fffbd727fa4922ebe7948e98d23b330708853996aece636697a8cb4e"
       },
       "prompt": "You have no permission to enter. What should you do when you see this sign?",
       "choices": [
@@ -465,12 +465,12 @@
       "evidence": {
         "text": "출입구앞 흡연금지",
         "region": [
-          0.27,
-          0.19,
-          0.43,
-          0.63
+          0.4131565819026489,
+          0.29473213961026545,
+          0.30980298723493316,
+          0.18391404791433885
         ],
-        "photoSha256": "b4d506ac73a0df717cd622370fc50d5324653bfaf3f7c9ef65f757210c077af9"
+        "photoSha256": "3c8921e0be6d8d6b59e3bcb8f4ce13d4bcaa7f355098e43311f942edaef6a7f2"
       },
       "prompt": "You are waiting by this entrance and want to smoke. What does this sign require?",
       "choices": [
@@ -506,12 +506,12 @@
       "evidence": {
         "text": "재난위험시설 / 항상 주의하시기 바랍니다",
         "region": [
-          0.1,
-          0.1,
-          0.82,
-          0.85
+          0.47657529981306146,
+          0.3523334318718244,
+          0.4594663582758407,
+          0.20766656819487828
         ],
-        "photoSha256": "749a2d20ecc6bc280b42b41864438d8d8098dea059b0a30e918b66008af8e98a"
+        "photoSha256": "0f45f75e801bd6f617ffb408f40bd8d67987395ad9fd0ce9283001ba8d6ee002"
       },
       "prompt": "You see this notice beside a structure. What should you understand?",
       "choices": [
@@ -547,12 +547,12 @@
       "evidence": {
         "text": "소화기",
         "region": [
-          0.83,
-          0.49,
-          0.09,
-          0.15
+          0.4962904393042221,
+          0.11569186719567007,
+          0.29971649169921877,
+          0.14626444680350167
         ],
-        "photoSha256": "91f908a8fe0dbc58b01e0ed2cb91611d322bfcfae16dea37de908626a611d7fb"
+        "photoSha256": "7f02bdb3fe9a1f8a4e3d4410766f817b693d2c5f1b123fc3d7786b1f186e5dd9"
       },
       "prompt": "You need to find the 소화기. Where does the red marker direct you to look?",
       "choices": [
@@ -588,12 +588,12 @@
       "evidence": {
         "text": "화장실",
         "region": [
-          0,
-          0,
-          1,
-          1
+          0.3356442873073713,
+          0.13767441772356853,
+          0.36500906808035727,
+          0.19122093200683588
         ],
-        "photoSha256": "00c653b4bb57dd6ebfda095420a22f2203fc9d11bde79f9ed813feaa30cf7cd4"
+        "photoSha256": "c7983b6ab254e53cf57f1182819742f5db7ab804a7027e91771cb1e01fbc11f8"
       },
       "prompt": "You need to use the toilet before continuing your trip. Which action fits this sign?",
       "choices": [
@@ -629,12 +629,12 @@
       "evidence": {
         "text": "2층",
         "region": [
-          0.48,
-          0.2,
-          0.16,
-          0.15
+          0.37879310448710035,
+          0.13214285964366726,
+          0.29686025074550093,
+          0.16739202226911273
         ],
-        "photoSha256": "85300e6cf43b292f38198ab7bf9a101b4cd85142514b72eae5f2f72e07efdb0b"
+        "photoSha256": "1cf41265b325516f4956365a82830e529d6091f41b258680a1afa86a5f977f6f"
       },
       "prompt": "You are looking for the shop on this sign. Which floor should you go to?",
       "choices": [
@@ -670,12 +670,12 @@
       "evidence": {
         "text": "입구",
         "region": [
-          0.735,
-          0.5,
-          0.08,
-          0.07
+          0.3406805815206303,
+          0.21928571392795151,
+          0.37490017899065964,
+          0.1747259148270318
         ],
-        "photoSha256": "1b27981ba730ade6d3083273fbb44ea3c5b8ffaf04592c7cdf2a4d93c34cc626"
+        "photoSha256": "88993f95c1952c8c8db3adb9cc8eac571e3787571f501d5510deb9ebd2ef1a1e"
       },
       "prompt": "You want to enter this building. Which action fits the small sign above the doorway?",
       "choices": [
@@ -711,12 +711,12 @@
       "evidence": {
         "text": "이곳은 쓰레기를 버리는 곳이 아닙니다",
         "region": [
-          0.1,
-          0.72,
-          0.88,
-          0.26
+          0.5384382245138791,
+          0.32837209348259466,
+          0.3532505907331195,
+          0.20004659863384633
         ],
-        "photoSha256": "2108f8a657263c165f52eacf1bd7265c4e28ac57ef73d59d91526f0633fe0800"
+        "photoSha256": "852be7b57cc1aa5059536cd4f31e77c4baa442a9080806dc12a7ec10865b4903"
       },
       "prompt": "You have a bag of rubbish. What does this banner tell you to do at this spot?",
       "choices": [
@@ -752,12 +752,12 @@
       "evidence": {
         "text": "이 시설물(장비)의 무단 사진 촬영을 금함",
         "region": [
-          0,
-          0,
-          1,
-          1
+          0.37879310219305784,
+          0.3878612527269466,
+          0.4039382989065988,
+          0.16167363082106767
         ],
-        "photoSha256": "ce1824166b292035c422d7214de212af2bd57c0bdce4b41ea94746b367768318"
+        "photoSha256": "2416aafbafd68a32f227e108c88023df31adc57840aac66ae27d17297eaf0acf"
       },
       "prompt": "You want to take a photo of this facility. What does the notice say?",
       "choices": [
@@ -793,12 +793,12 @@
       "evidence": {
         "text": "관람안내",
         "region": [
-          0.25,
-          0.06,
-          0.57,
-          0.82
+          0.28855099202790246,
+          0.18070136422121155,
+          0.6032636151994979,
+          0.172498267037528
         ],
-        "photoSha256": "150c28bbd646db31e476ea33e2d1e85fce069b76bef3338007a1489db6b6cbe2"
+        "photoSha256": "30328c5c68ac9ac40702f01d5a8b55ed14aca54226aac65dbb77ca09364b018a"
       },
       "prompt": "You have arrived and want to find your way around. What help does this board provide?",
       "choices": [
@@ -834,12 +834,12 @@
       "evidence": {
         "text": "단체예약환영",
         "region": [
-          0.75,
-          0.23,
-          0.24,
-          0.11
+          0.23994660021215633,
+          0.12991278968465184,
+          0.6647891780308315,
+          0.2518604714529855
         ],
-        "photoSha256": "a64e71a0088845f7261f05de1e26d947e7b5729c4fc923c29996257cf06ba448"
+        "photoSha256": "a6084f74033ff9f5891dce9c5a8eae746bab56902e9df7a00ac11237fd8d6b7c"
       },
       "prompt": "You are planning a meal for a group. What does this sign invite you to do?",
       "choices": [
@@ -875,12 +875,12 @@
       "evidence": {
         "text": "나가는 곳",
         "region": [
-          0.04,
-          0.16,
-          0.34,
-          0.2
+          0.36064429088205285,
+          0.2192857137694704,
+          0.39486386980329247,
+          0.1282142857142857
         ],
-        "photoSha256": "1168cfbcab5a7c853d0bad3b8b359e77eb575b892bb40b8928ff3992b0eb3cf7"
+        "photoSha256": "000ab50bd8c2b680ea69210999c55e6ac03b436b7ff2db445a3a14f7e8bd7ba2"
       },
       "prompt": "You want to leave the station. Which action matches the yellow sign?",
       "choices": [
@@ -916,12 +916,12 @@
       "evidence": {
         "text": "열차시각안내",
         "region": [
-          0.1,
-          0.29,
-          0.35,
-          0.46
+          0.3152722325134283,
+          0.13974958587064804,
+          0.5328465876031555,
+          0.2531075572306558
         ],
-        "photoSha256": "95285b20083b6dfbce1abf9b3032eebfdd3917a1dee8d4967443ed530c3a6431"
+        "photoSha256": "0cfa954030aabcc5f089555d2bd1c8b1dbd2488320f4510967b6ca17d35ae8f8"
       },
       "prompt": "You want to know when a train will arrive or leave. Which information should you read on this board?",
       "choices": [
@@ -957,12 +957,12 @@
       "evidence": {
         "text": "3 / 갈아타는 곳",
         "region": [
-          0,
-          0,
-          1,
-          1
+          0.3189019979584444,
+          0.20236195458009046,
+          0.5210780031326886,
+          0.14368455725259863
         ],
-        "photoSha256": "a7a5d197599a8937bb109a2dc9e84bd015e2789b358d8e95cd6097f0866f107c"
+        "photoSha256": "adbfa827076ada06df96f33c622ac1513812812388844b6ebaeef6a9870b5879"
       },
       "prompt": "You need to change to Line 3. Which action matches this sign?",
       "choices": [
@@ -998,12 +998,12 @@
       "evidence": {
         "text": "타는 곳",
         "region": [
-          0,
-          0.6,
-          1,
-          0.32
+          0.04485480871398187,
+          0.2582873954260554,
+          0.8817697003660991,
+          0.20403818588093647
         ],
-        "photoSha256": "dc8c260d70adfca747aad6ef4d15c5eb6de934b3b45920f0e86580129dced367"
+        "photoSha256": "1f059fbca50e6361e44bad58bc47276aa23296847b5be88769d25e37e5fcfba0"
       },
       "prompt": "You are ready to board a train. What area does this sign help you find?",
       "choices": [
@@ -1039,12 +1039,12 @@
       "evidence": {
         "text": "정비안내 / 계단을 이용하여 주시기 바랍니다",
         "region": [
-          0.25,
-          0.57,
-          0.38,
-          0.29
+          0.3809706989145769,
+          0.09547660124962257,
+          0.42308753422328405,
+          0.2595233981712126
         ],
-        "photoSha256": "c727f12108cd58453198c21e67c26409316e60eca6fcd3d486f35aa32c7cf54e"
+        "photoSha256": "b4b4186dcee5acd555bc39e10cb0c81d6a2a325eeb61456eae079f3bbaae56c1"
       },
       "prompt": "During the maintenance described in this notice, how are passengers asked to move between levels?",
       "choices": [
@@ -1080,12 +1080,12 @@
       "evidence": {
         "text": "회원을 모집합니다",
         "region": [
-          0.17,
-          0.19,
-          0.65,
-          0.54
+          0.2821880088993234,
+          0.223837235130408,
+          0.571769747052874,
+          0.17908866882324223
         ],
-        "photoSha256": "417c9ed577ba7bd9d6880d1a1139f3aade4fa6adf4c888723d8620c8c3df73e2"
+        "photoSha256": "3fa8050406cd2a6af2c9460c5fe54885dbee5ead021d3ac3d2e1c355a4599077"
       },
       "prompt": "You want to join the music club advertised here. What does the notice invite you to do?",
       "choices": [
@@ -1121,12 +1121,12 @@
       "evidence": {
         "text": "보행 중 스마트폰 주의",
         "region": [
-          0.2,
-          0.15,
-          0.6,
-          0.67
+          0.47477806018353474,
+          0.3007142851110661,
+          0.36804823739188064,
+          0.17112830050447625
         ],
-        "photoSha256": "cb79c93155be4705ab3c96ddb9c51b2d68c94ffc5764a7c882a29e288af0d145"
+        "photoSha256": "8c7cb5a11b3bad673972e7d14b2a7d23ee7220fd8923de48a4601f191c817a91"
       },
       "prompt": "You are walking while looking at your phone. What change does this notice ask for?",
       "choices": [
@@ -1162,12 +1162,12 @@
       "evidence": {
         "text": "국립중앙박물관",
         "region": [
-          0.5,
-          0.42,
-          0.4,
-          0.22
+          0.16090354846300509,
+          0.17839837680550943,
+          0.7127958352225168,
+          0.25386776515415743
         ],
-        "photoSha256": "a11fb65d5f1af75633641b6fe664e00cd12311f76e86dbe47cf1a4907d433f71"
+        "photoSha256": "2b3c185872f0d8f1a28c76ced95ac46b2d00bcef2d1edde8763612eb73f7f62e"
       },
       "prompt": "You came to see museum exhibits. Which next step fits this entrance sign?",
       "choices": [
@@ -1203,12 +1203,12 @@
       "evidence": {
         "text": "편의점 / 24시 OPEN",
         "region": [
-          0,
-          0,
-          1,
-          1
+          0.3243466395080076,
+          0.09999999736859391,
+          0.45475499834333155,
+          0.2773672297396037
         ],
-        "photoSha256": "5dfa1f20bfe7fe2011f1110d3ba7b7f9d96eaf7642852c33bba3ab537a7d2b55"
+        "photoSha256": "00ed10b804dc68ab6dc0513c15e6dfae3478d29d87e324c29d1ddbaaaa2495b5"
       },
       "prompt": "You need a shop late at night. What opening schedule is advertised on this sign?",
       "choices": [
@@ -1244,12 +1244,12 @@
       "evidence": {
         "text": "여인숙",
         "region": [
-          0.03,
-          0.06,
-          0.9,
-          0.88
+          0.3025680547581423,
+          0.07255814016981157,
+          0.42753176552908756,
+          0.1761046491350446
         ],
-        "photoSha256": "3b08b71bcf2139fd9199f6861daf3967c075556aa59704ce7452e3f93cc3a5ae"
+        "photoSha256": "a0a515005e341258bdf160612c654536c20776049056d9eccec23ff65fb429d4"
       },
       "prompt": "You need somewhere to stay overnight. Which request fits this sign?",
       "choices": [
@@ -1285,12 +1285,12 @@
       "evidence": {
         "text": "시내 버스",
         "region": [
-          0.3,
-          0.2,
-          0.4,
-          0.43
+          0.35701451387730554,
+          0.19901162687818622,
+          0.34041743142264236,
+          0.28270459412471405
         ],
-        "photoSha256": "362cd7f177e9fb39b95374c13ef5fac8a2a8c88b0a3024c762dea48bfc360643"
+        "photoSha256": "a6d89822b729e21ed9fc9203dfbc82eb8bbe591e743b95bc4ab35013adfad00b"
       },
       "prompt": "You want to travel within the city by bus. What does this stop sign help you find?",
       "choices": [
@@ -1326,12 +1326,12 @@
       "evidence": {
         "text": "탑승구 1 / 탑승시각 15:45",
         "region": [
-          0.01,
-          0.18,
-          0.3,
-          0.75
+          0.3860526324344524,
+          0.08418604648370578,
+          0.43297640119280134,
+          0.22581395404968682
         ],
-        "photoSha256": "cb39877e66054e5069ff1313943e4b80f6f11f11a4da367c8151d5af351948c0"
+        "photoSha256": "7d9a7fd41b28b7fd5f5f72b78fd0a1a4b26fc3fd2df0433cd0bf2fa2683ea5ca"
       },
       "prompt": "Your ticket is for Gate 1. What boarding time is shown for that gate in this photo?",
       "choices": [
@@ -1367,12 +1367,12 @@
       "evidence": {
         "text": "속초관광시장",
         "region": [
-          0.01,
           0.15,
-          0.98,
-          0.58
+          0.25,
+          0.74,
+          0.16
         ],
-        "photoSha256": "775c5ba01af75df21e8f1bc839e90530e7b26ab39bea32b0d77ef2f0cd3de052"
+        "photoSha256": "0f09ec10836c260752bf80e99388701ed9db3d7840546bfe9d90ba3dab27de40"
       },
       "prompt": "You want to browse market stalls. Which action fits the large entrance sign?",
       "choices": [
@@ -1408,12 +1408,12 @@
       "evidence": {
         "text": "경찰",
         "region": [
-          0.36,
-          0.49,
-          0.3,
-          0.2
+          0.4,
+          0.07,
+          0.35,
+          0.33
         ],
-        "photoSha256": "9ca957bea0daebb810c2a99ed95b4886ea91aa0bf78c74cb06aa5e49710e502c"
+        "photoSha256": "002337231c7b986e87109e8e687b656cc1079ef79baf6b8c6f3c8fb8973fba32"
       },
       "prompt": "You need to ask where to report a lost item. Which request fits the building sign?",
       "choices": [
@@ -1449,12 +1449,12 @@
       "evidence": {
         "text": "운동화·구두·이불 빨래방",
         "region": [
-          0.12,
-          0.12,
-          0.76,
-          0.48
+          0.16819574517808425,
+          0.14293392701606558,
+          0.7916297149658204,
+          0.24871765681675503
         ],
-        "photoSha256": "119e8a344187f5c296e1f4690ebc63a2af8cc8baf1487cf1f1acb6f65762556b"
+        "photoSha256": "565cb375c6cdbdf6afb53ded468094d6891fcc5babb95b2a7d3b5b942f986e7c"
       },
       "prompt": "Your trainers need cleaning. What service does the main sign advertise?",
       "choices": [
@@ -1490,12 +1490,12 @@
       "evidence": {
         "text": "출장 상담 수리",
         "region": [
-          0.52,
-          0.62,
-          0.22,
-          0.18
+          0.3019044233538719,
+          0.1970877625739144,
+          0.4835031563895089,
+          0.17578992571149551
         ],
-        "photoSha256": "6b2b53fa4e80ee17c8bf196c962f17245e0ec41ae035717862065ad53263139a"
+        "photoSha256": "cf124cbc6acd461b9947dc7a5cb7a5e63e9658954ad374209bd98569ce56d9f8"
       },
       "prompt": "You have an electrical item that needs repair. Which enquiry fits the words on this door?",
       "choices": [
@@ -1531,12 +1531,12 @@
       "evidence": {
         "text": "소주 / 맥주",
         "region": [
-          0.68,
-          0.68,
-          0.19,
-          0.17
+          0.34612523484723523,
+          0.17999999937519065,
+          0.44205080304827005,
+          0.1544186047145298
         ],
-        "photoSha256": "530559c5977952faa99acf7737af56a6ded0390cb8110d81b34d5794f3ee14b9"
+        "photoSha256": "dcd6aaa0edce04d56015c8cae4ff3ebab1bb4b9c45ddd79ea91e1d3324b01a74"
       },
       "prompt": "You want to order a beer. Which drink listed on the window matches your request?",
       "choices": [
@@ -1572,12 +1572,12 @@
       "evidence": {
         "text": "테러 의심 인물 물품 신고 안내",
         "region": [
-          0.05,
-          0.16,
-          0.29,
-          0.66
+          0.2852917217269386,
+          0.09041079354240336,
+          0.6116448320661273,
+          0.2158996636526926
         ],
-        "photoSha256": "d95fb4360fec45f95f2f2d19f86833b6bdac12e04d9884e06d06b04b624232b9"
+        "photoSha256": "11c76524adbe023d5ba48371d00c9e3042e554194a0a9bff219168fedca68417"
       },
       "prompt": "You notice an item that seems suspicious in a transport area. What action does the left notice ask you to take?",
       "choices": [
@@ -1613,12 +1613,12 @@
       "evidence": {
         "text": "화기주의 / 불조심",
         "region": [
-          0.71,
-          0.27,
-          0.25,
-          0.38
+          0.4584109145691443,
+          0.30442654449338546,
+          0.35904023851667133,
+          0.2105734563315338
         ],
-        "photoSha256": "ad33b172c41bedb50e146ce0593315959d5216995d9794da57908504151f7f1f"
+        "photoSha256": "c981f0bebce52ef8473b86f2f866e861e9f9d7620bca228c6e035df778922755"
       },
       "prompt": "You are near this construction area. What risk does the right-hand warning tell you to watch for?",
       "choices": [
@@ -1654,12 +1654,12 @@
       "evidence": {
         "text": "한-아세안센터 8F",
         "region": [
-          0.15,
-          0.29,
-          0.68,
-          0.37
+          0.3015469918602266,
+          0.14321983425976662,
+          0.6396661267961775,
+          0.16161259787423274
         ],
-        "photoSha256": "1ca559f8a0d574153c3356e7f4937cb38df07cd3f99299574b8f4de8fbff62bf"
+        "photoSha256": "fceb28eaaf9d755f903310497bb4ab44620aee408048c83ac0b3aff3f8c3f6b3"
       },
       "prompt": "You are looking for the ASEAN-Korea Centre. Which floor is shown on this sign?",
       "choices": [
@@ -1695,12 +1695,12 @@
       "evidence": {
         "text": "토성동 방면 / 5 6 7 8 →",
         "region": [
-          0,
-          0.06,
-          1,
-          0.24
+          0.3824228707621612,
+          0.1378571417705954,
+          0.36945552836955264,
+          0.18202657975040412
         ],
-        "photoSha256": "6715d3914bc7166c069653c8ecfc37c8504d89bee6978124027aa3a197d03192"
+        "photoSha256": "49f0a53068c70d5c8ad8fadc9b290b08db099e3419cf31e4d92ff9610f093fa6"
       },
       "prompt": "You want to go toward Toseong-dong. Which exits does the overhead sign point you toward?",
       "choices": [
@@ -1736,12 +1736,12 @@
       "evidence": {
         "text": "일광 / 당역종착",
         "region": [
-          0.08,
-          0.22,
-          0.86,
-          0.47
+          0.35882941445618854,
+          0.17139534850860186,
+          0.5781669398716519,
+          0.1428903661455427
         ],
-        "photoSha256": "cb87aad95b8ac5951823af75e2bc755f811930147964914caabc2aee9e671ffe"
+        "photoSha256": "1666e2ca63f74c1305803b12715a0dafc78458382c211941da9560c22b06fa0f"
       },
       "prompt": "Your journey continues beyond the station shown as 일광. What does 당역종착 tell you about a train marked this way?",
       "choices": [
@@ -1777,12 +1777,12 @@
       "evidence": {
         "text": "이동식 피난계단 사용 안내",
         "region": [
-          0.66,
-          0.61,
-          0.24,
-          0.23
+          0.4086513593334079,
+          0.08579519108443082,
+          0.5582037026541573,
+          0.45088588117223327
         ],
-        "photoSha256": "eb1c12750e4317083a4f7478b09952ab03aa9374d57f14f0d9d2ef9725334310"
+        "photoSha256": "31fb2b6f5af1cac16c2226a7587bdfbae140c1e05aa872087179dccaa768a04d"
       },
       "prompt": "You need instructions for the portable evacuation stairs. Which notice should you consult?",
       "choices": [
@@ -1818,12 +1818,12 @@
       "evidence": {
         "text": "청소년 이용가능시간 / 오전 09:00",
         "region": [
-          0.82,
-          0.41,
-          0.18,
-          0.12
+          0.5933680111436387,
+          0.2580827462173856,
+          0.38066881997244706,
+          0.3074957977543141
         ],
-        "photoSha256": "5613cb1a4784e7a0f9a9bd32e38c269a85b0b15255c1e4154d44b10b6c45af10"
+        "photoSha256": "4332b3c61c42211d1d7037a7ef7742e50313fa6f7f532cd3b29d2eef4286cd01"
       },
       "prompt": "A teenager plans to use the business at 08:30. Is that within the youth-use hours shown on this notice?",
       "choices": [
@@ -1859,12 +1859,12 @@
       "evidence": {
         "text": "도로 불편신고 / 080-523-1111",
         "region": [
-          0.28,
-          0.27,
-          0.48,
-          0.32
+          0.31890200284337167,
+          0.08418604595063164,
+          0.3984936359950474,
+          0.19509966875073012
         ],
-        "photoSha256": "e721384a0340171094d9d5f90126ff70365e6169250c0c99a2e9bfa468f55640"
+        "photoSha256": "75d54d3b778bcd10c16f182f4587047a8944db5d1ccd5361c7fc46164568e490"
       },
       "prompt": "You want to report a problem with the road. What is the phone number on the blue sign for?",
       "choices": [
@@ -1900,12 +1900,12 @@
       "evidence": {
         "text": "휴대용비상조명등",
         "region": [
-          0.7,
-          0.87,
-          0.12,
-          0.07
+          0.36229946035273053,
+          0.14162498441465246,
+          0.4550743974958148,
+          0.12808723994663793
         ],
-        "photoSha256": "b1250980ac56d602370187c9f11cfef461f071bcacceede3c469db0631336edd"
+        "photoSha256": "8d255e8cf6dae429b08795284fa4c51a9559fe665b13dea032e0ff7fd3547ebe"
       },
       "prompt": "During an emergency, you need portable lighting. What does the small label above the equipment identify?",
       "choices": [
@@ -1941,12 +1941,12 @@
       "evidence": {
         "text": "노선도 및 요금안내도",
         "region": [
-          0,
-          0.21,
-          1,
-          0.39
+          0.23360255101520908,
+          0.16558139497490046,
+          0.5527586037772043,
+          0.4728993211849306
         ],
-        "photoSha256": "e6556c52b0e9bcdc171ba500741e65b5b026eb9a3279175179aa62a52c142498"
+        "photoSha256": "5b7038679b2b3da29d23a0111a3757639bec8aaea066cc51ada1d4dc91fdd6cc"
       },
       "prompt": "You need to plan your subway route and check fares. What information does this board provide?",
       "choices": [
@@ -1982,12 +1982,12 @@
       "evidence": {
         "text": "승차권 발매현황",
         "region": [
-          0.4,
-          0.18,
-          0.37,
-          0.22
+          0.32,
+          0.12,
+          0.64,
+          0.4
         ],
-        "photoSha256": "a1c07e7305572a86cd58f8bb7407063039e88bc68cdc6f040e7265d6d0690c13"
+        "photoSha256": "93f8133baddd17cb04d1215c30ff1728a0cc62b70c7e7aba764a9c9df68a46ef"
       },
       "prompt": "Before buying a train ticket, you look at the board marked 승차권 발매현황. What should you check there?",
       "choices": [
@@ -2023,12 +2023,12 @@
       "evidence": {
         "text": "나무에 손상이 가지 않도록 각별히 주의",
         "region": [
-          0.03,
-          0.65,
-          0.57,
-          0.19
+          0.3918644589067526,
+          0.3440205269482023,
+          0.5027294213431223,
+          0.18786957423978623
         ],
-        "photoSha256": "9eb2ebec35f9535ff500a474df507aca9931af8abe5ee6a37b4e333ae5afb7fc"
+        "photoSha256": "32c05bf2305f66a2d47ac2ab4e256383131288259d7e1f56564539c56aced497"
       },
       "prompt": "You are visiting the protected tree described here. What behaviour fits the request near the end of the Korean text?",
       "choices": [

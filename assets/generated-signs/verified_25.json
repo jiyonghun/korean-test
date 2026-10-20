@@ -1,0 +1,34 @@
+{
+  "id": "verified_25",
+  "file": "assets/photos/photo-25.jpg",
+  "sha256": "f1a740610c6a1b7e66279289f30560dde3a9d00f598819d8218f3801c015b553",
+  "width": 1120,
+  "height": 1400,
+  "ocr": [
+    {
+      "box": [
+        0.39382939752732804,
+        0.2278571433964638,
+        0.24682396480015345,
+        0.08642857142857141
+      ],
+      "confidence": 0.5,
+      "text": "미술관"
+    }
+  ],
+  "targetMatches": [
+    {
+      "box": [
+        0.39382939752732804,
+        0.2278571433964638,
+        0.24682396480015345,
+        0.08642857142857141
+      ],
+      "confidence": 0.5,
+      "text": "미술관"
+    }
+  ],
+  "status": "approved",
+  "generatedFileName": "exec-48be93c0-fc9a-4f83-88c1-78e0ef9d83ce.png",
+  "ocrStatus": "target-detected"
+}

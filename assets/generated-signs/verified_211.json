@@ -1,0 +1,34 @@
+{
+  "id": "verified_211",
+  "file": "assets/photos/photo-211.jpg",
+  "sha256": "300318f70b2c330249823049b78658b060e9f742a3788ff8afa1d4190ab8a758",
+  "width": 1120,
+  "height": 1400,
+  "ocr": [
+    {
+      "box": [
+        0.3938293993866797,
+        0.20203488337068976,
+        0.33030853271484373,
+        0.11367940085274841
+      ],
+      "confidence": 0.30000001192092896,
+      "text": "광 고"
+    }
+  ],
+  "targetMatches": [
+    {
+      "box": [
+        0.3938293993866797,
+        0.20203488337068976,
+        0.33030853271484373,
+        0.11367940085274841
+      ],
+      "confidence": 0.30000001192092896,
+      "text": "광 고"
+    }
+  ],
+  "status": "approved",
+  "generatedFileName": "exec-6a4df07e-554c-41da-b526-dbc847732c68.png",
+  "ocrStatus": "target-detected"
+}
