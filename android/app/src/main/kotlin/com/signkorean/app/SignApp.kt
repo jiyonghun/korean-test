@@ -29,8 +29,6 @@ import coil3.compose.AsyncImage
 import com.signkorean.core.*
 import kotlin.math.abs
 
-private val Ink = Color(0xff151515)
-
 @Composable
 fun SignApp(vm: SignViewModel, onImport: () -> Unit, onExport: () -> Unit) {
     val state by vm.state.collectAsStateWithLifecycle()
@@ -67,7 +65,7 @@ fun SignApp(vm: SignViewModel, onImport: () -> Unit, onExport: () -> Unit) {
         Scaffold(
             bottomBar = {
                 if (nav)
-                    NavigationBar(containerColor = Color.White) {
+                    NavigationBar(containerColor = MaterialTheme.colorScheme.surface) {
                         listOf("learn" to "home", "review" to "review", "settings" to "settings")
                             .forEach { (label, target) ->
                                 NavigationBarItem(
@@ -143,7 +141,10 @@ fun SignApp(vm: SignViewModel, onImport: () -> Unit, onExport: () -> Unit) {
                     }
                 }
                 if (ui.notice != null)
-                    Surface(color = Color(0xfff1f1ef), modifier = Modifier.fillMaxWidth()) {
+                    Surface(
+                        color = MaterialTheme.colorScheme.secondaryContainer,
+                        modifier = Modifier.fillMaxWidth(),
+                    ) {
                         Row(Modifier.padding(12.dp)) {
                             Text(t(ui.notice!!), modifier = Modifier.weight(1f))
                             TextButton(onClick = { vm.updateUi { it.copy(notice = null) } }) {
@@ -323,7 +324,7 @@ private fun Home(vm: SignViewModel, s: AppState, u: ScreenState, t: (String) -> 
     Page {
         Text(t("collection_eyebrow"), letterSpacing = 2.sp, fontSize = 11.sp)
         Title(t("home_title"))
-        Text(t("home_body"), color = Color.Gray)
+        Text(t("home_body"), color = MaterialTheme.colorScheme.onSurfaceVariant)
         s.learning
             ?.takeIf { !it.complete }
             ?.let {
@@ -394,7 +395,11 @@ private fun Home(vm: SignViewModel, s: AppState, u: ScreenState, t: (String) -> 
                 }
             }
         }
-        Text(t("generated"), fontSize = 12.sp, color = Color.Gray)
+        Text(
+            t("generated"),
+            fontSize = 12.sp,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
     }
 }
 
@@ -513,7 +518,9 @@ private fun Study(
                         Modifier.weight(1f)
                             .height(4.dp)
                             .background(
-                                if (i < (s.learning?.index ?: 0)) Ink else Color.LightGray,
+                                if (i < (s.learning?.index ?: 0))
+                                    MaterialTheme.colorScheme.primary
+                                else MaterialTheme.colorScheme.outlineVariant,
                                 RoundedCornerShape(4.dp),
                             )
                     )
@@ -578,8 +585,12 @@ private fun Study(
                                         rotationZ = if (depth == 2) -1f else 1f
                                     }
                                     .clip(RoundedCornerShape(24.dp))
-                                    .background(Color(0xffe6e6e6))
-                                    .border(1.dp, Color.LightGray, RoundedCornerShape(24.dp))
+                                    .background(MaterialTheme.colorScheme.surfaceContainerHigh)
+                                    .border(
+                                        1.dp,
+                                        MaterialTheme.colorScheme.outlineVariant,
+                                        RoundedCornerShape(24.dp),
+                                    )
                                     .clearAndSetSemantics {},
                                 contentScale = androidx.compose.ui.layout.ContentScale.Crop,
                             )
@@ -594,7 +605,11 @@ private fun Study(
                             translationX = frontOffset
                             rotationZ = frontOffset / 60
                         }
-                        .border(1.dp, Color.LightGray, RoundedCornerShape(24.dp)),
+                        .border(
+                            1.dp,
+                            MaterialTheme.colorScheme.outlineVariant,
+                            RoundedCornerShape(24.dp),
+                        ),
                 onErrorText = t("photo_error"),
                 onRetryText = t("retry"),
             )
@@ -602,7 +617,7 @@ private fun Study(
         Text(
             vm.catalog.cardText(card.id, vm.language).location.ifBlank { card.location },
             fontSize = 11.sp,
-            color = Color.Gray,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         Row {
             TextButton(onClick = { vm.updateUi { it.copy(whole = !it.whole) } }) {
@@ -932,7 +947,10 @@ private fun Modal(vm: SignViewModel, s: AppState, u: ScreenState, t: (String) ->
             properties =
                 androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false),
         ) {
-            Surface(Modifier.fillMaxWidth().fillMaxHeight(.9f), color = Color.White) {
+            Surface(
+                Modifier.fillMaxWidth().fillMaxHeight(.9f),
+                color = MaterialTheme.colorScheme.surface,
+            ) {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                     TextButton(onClick = dismiss) { Text(t("close")) }
                     SignPhoto(

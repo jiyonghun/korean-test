@@ -44,7 +44,7 @@ fun SignPhoto(
     BoxWithConstraints(
         modifier
             .clip(RoundedCornerShape(24.dp))
-            .background(Color(0xfff0efec))
+            .background(MaterialTheme.colorScheme.surfaceContainerHigh)
             .clipToBounds()
             .pointerInput(card.id) { detectTapGestures(onDoubleTap = { onDoubleTap() }) }
             .pointerInput(card.id, onTransform != null) {
@@ -108,7 +108,11 @@ fun SignPhoto(
                 )
             }
         if (failed)
-            Column(Modifier.align(Alignment.Center).background(Color.White).padding(16.dp)) {
+            Column(
+                Modifier.align(Alignment.Center)
+                    .background(MaterialTheme.colorScheme.surface)
+                    .padding(16.dp)
+            ) {
                 Text(onErrorText)
                 TextButton(
                     onClick = {
