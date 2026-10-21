@@ -241,8 +241,13 @@ private fun Page(resetKey: Any? = null, content: @Composable ColumnScope.() -> U
 }
 
 @Composable
-private fun Title(text: String, small: Boolean = false) {
-    Text(text, fontSize = if (small) 22.sp else 32.sp, fontWeight = FontWeight.Bold)
+internal fun Title(text: String, small: Boolean = false) {
+    Text(
+        text,
+        fontSize = if (small) 22.sp else 32.sp,
+        lineHeight = if (small) 30.sp else 48.sp,
+        fontWeight = FontWeight.Bold,
+    )
 }
 
 @Composable

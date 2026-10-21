@@ -10,10 +10,13 @@ import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.compose.ui.text.TextLayoutResult
 import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.core.content.FileProvider
 import androidx.core.os.LocaleListCompat
 import androidx.lifecycle.ViewModelProvider
@@ -41,6 +44,24 @@ class NativeAdditionalFlowTest {
 
     private fun waitSaved(old: Long) {
         compose.waitUntil(20000) { vm.state.value.revision > old && !vm.ui.value.busy }
+    }
+
+    private fun textLayout(text: String): TextLayoutResult {
+        val node = compose.onNodeWithText(text).fetchSemanticsNode()
+        val results = mutableListOf<TextLayoutResult>()
+        assertTrue(node.config[SemanticsActions.GetTextLayoutResult].action?.invoke(results) == true)
+        return results.single()
+    }
+
+    private fun assertTitleHasReadableLineSpacing(text: String) {
+        val layout = textLayout(text)
+        assertEquals(2, layout.lineCount)
+        val baselineGap = layout.getLineBaseline(1) - layout.getLineBaseline(0)
+        val minimumGap = with(layout.layoutInput.density) { 48.sp.toPx() }
+        assertTrue(
+            "Title baselines are too close: baselineGap=$baselineGap minimumGap=$minimumGap",
+            baselineGap >= minimumGap,
+        )
     }
 
     private fun fixture(state: AppState, screen: String) {
@@ -112,6 +133,20 @@ class NativeAdditionalFlowTest {
         compose.onNodeWithText("✓\nI know this").performClick()
         compose.waitUntil(20000) { vm.state.value.learning?.complete == true && !vm.ui.value.busy }
         assertEquals(1, vm.state.value.progress.values.sumOf { it.known })
+    }
+
+    @Test
+    fun koreanAndJapaneseHomeTitleUseReadableLineSpacing() {
+        listOf("당신 곁의 한국어를 만나보세요.", "街には、学べる韓国語がいっぱい。")
+            .forEach { title ->
+                compose.runOnUiThread {
+                    compose.activity.setContent {
+                        Box(Modifier.width(336.dp)) { Title(title) }
+                    }
+                }
+                waitText(title)
+                assertTitleHasReadableLineSpacing(title)
+            }
     }
 
     @Test
