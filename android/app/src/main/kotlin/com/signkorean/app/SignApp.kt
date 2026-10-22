@@ -220,7 +220,6 @@ fun SignApp(vm: SignViewModel, onImport: () -> Unit, onExport: () -> Unit) {
                                 Text(t("local_data"))
                                 Text(t("generated"))
                                 Text(t("voice"))
-                                Text(t("voice_rights"))
                                 Text(t("image_credit"))
                             }
                     }
@@ -869,7 +868,6 @@ private fun SettingsPage(
                 vm.catalog.cards.size,
             )
         )
-        Text(t("voice_rights"))
         Text("${t("version")}: 0.1.0")
         TextButton(onClick = { vm.navigate("privacy") }) { Text(t("privacy")) }
         TextButton(onClick = { vm.navigate("welcome") }) { Text(t("replay")) }
