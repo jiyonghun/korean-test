@@ -1,0 +1,7 @@
+{
+  "id": "verified_208",
+  "scene": "Fictional Seoul activity-space entrance with a coherent hours notice",
+  "location": "Seoul · AI scene",
+  "evidence": "청소년 이용가능시간 / 오전 09:00 ~ 오후 10:00",
+  "reason": "The first scene placed 오후 as a heading above 오전 09:00. Replace it with a coherent AM-to-PM time range."
+}

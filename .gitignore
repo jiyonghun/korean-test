@@ -3,9 +3,20 @@ Thumbs.db
 node_modules/
 coverage/
 assets/candidates/
+assets/generated-signs/verified_*.jpg
+assets/generated-signs/generated.jsonl
 assets/audio/.generation.lock
 assets/audio/*.tmp
 *.log
 .env
 .env.*
 !.env.example
+
+# Android local/build state
+android/.gradle/
+android/.kotlin/
+android/**/build/
+android/local.properties
+android/*.jks
+android/*.keystore
+__pycache__/

@@ -1,0 +1,34 @@
+{
+  "id": "verified_13",
+  "file": "assets/photos/photo-13.jpg",
+  "sha256": "87bce937baaf1a179305e85c0f1a26d54edfebd448662dad809651e61755ba05",
+  "width": 1120,
+  "height": 1400,
+  "ocr": [
+    {
+      "box": [
+        0.3974591686888335,
+        0.15552325477538254,
+        0.24137930188860218,
+        0.11337209429059703
+      ],
+      "confidence": 1,
+      "text": "학원"
+    }
+  ],
+  "targetMatches": [
+    {
+      "box": [
+        0.3974591686888335,
+        0.15552325477538254,
+        0.24137930188860218,
+        0.11337209429059703
+      ],
+      "confidence": 1,
+      "text": "학원"
+    }
+  ],
+  "status": "approved",
+  "generatedFileName": "exec-27bdc68e-c0e7-489a-a060-6b8730d00667.png",
+  "ocrStatus": "target-detected"
+}

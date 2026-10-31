@@ -1,15 +1,23 @@
-// Repeatable UI integration; the access checks live in design.html's main script.
+// First release: the complete library is free; retain legacy saved state untouched.
 import fs from 'node:fs/promises';
 let html=await fs.readFile('design.html','utf8');
 const css=await fs.readFile('library-ui.css','utf8');
-const block='/* LIBRARY_START */\n'+css+'\n/* LIBRARY_END */';
-html=html.includes('/* LIBRARY_START */')?html.replace(/\/\* LIBRARY_START \*\/[\s\S]*?\/\* LIBRARY_END \*\//,()=>block):html.replace('</style>',()=>block+'\n</style>');
-function update(name,fn){const re=new RegExp('function '+name+'\\([^\\n]*');const old=html.match(re)?.[0];if(!old)throw Error('Missing UI function '+name);html=html.replace(re,()=>fn(old))}
-update('renderOverlay',s=>s.includes('purchaseOverlay()')?s:s.replace("if(modal==='zoom')", "if(['upgrade','confirmPurchase','restorePurchase'].includes(modal)){layer.innerHTML=purchaseOverlay();setTimeout(()=>layer.querySelector('button')?.focus(),0);return}if(modal==='zoom')"));
-update('photoHomeView',s=>s.replace(/\$\{libraryBanner\(\)\}/g,'').replace('<section class="photo-feature">','${libraryBanner()}<section class="photo-feature">').replace('${cards.length} photo questions','${accessibleCards().length} available / ${cards.length}').replace('${st.all} signs · ${st.new} new','${st.available} available · ${st.locked} locked'));
-update('categoryView',s=>s.replace(/\$\{libraryBanner\(\)\}/g,'').replace('<div class="stats">','${libraryBanner()}<div class="stats">').replace('Tap to preview','${st.available} available · ${st.locked} locked'));
-update('settingsView',s=>s.replace(/\$\{purchaseSettings\(\)\}/g,'').replace('<h3>Learning</h3>','${purchaseSettings()}<h3>Learning</h3>').replace('1.6 ·','1.7 ·'));
-update('reviewView',s=>s.replace('stats().new<cards.length','stats().new<accessibleCards().length').replace('next=cards.map','next=accessibleCards().map'));
-update('privacyView',s=>s.includes('Demo purchases')?s:s.replace('<h3>Pronunciation</h3>','<h3>Demo purchases</h3><p>50 fixed photo questions are free. A simulated $0.99 one-time purchase unlocks the current ${cards.length}-question library. No money is collected. Demo access is local to this browser, is not a secure paywall, and cannot be restored across devices. Production requires verified receipts and protected content delivery.</p><h3>Pronunciation</h3>'));
-if(!html.includes('class="access-summary"'))html=html.replace('Choose your level, your places, your pace.</p>','Choose your level, your places, your pace.</p><p class="access-summary">${hasFullLibrary()?cards.length+" signs unlocked · Demo": "50 fixed free signs · Unlimited practice"}</p>${!hasFullLibrary()?actionButton("Unlock full collection · $0.99 once","unlock","text-btn"):""}');
+html=html.replace(/\/\* LIBRARY_START \*\/[\s\S]*?\/\* LIBRARY_END \*\//,()=> '/* LIBRARY_START */\n'+css+'\n/* LIBRARY_END */');
+function update(name,value){const re=new RegExp('^function '+name+'\\([^\\n]*','m');if(!re.test(html))throw Error('Missing '+name);html=html.replace(re,()=>value)}
+update('canAccess',"function canAccess(id){return !!byId[id]}");
+update('libraryBanner','function libraryBanner(){return `<section class="library-banner"><div><span class="eyebrow">FREE COLLECTION</span><h3>${cards.length} signs, free to learn.</h3><p>All photographs and pronunciation · Unlimited practice</p></div></section>`}');
+html=html.replaceAll('purchaseSettings','librarySettings');
+update('librarySettings','function librarySettings(){return `<h3>Your collection</h3><div class="settings-group"><div class="setting"><span>All signs are free</span><span class="tiny">${cards.length} photo questions</span></div></div>`}');
+update('cardList','function cardList(arr){return `<div class="list">${arr.map(c=>`<button class="list-item" data-action="preview" data-id="${c.id}" aria-label="${esc(c.korean)}"><span class="thumb"><img src="${signImage(c)}" alt="" loading="lazy"></span><span class="grow"><h3>${esc(c.korean)}</h3><span class="tiny">${esc(catOf(c.cat).name)} · ${levels[c.level].name}</span></span>${label(c)}<span class="chev">›</span></button>`).join(\'\')}</div>`}');
+html=html.replace(/^function (?:hasFullLibrary|purchaseOverlay|confirmDemoPurchase)\([^\n]*\n/gm,'');
+html=html.replace(/^const FREE_CARD_IDS=[^\n]*\n|^const freeIds=[^\n]*\n|^let purchaseIntent=[^\n]*\n/gm,'');
+html=html.replace(/^function requestUpgrade\([^\n]*/m,"function reportUnavailableCard(){toast('This card is unavailable.');}").replaceAll('requestUpgrade(', 'reportUnavailableCard(');
+html=html.replace("if(['upgrade','confirmPurchase','restorePurchase'].includes(modal)){layer.innerHTML=purchaseOverlay();setTimeout(()=>layer.querySelector('button')?.focus(),0);return}",'');
+html=html.replace(/^case '(?:unlock|demoPurchase|confirmDemoPurchase|backToOffer|restorePurchase)':[^\n]*\n/gm,'');
+html=html.replaceAll('${st.available} available · ${st.locked} locked','${st.available} signs · All free');
+html=html.replace(/<p class="access-summary">[^\n]*?\$\{!hasFullLibrary\(\)\?[^\n]*?:""\}/,'<p class="access-summary">${cards.length} free signs · Unlimited practice</p>');
+html=html.replace(/<h3>Demo purchases<\/h3><p>[\s\S]*?<\/p>/,'<h3>Free learning</h3><p>All ${cards.length} photo questions and all Situation Quiz questions are free. No purchase or subscription is required.</p>');
+html=html.replaceAll('Read only the blue rectangle.','Read the outlined word.');
+if(/hasFullLibrary|purchaseOverlay|confirmDemoPurchase|\$0\.99|data-action="unlock"/.test(html))throw Error('A paid-library path remains.');
 await fs.writeFile('design.html',html);
+console.log('All 180 photo cards are free. Purchase UI and actions removed.');
