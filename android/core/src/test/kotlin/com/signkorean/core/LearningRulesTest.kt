@@ -8,6 +8,27 @@ class LearningRulesTest {
     private val day = LocalDate.of(2026, 10, 20)
 
     @Test
+    fun reviewIncludesEveryDueDifficultyWithoutHiddenSessionLimit() {
+        val cards = (1..35).map {
+            Card("verified_$it", "public", "안내", "", if (it % 2 == 0) "low" else "medium",
+                "a.jpg", "AI", listOf(0f, 0f, 1f, 1f), 100, 100)
+        }
+        val options = SessionOptions(level = "high", count = 10, categories = listOf("public"))
+        val state = AppState(
+            settings = Settings(recent = options),
+            progress = cards.associate { it.id to Progress(status = "practice", date = day.toString()) },
+        )
+        val due = Rules.candidates(cards, state, options, "review", day)
+        assertEquals(Rules.review(cards, state, day), due)
+        val started = Rules.startLearning(state, due.map { it.id }, options, "review")
+        assertEquals(35, started.learning!!.ids.size)
+        assertEquals(state.settings, started.settings)
+        assertTrue(Rules.candidates(cards, state, options.copy(categories = listOf("food")), "review", day).isEmpty())
+        assertEquals(listOf(cards.first().id),
+            Rules.startLearning(state, listOf(cards.first().id), options, "record_review").learning!!.ids)
+    }
+
+    @Test
     fun repeatRetainsMistakeOrderAndFinishedSessionIsArchived() {
         val card =
             Card(
@@ -98,11 +119,19 @@ class LearningRulesTest {
                 settings = Settings(onboard = true, roman = true),
                 progress = mapOf("a" to Progress()),
                 quiz = QuizSession(questionIds = listOf("q")),
+                learning = LearningSession(listOf("a")),
+                learningEvents = listOf(
+                    LearningEvent(day.toString(), "card", "a", "practice"),
+                    LearningEvent(day.toString(), "quiz", "q", "wrong", "choice_1"),
+                    LearningEvent(day.minusDays(1).toString(), "quiz", "q2", "correct", "choice_2"),
+                ),
             )
         val reset = Rules.resetLearning(s)
         assertTrue(reset.progress.isEmpty())
+        assertNull(reset.learning)
         assertEquals(s.quiz, reset.quiz)
         assertEquals(s.settings, reset.settings)
+        assertEquals(s.learningEvents.filter { it.kind == "quiz" }, reset.learningEvents)
     }
 
     @Test

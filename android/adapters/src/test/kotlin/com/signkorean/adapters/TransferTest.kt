@@ -35,6 +35,18 @@ class TransferTest {
         }
 
     @Test
+    fun fullReviewRoundTripsBeyondThirtyButLearningLimitRemainsBounded() {
+        val cards = (1..35).map { catalog.cards.first().copy(id = "verified_$it") }
+        val content = object : ContentCatalog by catalog { override val cards = cards }
+        val session = LearningSession(ids = cards.map { it.id }, source = "review")
+        val state = AppState(learning = session)
+        val preview = WebProgressCodec.inspect(WebProgressCodec.export(state).toByteArray(), content, 0)
+        assertEquals(session, preview.state.learning)
+        assertFails { WebProgressCodec.validate(state.copy(learning = session.copy(source = "home")), content) }
+        assertFails { WebProgressCodec.validate(state.copy(learning = session.copy(ids = session.ids + "unknown")), content) }
+    }
+
+    @Test
     fun appLanguageIsExportedAndRecoveryRestoresPreviousLocale() {
         val bytes = WebProgressCodec.export(AppState(), "ja").toByteArray()
         val preview = WebProgressCodec.inspect(bytes, catalog, 0)

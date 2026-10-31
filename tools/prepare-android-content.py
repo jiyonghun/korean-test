@@ -3,6 +3,7 @@ from pathlib import Path
 import json,hashlib,shutil,re,subprocess
 from xml.sax.saxutils import escape
 ROOT=Path(__file__).resolve().parent.parent
+SUPPORTED_LOCALES=('en','ja')
 
 def prepare():
     cards=json.loads((ROOT/'assets/photos/cards.json').read_text())
@@ -26,7 +27,8 @@ def prepare():
         b=(ROOT/e['file']).read_bytes();assert hashlib.sha256(b).hexdigest()==e['sha256']
         audio[e['text']]=e['file'];dest=out/e['file'];dest.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(ROOT/e['file'],dest)
     locales={}
-    for pack in sorted((ROOT/'content/locales').glob('*.json')):
+    for locale in SUPPORTED_LOCALES:
+        pack=ROOT/f'content/locales/{locale}.json'
         locale=pack.stem
         assert re.fullmatch(r'[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*',locale)
         data=json.loads((ROOT/f'content/locales/{locale}.json').read_text())
@@ -37,8 +39,9 @@ def prepare():
             assert t['prompt'].strip() and t['explanation'].strip() and len(set(t['choices'].values()))==4
         for t in data['cards'].values():assert t['gloss'].strip() and t['tip'].strip()
         locales[locale]=data
-    assert {'en','ja','ko'} <= set(locales)
+    assert tuple(locales)==SUPPORTED_LOCALES
     resources=ROOT/'android/app/build/generated/signContent/res'
+    if resources.exists():shutil.rmtree(resources)
     for locale,data in locales.items():
         folder=resources/('values' if locale=='en' else ('values-'+locale if '-' not in locale else 'values-b+'+locale.replace('-','+')));folder.mkdir(parents=True,exist_ok=True)
         def xml_text(value):return escape(value).replace("'", "\\'").replace('"','\\"')
@@ -49,5 +52,5 @@ def prepare():
     (xml/'locales_config.xml').write_text('<locale-config xmlns:android="http://schemas.android.com/apk/res/android">'+''.join(f'<locale android:name="{locale}"/>' for locale in locales)+'</locale-config>')
     bundle={'cards':cards,'questions':quiz,'audio':audio,'locales':locales,'attribution':{k:manifest.get(k) for k in ['source','generated_by','voice_name','model']}}
     (out/'catalog.json').write_text(json.dumps(bundle,ensure_ascii=False,separators=(',',':')))
-    print('PASS: 180 photos, 50 quizzes, 123 MP3, en/ja/ko packs; no regeneration')
+    print('PASS: 180 photos, 50 quizzes, 123 MP3, en/ja packs; no regeneration')
 if __name__=='__main__':prepare()

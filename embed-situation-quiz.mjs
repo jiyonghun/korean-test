@@ -15,7 +15,13 @@ const core=(await fs.readFile('situation-quiz-core.mjs','utf8')).replace(/^expor
 const ui=await fs.readFile('situation-quiz-ui.js','utf8');
 block(/\/\/ SITUATION_QUIZ_JS_START[\s\S]*?\/\/ SITUATION_QUIZ_JS_END/,'// SITUATION_QUIZ_JS_START\n'+core+'\n'+ui+'\n// SITUATION_QUIZ_JS_END',"render();if(!storageOK)");
 function update(name,change){const re=new RegExp('^function '+name+'\\([^\\n]*','m'),old=html.match(re)?.[0];if(!old)throw Error('Missing '+name);html=html.replace(re,()=>change(old))}
-update('photoHomeView',s=>s.replace(/\$\{quizHomeCard\(\)\}/g,'').replace('<button class="photo-review"','${quizHomeCard()}<button class="photo-review"'));
+update('photoHomeView',s=>{
+ const clean=s.replace(/\$\{quizHomeCard\(\)\}/g,'');
+ if(clean.includes('${speedReadingHomeCard()}'))return clean.replace('${speedReadingHomeCard()}','${quizHomeCard()}${speedReadingHomeCard()}');
+ if(clean.includes('<div class="section row" id="explore">'))return clean.replace('<div class="section row" id="explore">','${quizHomeCard()}<div class="section row" id="explore">');
+ if(clean.includes('<button class="photo-review"'))return clean.replace('<button class="photo-review"','${quizHomeCard()}<button class="photo-review"');
+ throw Error('Missing Situation Quiz home-card anchor.');
+});
 if(!html.includes('situationQuiz:situationQuizView'))html=html.replace('const fns={welcome:', 'const fns={situationQuiz:situationQuizView,welcome:');
 if(!html.includes("if(screen==='situationQuiz')$('#view').className="))html=html.replace("if(screen==='sessionSetup')$('#view').className='view session-config';",()=>"if(screen==='sessionSetup')$('#view').className='view session-config';\n if(screen==='situationQuiz')$('#view').className='view situation-quiz';");
 if(!html.includes("case 'situationQuiz':"))html=html.replace("case 'unlock':",()=>"case 'situationQuiz':openSituationQuiz();break;\ncase 'unlock':");

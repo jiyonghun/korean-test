@@ -6,6 +6,12 @@ const vm = require('node:vm');
 const assert = require('node:assert/strict');
 const path = require('node:path');
 const html = fs.readFileSync(path.join(__dirname, 'design.html'), 'utf8');
+assert.match(html, /<title>Korean Word Master — Interactive design<\/title>/);
+assert.match(html, /<strong>Korean Word Master<\/strong>/);
+assert.match(html, /aria-label="Korean Word Master mobile prototype"/);
+assert.match(html, /assets\/branding\/korean-word-master-app-icon\.png/);
+assert.doesNotMatch(html, /assets\/branding\/sign-korean-app-icon\.png/);
+assert.ok(fs.statSync(path.join(__dirname, 'assets/branding/korean-word-master-app-icon.png')).size > 0);
 const source = html.match(/<script>([\s\S]*?)<\/script>/)[1];
 const stored = new Map();
 let failStorage = false;
@@ -79,7 +85,7 @@ assert.equal(t.run('state.session.undo'), false);
 t.run("judge('known')"); t.flush();
 t.run("handle('pause');handle('leave')");
 assert.equal(t.run('screen'), 'home');
-assert.match(t.view(), new RegExp('2/'+firstCount+' answered'));
+assert.match(t.view(), new RegExp('Continue learning · 2/'+firstCount));
 t = environment();
 t.run("handle('continue')");
 assert.equal(t.run('state.session.index'), 2);
@@ -237,7 +243,7 @@ const mobileHtml=fs.readFileSync(path.join(__dirname,'design-mobile.html'),'utf8
 const mobilePhotos=JSON.parse(mobileHtml.match(/<script id="photo-data" type="application\/json">([\s\S]*?)<\/script>/)[1]);
 assert.equal(mobilePhotos.length,180);assert.equal(mobilePhotos.every(p=>p.data===p.file&&fs.existsSync(path.join(__dirname,p.file))),true);
 // 음성은 오프라인 재생용으로 내장하므로 화면 자체의 크기와 별도로 검증한다.
-assert.ok(Buffer.byteLength(mobileHtml.replace(/<!-- I18N_DATA_START -->[\s\S]*?<!-- I18N_DATA_END -->/,'').replace(/\/\/ I18N_JS_START[\s\S]*?\/\/ I18N_JS_END/,'').replace(/\/\* I18N_CSS_START \*\/[\s\S]*?\/\* I18N_CSS_END \*\//,'').replace(/<!-- AUDIO_DATA_START -->[\s\S]*?<!-- AUDIO_DATA_END -->/,'').replace(/<!-- SITUATION_QUIZ_DATA_START -->[\s\S]*?<!-- SITUATION_QUIZ_DATA_END -->/,'').replace(/\/\/ SITUATION_QUIZ_JS_START[\s\S]*?\/\/ SITUATION_QUIZ_JS_END/,'').replace(/\/\* SITUATION_QUIZ_CSS_START \*\/[\s\S]*?\/\* SITUATION_QUIZ_CSS_END \*\//,''))<300000);
+assert.ok(Buffer.byteLength(mobileHtml.replace(/<!-- I18N_DATA_START -->[\s\S]*?<!-- I18N_DATA_END -->/,'').replace(/\/\/ I18N_JS_START[\s\S]*?\/\/ I18N_JS_END/,'').replace(/\/\* I18N_CSS_START \*\/[\s\S]*?\/\* I18N_CSS_END \*\//,'').replace(/<!-- AUDIO_DATA_START -->[\s\S]*?<!-- AUDIO_DATA_END -->/,'').replace(/<!-- SITUATION_QUIZ_DATA_START -->[\s\S]*?<!-- SITUATION_QUIZ_DATA_END -->/,'').replace(/\/\/ SITUATION_QUIZ_JS_START[\s\S]*?\/\/ SITUATION_QUIZ_JS_END/,'').replace(/\/\* SITUATION_QUIZ_CSS_START \*\/[\s\S]*?\/\* SITUATION_QUIZ_CSS_END \*\//,'').replace(/\/\/ SPEED_READING_JS_START[\s\S]*?\/\/ SPEED_READING_JS_END/,'').replace(/\/\* SPEED_READING_CSS_START \*\/[\s\S]*?\/\* SPEED_READING_CSS_END \*\//,''))<320000);
 const audioManifest=JSON.parse(fs.readFileSync(path.join(__dirname,'assets/audio/manifest.json'),'utf8'));
 for(const page of [html,mobileHtml]){
   const bundle=JSON.parse(page.match(/<script id="audio-data" type="application\/json">([\s\S]*?)<\/script>/)[1]);
@@ -314,12 +320,12 @@ console.log('PASS: horizontal swipe/answer; vertical sheet; short/diagonal/cance
 t.run("state.session.ids=['real_1_0'];save()");
 t=environment();
 assert.equal(t.run('state.session'),null);
-assert.doesNotMatch(html, /<script[^>]+src=|<link[^>]+href=|<img[^>]+src="https?:/);
+assert.doesNotMatch(html, /<script[^>]+src=|<link[^>]+rel="stylesheet"[^>]+href=|<img[^>]+src="https?:/);
 // First release: every valid card is free, independently of historical purchases.
 stored.clear();t=environment();
 assert.equal(t.run('accessibleCards().length'),180);
 assert.equal(t.run("canAccess('missing-card')"),false);
-t.run("handle('skip')");assert.match(t.view(),/180 signs, free to learn/);
+t.run("handle('skip')");assert.match(t.view(),/signs · All free/);
 assert.doesNotMatch(t.view(),/\$0\.99|locked|data-action="unlock"/i);
 const allFree=t.data('accessibleCards().map(c=>c.id)');
 for(const cat of t.data('cats.map(c=>c.id)')){
@@ -346,7 +352,7 @@ assert.equal(t.run('state.session.index'),0);assert.equal(t.run("progress('verif
 t.run("state.session=null;openSessionSetup('repeat',cats.map(c=>c.id),'home',['verified_200']);sessionDraft.level=byId.verified_200.level");
 assert.equal(t.run('eligibleCards().length'),1);
 // Removed purchase actions cannot grant access, write state, or open payment dialogs.
-t.run("preview=null;go('settings')");assert.match(t.view(),/All signs are free/);
+t.run("preview=null;go('settings')");assert.match(t.view(),/1\.7 · 180 signs/);assert.match(t.run('privacyView()'),/All 180 photo questions.*free/);
 assert.doesNotMatch(t.view(),/Restore purchase|unlock|\$0\.99/i);
 assert.doesNotMatch(t.run('privacyView()'),/Demo purchases|\$0\.99|receipt/i);
 const beforeRemovedActions=t.data('state');

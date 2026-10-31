@@ -47,6 +47,8 @@ object AppModule {
 
     @Provides fun random(): RandomSource = SystemRandomSource()
 
+    @Provides fun monotonicClock(): MonotonicClock = SystemMonotonicClock()
+
     @Provides
     @Singleton
     fun locale(catalog: ContentCatalog): LocaleController =

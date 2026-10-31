@@ -55,7 +55,7 @@ class MainActivity : AppCompatActivity() {
                         arrayOf("application/json", "text/plain", "application/octet-stream")
                     )
                 },
-                { save.launch("sign-korean-progress.json") },
+                { save.launch(exportFileName(java.time.LocalDate.now())) },
             )
         }
     }

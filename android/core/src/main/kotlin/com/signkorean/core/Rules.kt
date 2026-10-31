@@ -30,6 +30,7 @@ object Rules {
                 )
         return state.copy(
             progress = state.progress + (cardId to next),
+            learningEvents = state.learningEvents + LearningEvent(today.toString(), "card", cardId, if (j == Judgment.KNOWN) "known" else "practice"),
             learning =
                 s.copy(
                     index = s.index + 1,
@@ -53,6 +54,10 @@ object Rules {
             progress =
                 if (a.before == null) state.progress - a.id
                 else state.progress + (a.id to a.before),
+            learningEvents = state.learningEvents.toMutableList().apply {
+                val index = indexOfLast { it.kind == "card" && it.itemId == a.id }
+                if (index >= 0) removeAt(index)
+            },
             learning = s.copy(index = s.index - 1, actions = s.actions.dropLast(1), undo = false),
         )
     }
@@ -70,6 +75,7 @@ object Rules {
             legacyLastResult = null,
             lastResult = null,
             legacyHints = emptyList(),
+            learningEvents = state.learningEvents.filter { it.kind == "quiz" },
         )
 
     fun due(p: Progress, today: LocalDate) =
@@ -107,7 +113,9 @@ object Rules {
             }
         val selected =
             cards.filter {
-                it.id in allowed && it.level == options.level && it.category in options.categories
+                it.id in allowed &&
+                    (mode == "review" || it.level == options.level) &&
+                    it.category in options.categories
             }
         return if (mode == "repeat") {
             val rank =
@@ -131,10 +139,14 @@ object Rules {
     fun startLearning(state: AppState, ids: List<String>, options: SessionOptions, source: String) =
         state
             .copy(
-                settings = state.settings.copy(recent = options),
+                settings =
+                    if (source in listOf("review", "record_review")) state.settings
+                    else state.settings.copy(recent = options),
                 learning =
                     LearningSession(
-                        ids = ids.distinct().take(options.count),
+                        ids =
+                            if (source in listOf("review", "record_review")) ids.distinct()
+                            else ids.distinct().take(options.count),
                         source = source,
                         options = options,
                     ),
@@ -181,4 +193,63 @@ object Rules {
 
     fun correctCount(s: QuizSession, questions: List<Question>) =
         s.answers.count { (id, a) -> questions.single { it.id == id }.correct == a }
+
+    fun createSpeedReading(
+        cards: List<Card>,
+        settings: SpeedReadingSettings,
+        random: RandomSource,
+    ): SpeedReadingSession {
+        require(settings.count in listOf(5, 10))
+        require(settings.exposureMs in listOf(1000, 3000, 5000))
+        val uniqueWords = cards.distinctBy { it.korean }
+        require(uniqueWords.size >= maxOf(settings.count, 4))
+        val targets = shuffled(uniqueWords, random).take(settings.count)
+        val choices =
+            targets.associate { target ->
+                val distractors =
+                    shuffled(uniqueWords.filter { it.korean != target.korean }, random).take(3)
+                target.id to shuffled(listOf(target.id) + distractors.map { it.id }, random)
+            }
+        return SpeedReadingSession(
+            cardIds = targets.map { it.id },
+            choiceOrders = choices,
+            exposureMs = settings.exposureMs,
+        )
+    }
+
+    fun answerSpeedReading(
+        session: SpeedReadingSession,
+        cardId: String,
+        selectedCardId: String,
+        responseMs: Long,
+    ): SpeedReadingSession {
+        require(!session.complete && session.cardIds[session.index] == cardId)
+        require(cardId !in session.answers)
+        require(responseMs >= 0)
+        require(selectedCardId in session.choiceOrders.getValue(cardId))
+        return session.copy(
+            answers =
+                session.answers +
+                    (cardId to SpeedReadingAnswer(selectedCardId, responseMs)),
+        )
+    }
+
+    fun advanceSpeedReading(session: SpeedReadingSession): SpeedReadingSession {
+        require(!session.complete)
+        require(session.cardIds[session.index] in session.answers)
+        return session.copy(index = session.index + 1)
+    }
+
+    fun speedReadingResult(session: SpeedReadingSession): SpeedReadingResult {
+        require(session.complete && session.answers.keys == session.cardIds.toSet())
+        val correct = session.cardIds.count { id -> session.answers.getValue(id).selectedCardId == id }
+        val average = session.answers.values.map { it.responseMs }.average().toLong()
+        return SpeedReadingResult(
+            total = session.cardIds.size,
+            correct = correct,
+            averageResponseMs = average,
+            wrongCardIds =
+                session.cardIds.filter { id -> session.answers.getValue(id).selectedCardId != id },
+        )
+    }
 }

@@ -24,7 +24,7 @@ class PresentationContractTest {
 
     private val catalog =
         object : ContentCatalog {
-            override val languages = mapOf("en" to "English", "ja" to "日本語", "ko" to "한국어")
+            override val languages = mapOf("en" to "English", "ja" to "日本語")
             override val cards = emptyList<Card>()
             override val questions = emptyList<Question>()
 
@@ -66,6 +66,12 @@ class PresentationContractTest {
         object : RandomSource {
             override fun nextInt(bound: Int) = 0
         }
+    private val monotonic =
+        object : MonotonicClock {
+            var value = 1000L
+
+            override fun now() = value
+        }
     private val player =
         object : PronunciationPlayer {
             override fun play(asset: String, onFinished: () -> Unit, onError: () -> Unit) {}
@@ -94,6 +100,30 @@ class PresentationContractTest {
 
             override suspend fun export(state: AppState, locale: String) = byteArrayOf()
         }
+
+    @Test
+    fun reviewSetupMatchesVisibleListAndRecordReviewKeepsOneCard() {
+        val cards = listOf(
+            Card("a", "transport", "역", "", "low", "a.jpg", "", listOf(0f, 0f, 1f, 1f), 100, 100),
+            Card("b", "food", "식당", "", "medium", "b.jpg", "", listOf(0f, 0f, 1f, 1f), 100, 100),
+        )
+        val content = object : ContentCatalog by catalog { override val cards = cards }
+        val state = AppState(
+            settings = Settings(onboard = true, recent = SessionOptions("high", 10, listOf("food"))),
+            progress = cards.associate { it.id to Progress(status = "practice") },
+        )
+        val vm = SignViewModel(content, Store(state), clock, random, monotonic, player, locale, SavedStateHandle(), codec)
+        vm.setup("review", "all")
+        assertEquals(vm.allDueCards(), vm.candidates())
+        vm.setup("review", "food")
+        assertEquals(listOf("b"), vm.candidates().map { it.id })
+        vm.reviewFromRecords("a")
+        assertEquals(listOf("a"), vm.candidates().map { it.id })
+        vm.launchLearning()
+        assertEquals(listOf("a"), vm.state.value.learning!!.ids)
+        assertEquals("record_review", vm.state.value.learning!!.source)
+        assertEquals(state.settings, vm.state.value.settings)
+    }
 
     @Test
     fun failedStorageReadShowsRetryAndNeverCreatesReplacementState() =
@@ -125,6 +155,7 @@ class PresentationContractTest {
                     store,
                     clock,
                     random,
+                    monotonic,
                     player,
                     locale,
                     SavedStateHandle(),
@@ -155,6 +186,7 @@ class PresentationContractTest {
                 ),
                 clock,
                 random,
+                monotonic,
                 player,
                 locale,
                 handle,
@@ -168,7 +200,7 @@ class PresentationContractTest {
     fun synchronousLocaleAcknowledgementCannotRollStateRevisionBack() {
         val store = Store()
         val vm =
-            SignViewModel(catalog, store, clock, random, player, locale, SavedStateHandle(), codec)
+            SignViewModel(catalog, store, clock, random, monotonic, player, locale, SavedStateHandle(), codec)
         vm.changeLanguage("ja")
         assertEquals("ja", locale.current())
         runTest {
@@ -176,6 +208,27 @@ class PresentationContractTest {
             assertNull(vm.state.value.pendingLocale)
         }
     }
+
+    @Test
+    fun unsupportedSavedKoreanLocaleFallsBackToEnglish() =
+        runTest(dispatcher) {
+            locale.value = "ja"
+            val store = Store(AppState(settings = Settings(onboard = true), pendingLocale = "ko"))
+            SignViewModel(
+                catalog,
+                store,
+                clock,
+                random,
+                monotonic,
+                player,
+                locale,
+                SavedStateHandle(),
+                codec,
+            )
+            advanceUntilIdle()
+            assertEquals("en", locale.current())
+            assertNull(store.read().pendingLocale)
+        }
 
     @Test
     fun localeAcknowledgementKeepsWritesBlockedUntilItsCommit() =
@@ -205,6 +258,7 @@ class PresentationContractTest {
                     store,
                     clock,
                     random,
+                    monotonic,
                     player,
                     locale,
                     SavedStateHandle(),
@@ -217,4 +271,55 @@ class PresentationContractTest {
             assertFalse(vm.ui.value.busy)
             assertNull(vm.state.value.pendingLocale)
         }
+
+    @Test
+    fun speedReadingStartsManuallyThenNextSignOpensImmediately() {
+        val cards =
+            (1..12).map { index ->
+                Card(
+                    "card_$index",
+                    "public",
+                    "단어$index",
+                    "",
+                    "low",
+                    "photo-$index.jpg",
+                    "AI",
+                    listOf(0f, 0f, 1f, 1f),
+                    100,
+                    100,
+                )
+            }
+        val content = object : ContentCatalog by catalog { override val cards = cards }
+        val vm =
+            SignViewModel(
+                content,
+                Store(),
+                clock,
+                random,
+                monotonic,
+                player,
+                locale,
+                SavedStateHandle(),
+                codec,
+            )
+
+        vm.createSpeedReading()
+        assertEquals("speed", vm.ui.value.screen)
+        assertEquals("ready", vm.ui.value.speedPhase)
+
+        vm.showSpeedSign()
+        assertEquals("exposure", vm.ui.value.speedPhase)
+        vm.finishSpeedExposure()
+        assertEquals("question", vm.ui.value.speedPhase)
+
+        monotonic.value = 1450
+        val first = vm.state.value.speedReading!!.cardIds.first()
+        vm.answerSpeedReading(first)
+        assertEquals("feedback", vm.ui.value.speedPhase)
+        assertEquals(450, vm.state.value.speedReading!!.answers.getValue(first).responseMs)
+
+        vm.nextSpeedReading()
+        assertEquals(1, vm.state.value.speedReading!!.index)
+        assertEquals("exposure", vm.ui.value.speedPhase)
+    }
 }

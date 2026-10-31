@@ -1,11 +1,11 @@
 const UI_LANGUAGE_KEY='sign-korean-ui-language-v1';
 const uiCatalog=JSON.parse($('#i18n-data').textContent);
 let uiLanguage='en';
-try{const saved=localStorage.getItem(UI_LANGUAGE_KEY);if(saved==='ko'||saved==='en')uiLanguage=saved}catch(e){}
-function uiText(text){return translateUiText(text,uiLanguage,uiCatalog)}
+try{const saved=localStorage.getItem(UI_LANGUAGE_KEY);if(saved==='ja'||saved==='en')uiLanguage=saved}catch(e){}
+function uiText(text){return translateUiText(text,uiLanguage,uiCatalog[uiLanguage]||{})}
 function localizeUI(markup){
  if(photoSources.every(p=>p.contentOrigin==='ai-generated'))markup=generatedSceneDisclosure(markup);
- return localizeMarkup(markup,uiLanguage,uiCatalog);
+ return localizeMarkup(markup,uiLanguage,uiCatalog[uiLanguage]||{});
 }
 function generatedSceneDisclosure(markup){
  const pairs=[
@@ -28,10 +28,10 @@ function generatedSceneDisclosure(markup){
  // Asset URLs and embedded image bytes are never rewritten as interface text.
  return markup.replace(/<[^>]*>|[^<]+/g,part=>part.startsWith('<')?part.replace(/\b(aria-label|title|alt)="([^"]*)"/g,(_,key,value)=>`${key}="${replaceText(value)}"`):replaceText(part));
 }
-function languageToggle(){return `<button class="language-toggle" data-action="language" aria-label="${uiLanguage==='en'?'한국어로 보기':'View in English'}"><span lang="ko" ${uiLanguage==='ko'?'class="chosen"':''}>한국어</span><span aria-hidden="true">/</span><span lang="en" ${uiLanguage==='en'?'class="chosen"':''}>EN</span></button>`}
+function languageToggle(){return `<button class="language-toggle" data-action="language" aria-label="${uiLanguage==='en'?'日本語で見る':'View in English'}"><span lang="en" ${uiLanguage==='en'?'class="chosen"':''}>EN</span><span aria-hidden="true">/</span><span lang="ja" ${uiLanguage==='ja'?'class="chosen"':''}>日本語</span></button>`}
 function setDocumentLanguage(){if(document.documentElement)document.documentElement.setAttribute('lang',uiLanguage)}
 function toggleInterfaceLanguage(){
- const next=uiLanguage==='en'?'ko':'en';
+ const next=uiLanguage==='en'?'ja':'en';
  try{localStorage.setItem(UI_LANGUAGE_KEY,next)}catch(e){toast('Could not save language. Check browser storage and try again.',true);return}
  const scroll=$('#view').scrollTop;
  stopAudio();stopQuizAudio();uiLanguage=next;setDocumentLanguage();

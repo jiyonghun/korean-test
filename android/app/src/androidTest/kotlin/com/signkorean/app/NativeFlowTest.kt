@@ -59,10 +59,10 @@ class NativeFlowTest {
             image.compress(Bitmap.CompressFormat.PNG, 100, it)
         }
         compose
-            .onNodeWithText("Start a session", useUnmergedTree = true)
+            .onNodeWithText("Start learning", useUnmergedTree = true)
             .performScrollTo()
             .performClick()
-        compose.onNodeWithText("Start · 10").performScrollTo().performClick()
+        compose.onNodeWithText("Start 10 signs").performScrollTo().performClick()
         waitText("What does this sign mean?")
         compose.onNodeWithText("What does this sign mean?").assertExists()
         compose.onNodeWithText("1 / 10").assertExists()
@@ -70,17 +70,17 @@ class NativeFlowTest {
         compose.onRoot().performKeyInput {
             pressKey(androidx.compose.ui.input.key.Key.DirectionLeft)
         }
-        compose.onNodeWithText("Let’s learn this sign").assertExists()
+        compose.onNodeWithText("Check the meaning").assertExists()
         compose.onNodeWithText("Close").performClick()
         compose.onNodeWithTag("study-photo").performScrollTo().performTouchInput { swipeLeft() }
-        compose.onNodeWithText("Let’s learn this sign").assertExists()
+        compose.onNodeWithText("Check the meaning").assertExists()
         compose.onNodeWithText("Close").performClick()
         compose.onNodeWithText("1 / 10").assertExists()
-        compose.onNodeWithText("×\nI don’t know").performScrollTo().performClick()
+        compose.onNodeWithText("Don’t know").performScrollTo().performClick()
         compose.onNodeWithText("Next").performScrollTo().performClick()
         waitText("2 / 10")
         compose.onNodeWithText("2 / 10").assertExists()
-        compose.onNodeWithText("↶\nUndo last answer").performScrollTo().performClick()
+        compose.onNodeWithText("Undo").performScrollTo().performClick()
         waitText("1 / 10")
         compose.onNodeWithText("1 / 10").assertExists()
         compose.activityRule.scenario.recreate()

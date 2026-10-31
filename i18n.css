@@ -10,3 +10,4 @@ html[lang="ko"] .photo-home-title h1{font-size:clamp(28px,7vw,38px);word-break:k
 html[lang="ko"] .sq-question{word-break:keep-all;line-height:1.45}
 html[lang="ko"] .sub,html[lang="ko"] p{word-break:keep-all;overflow-wrap:anywhere}
 @media(max-width:350px){.immersive-top .study-brand small{display:none}.immersive-top .study-brand strong{font-size:13px}.header-tools{gap:4px}.language-toggle{padding:7px;font-size:11px}}
+

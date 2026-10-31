@@ -19,6 +19,10 @@ class SystemRandomSource : RandomSource {
     override fun nextInt(bound: Int) = kotlin.random.Random.nextInt(bound)
 }
 
+class SystemMonotonicClock : MonotonicClock {
+    override fun now() = android.os.SystemClock.elapsedRealtime()
+}
+
 class AndroidLocaleController(private val supported: Set<String>) : LocaleController {
     override fun current(): String {
         val explicit = AppCompatDelegate.getApplicationLocales().get(0)

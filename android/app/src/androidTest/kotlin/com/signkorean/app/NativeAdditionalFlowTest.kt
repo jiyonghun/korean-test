@@ -122,7 +122,7 @@ class NativeAdditionalFlowTest {
                 }
             }
         }
-        listOf("×\nI don’t know", "↶\nUndo last answer", "✓\nI know this").forEach { label ->
+        listOf("×\nI don’t know", "↶\nUndo last answer", "I know").forEach { label ->
             val node = compose.onNodeWithText(label).performScrollTo().assertIsDisplayed()
             val b = node.getUnclippedBoundsInRoot()
             assertTrue(
@@ -130,7 +130,7 @@ class NativeAdditionalFlowTest {
                 b.right > b.left && b.left >= 0.dp && b.right <= 280.dp,
             )
         }
-        compose.onNodeWithText("✓\nI know this").performClick()
+        compose.onNodeWithText("I know").performClick()
         compose.waitUntil(20000) { vm.state.value.learning?.complete == true && !vm.ui.value.busy }
         assertEquals(1, vm.state.value.progress.values.sumOf { it.known })
     }
@@ -172,7 +172,7 @@ class NativeAdditionalFlowTest {
             AppState(settings = Settings(onboard = true), learning = learning, progress = progress),
             "quizSetup",
         )
-        compose.onNodeWithText("Start").performScrollTo().performClick()
+        compose.onNodeWithText("Start quiz").performScrollTo().performClick()
         compose.waitUntil(20000) { vm.state.value.quiz != null && !vm.ui.value.busy }
         val firstQuestion = vm.state.value.quiz!!.questionIds.first()
         for (i in 0..4) {
@@ -228,15 +228,15 @@ class NativeAdditionalFlowTest {
             ),
             "home",
         )
-        compose.onNodeWithText("Start a session").performScrollTo().performClick()
+        compose.onNodeWithText("Start learning").performScrollTo().performClick()
         compose.onNodeWithText("Clear all").performScrollTo().performClick()
-        compose.onNodeWithText("Start · 0").performScrollTo().assertIsNotEnabled()
+        compose.onNodeWithText("Start 0 signs").performScrollTo().assertIsNotEnabled()
         compose.runOnIdle { vm.navigate("settings") }
-        compose.onNodeWithText("Reset learning progress").performScrollTo().performClick()
+        compose.onNodeWithText("Reset sign learning").performScrollTo().performClick()
         compose.onNodeWithText("Cancel").performClick()
         assertTrue(vm.state.value.progress.isNotEmpty())
-        compose.onNodeWithText("Reset learning progress").performScrollTo().performClick()
-        compose.onNodeWithText("Confirm").performClick()
+        compose.onNodeWithText("Reset sign learning").performScrollTo().performClick()
+        compose.onNodeWithText("Reset").performClick()
         compose.waitUntil(20000) { vm.state.value.progress.isEmpty() && !vm.ui.value.busy }
         assertEquals(quiz, vm.state.value.quiz)
         assertTrue(vm.state.value.settings.roman)
@@ -296,5 +296,14 @@ class NativeAdditionalFlowTest {
         compose.activityRule.scenario.recreate()
         waitText("この看板は、どんな意味でしょう？")
         compose.onNodeWithText("1 / 1").assertExists()
+    }
+
+    @Test
+    fun languagePickerOffersOnlyEnglishAndJapanese() {
+        compose.onNodeWithContentDescription("App language").performClick()
+        waitText("Language")
+        compose.onNodeWithText("English").assertExists()
+        compose.onNodeWithText("日本語").assertExists()
+        compose.onNodeWithText("한국어").assertDoesNotExist()
     }
 }

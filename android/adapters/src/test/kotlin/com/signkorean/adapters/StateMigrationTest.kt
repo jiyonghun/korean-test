@@ -22,9 +22,11 @@ class StateMigrationTest {
                     mapOf("recovery" to JsonPrimitive(oldBackup.toString()))
             )
         val upgraded = StateJsonCodec.decode(old.toString())
-        assertEquals(2, upgraded.schemaVersion)
+        assertEquals(4, upgraded.schemaVersion)
         assertEquals(8, upgraded.revision)
-        assertEquals(2, upgraded.recovery!!.state.schemaVersion)
+        assertEquals(4, upgraded.recovery!!.state.schemaVersion)
+        assertEquals(SpeedReadingSettings(), upgraded.speedReadingSettings)
+        assertNull(upgraded.speedReading)
         assertEquals(2, upgraded.recovery!!.state.progress.getValue("a").practice)
     }
 

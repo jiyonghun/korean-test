@@ -194,7 +194,7 @@ object WebProgressCodec {
     }
 
     fun validate(s: AppState, catalog: ContentCatalog) {
-        require(s.schemaVersion == 2 && s.revision >= 0)
+        require(s.schemaVersion == 4 && s.revision >= 0)
         val cards = catalog.cards.associateBy { it.id }
         val questions = catalog.questions.associateBy { it.id }
         require(s.quizCount in listOf(5, 10))
@@ -226,7 +226,8 @@ object WebProgressCodec {
         listOfNotNull(s.learning, s.lastResult).forEach { l ->
             require(
                 l.ids.isNotEmpty() &&
-                    l.ids.size <= 30 &&
+                    l.ids.size <=
+                        (if (l.source in listOf("review", "record_review")) cards.size else 30) &&
                     l.ids.distinct() == l.ids &&
                     l.ids.all { it in cards } &&
                     l.index in 0..l.ids.size &&
@@ -257,6 +258,35 @@ object WebProgressCodec {
                 require(q.choiceOrders[id]?.toSet() == choices && q.choiceOrders[id]?.size == 4)
                 require((i >= q.index || id in q.answers) && (i <= q.index || id !in q.answers))
                 q.answers[id]?.let { require(it in choices) }
+            }
+        }
+        require(
+            s.speedReadingSettings.count in listOf(5, 10) &&
+                s.speedReadingSettings.exposureMs in listOf(1000, 3000, 5000)
+        )
+        s.speedReading?.let { speed ->
+            require(
+                speed.cardIds.size in listOf(5, 10) &&
+                    speed.cardIds.distinct() == speed.cardIds &&
+                    speed.cardIds.all { it in cards } &&
+                    speed.index in 0..speed.cardIds.size &&
+                    speed.exposureMs in listOf(1000, 3000, 5000) &&
+                    speed.choiceOrders.keys == speed.cardIds.toSet() &&
+                    speed.answers.keys.all { it in speed.cardIds }
+            )
+            speed.cardIds.forEachIndexed { index, id ->
+                val choices = speed.choiceOrders.getValue(id)
+                require(
+                    choices.size == 4 &&
+                        choices.distinct() == choices &&
+                        id in choices &&
+                        choices.all { it in cards } &&
+                        choices.map { cards.getValue(it).korean }.distinct().size == 4
+                )
+                require((index >= speed.index || id in speed.answers) && (index <= speed.index || id !in speed.answers))
+                speed.answers[id]?.let { answer ->
+                    require(answer.selectedCardId in choices && answer.responseMs >= 0)
+                }
             }
         }
         require(s.pendingLocale == null || s.pendingLocale in catalog.languages.keys)

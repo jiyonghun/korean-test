@@ -16,7 +16,7 @@ internal object StateJsonCodec {
         require(depth <= 2)
         val raw = element.jsonObject
         val version = raw["schemaVersion"]?.jsonPrimitive?.int ?: 1
-        require(version in 1..2) { "Unsupported saved state schema" }
+        require(version in 1..4) { "Unsupported saved state schema" }
         val recovery = raw["recovery"]
         val fixed =
             when {
@@ -29,6 +29,6 @@ internal object StateJsonCodec {
                     buildJsonObject { put("state", migrate(recovery.getValue("state"), depth + 1)) }
                 else -> error("Unsupported recovery snapshot")
             }
-        return JsonObject(raw + mapOf("schemaVersion" to JsonPrimitive(2), "recovery" to fixed))
+        return JsonObject(raw + mapOf("schemaVersion" to JsonPrimitive(4), "recovery" to fixed))
     }
 }

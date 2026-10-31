@@ -61,14 +61,56 @@ data class QuizSession(
 }
 
 @Serializable
+data class SpeedReadingSettings(
+    val count: Int = 5,
+    val exposureMs: Int = 3000,
+)
+
+@Serializable
+data class SpeedReadingAnswer(
+    val selectedCardId: String,
+    val responseMs: Long,
+)
+
+@Serializable
+data class SpeedReadingSession(
+    val cardIds: List<String>,
+    val choiceOrders: Map<String, List<String>>,
+    val index: Int = 0,
+    val answers: Map<String, SpeedReadingAnswer> = emptyMap(),
+    val exposureMs: Int = 3000,
+) {
+    val complete
+        get() = index == cardIds.size
+}
+
+data class SpeedReadingResult(
+    val total: Int,
+    val correct: Int,
+    val averageResponseMs: Long,
+    val wrongCardIds: List<String>,
+)
+
+@Serializable
+data class LearningEvent(
+    val date: String,
+    val kind: String,
+    val itemId: String,
+    val result: String,
+    val selected: String? = null,
+)
+
+@Serializable
 data class AppState(
-    val schemaVersion: Int = 2,
+    val schemaVersion: Int = 4,
     val revision: Long = 0,
     val quizCount: Int = 5,
     val settings: Settings = Settings(),
     val progress: Map<String, Progress> = emptyMap(),
     val learning: LearningSession? = null,
     val quiz: QuizSession? = null,
+    val speedReadingSettings: SpeedReadingSettings = SpeedReadingSettings(),
+    val speedReading: SpeedReadingSession? = null,
     val receipts: List<String> = emptyList(),
     val importDigests: List<String> = emptyList(),
     val recovery: RecoverySnapshot? = null,
@@ -77,6 +119,7 @@ data class AppState(
     val legacyLastResult: String? = null,
     val lastResult: LearningSession? = null,
     val legacyHints: List<String> = emptyList(),
+    val learningEvents: List<LearningEvent> = emptyList(),
 )
 
 enum class Judgment {
@@ -151,6 +194,10 @@ interface DateProvider {
 
 interface RandomSource {
     fun nextInt(bound: Int): Int
+}
+
+interface MonotonicClock {
+    fun now(): Long
 }
 
 interface PronunciationPlayer {

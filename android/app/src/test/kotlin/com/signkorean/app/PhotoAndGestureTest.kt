@@ -5,13 +5,15 @@ import org.junit.Test
 
 class PhotoAndGestureTest {
     @Test
-    fun swipeBoundariesAndCancelledInputDoNotSkipCards() {
-        assertFalse(acceptSwipe(92f, 0f, 1000, 372f, 1f, false))
-        assertTrue(acceptSwipe(93f, 0f, 1000, 372f, 1f, false))
-        assertTrue(acceptSwipe(-55f, 0f, 50, 372f, 1f, false))
-        assertFalse(acceptSwipe(-55f, 0f, 100, 372f, 1f, false))
-        assertFalse(acceptSwipe(100f, 100f, 100, 372f, 1f, false))
-        assertFalse(acceptSwipe(200f, 0f, 100, 372f, 1f, true))
+    fun swipeCueAppearsBeforeTheHalfwayCommitAndCancelledInputDoesNotSkipCards() {
+        assertEquals(0f, swipeCueProgress(119f, 372f))
+        assertTrue(swipeCueProgress(150f, 372f) > 0f)
+        assertEquals(1f, swipeCueProgress(-186f, 372f))
+        assertFalse(acceptSwipe(185f, 0f, 372f, false))
+        assertTrue(acceptSwipe(186f, 0f, 372f, false))
+        assertTrue(acceptSwipe(-186f, 0f, 372f, false))
+        assertFalse(acceptSwipe(200f, 200f, 372f, false))
+        assertFalse(acceptSwipe(300f, 0f, 372f, true))
     }
 
     @Test

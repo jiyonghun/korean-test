@@ -17,6 +17,7 @@ data class ScreenState(
     val category: String = "all",
     val previewId: String? = null,
     val mode: String = "learn",
+    val reviewIds: List<String>? = null,
     val options: SessionOptions = SessionOptions(),
     val busy: Boolean = false,
     val notice: String? = null,
@@ -33,6 +34,8 @@ data class ScreenState(
     val meaningCardId: String? = null,
     val panX: Float = 0f,
     val panY: Float = 0f,
+    val speedPhase: String = "ready",
+    val speedQuestionStartedAt: Long = 0,
 )
 
 @HiltViewModel
@@ -43,6 +46,7 @@ constructor(
     private val repo: StateRepository,
     private val clock: DateProvider,
     private val random: RandomSource,
+    private val monotonic: MonotonicClock,
     private val player: PronunciationPlayer,
     private val locales: LocaleController,
     private val saved: SavedStateHandle,
@@ -92,7 +96,8 @@ constructor(
     private suspend fun acknowledgeLocale(pending: String) {
         beginWrite()
         try {
-            locales.set(pending)
+            val supported = pending.takeIf { it in catalog.languages } ?: "en"
+            locales.set(supported)
             val next =
                 repo.update { s0 ->
                     if (s0.pendingLocale == pending) s0.copy(pendingLocale = null) else s0
@@ -150,10 +155,14 @@ constructor(
                                             s.learning == null -> "home"
                                         u.screen in listOf("quiz", "quizResult") &&
                                             s.quiz == null -> "quizSetup"
+                                        u.screen in listOf("speed", "speedResult") &&
+                                            s.speedReading == null -> "speedSetup"
                                         u.screen == "study" && s.learning?.complete == true ->
                                             "result"
                                         u.screen == "quiz" && s.quiz?.complete == true ->
                                             "quizResult"
+                                        u.screen == "speed" && s.speedReading?.complete == true ->
+                                            "speedResult"
                                         else -> u.screen
                                     },
                                 quizCount = s.quizCount,
@@ -184,6 +193,8 @@ constructor(
 
     fun f(key: String, vararg args: Any) = catalog.format(key, language, *args)
 
+    fun today() = clock.today()
+
     fun updateUi(change: (ScreenState) -> ScreenState) {
         val before = ui.value
         _ui.update(change)
@@ -206,8 +217,17 @@ constructor(
                 zoom = 1f,
                 panX = 0f,
                 panY = 0f,
+                speedPhase = if (screen == "speed" && speedCurrentAnswered()) "feedback" else "ready",
+                speedQuestionStartedAt = 0,
             )
         }
+    }
+
+    private fun speedCurrentAnswered(): Boolean {
+        val session = state.value.speedReading ?: return false
+        if (session.complete) return false
+        val id = session.cardIds.getOrNull(session.index) ?: return false
+        return id in session.answers
     }
 
     fun currentCard(): Card? =
@@ -267,9 +287,13 @@ constructor(
             it.copy(
                 screen = "setup",
                 mode = mode,
+                reviewIds = null,
                 options =
                     old.copy(
-                        categories = if (category == "all") old.categories else listOf(category)
+                        categories =
+                            if (category != "all") listOf(category)
+                            else if (mode == "review") CATEGORIES
+                            else old.categories
                     ),
                 returnScreen = it.screen,
                 modal = null,
@@ -280,14 +304,33 @@ constructor(
 
     fun candidates(): List<Card> =
         if (ui.value.options.categories.isEmpty()) emptyList()
-        else
-            Rules.candidates(
+        else {
+            val candidates = Rules.candidates(
                 catalog.cards,
                 state.value,
                 ui.value.options,
                 ui.value.mode,
                 clock.today(),
             )
+            ui.value.reviewIds?.let { ids -> candidates.filter { it.id in ids } } ?: candidates
+        }
+
+    fun reviewFromRecords(cardId: String) {
+        val card = catalog.cards.singleOrNull { it.id == cardId } ?: return
+        stop()
+        _ui.update {
+            it.copy(
+                screen = "setup",
+                mode = "review",
+                reviewIds = listOf(cardId),
+                category = card.category,
+                options = it.options.copy(level = card.level, categories = listOf(card.category)),
+                returnScreen = "records",
+                modal = null,
+                previewId = null,
+            )
+        }
+    }
 
     fun launchLearning(force: Boolean = false) {
         if (state.value.learning?.complete == false && !force) {
@@ -298,7 +341,8 @@ constructor(
         if (ids.isEmpty()) return
         val options = ui.value.options
         val source =
-            if (ui.value.mode == "review") "review"
+            if (ui.value.mode == "review" && ui.value.returnScreen == "records") "record_review"
+            else if (ui.value.mode == "review") "review"
             else if (ui.value.mode == "repeat") state.value.learning?.source ?: "home" else "home"
         command({ navigate("study") }) { Rules.startLearning(it, ids, options, source) }
     }
@@ -326,7 +370,7 @@ constructor(
 
     fun finishLearning() {
         val source = state.value.learning?.source ?: "home"
-        command({ navigate(if (source == "review") "review" else "home") }) {
+        command({ navigate(if (source == "review") "review" else if (source == "record_review") "records" else "home") }) {
             Rules.finishLearning(it)
         }
     }
@@ -380,13 +424,123 @@ constructor(
         val s = state.value.quiz ?: return
         val id = s.questionIds.getOrNull(s.index) ?: return
         command() {
-            it.copy(quiz = Rules.answerQuiz(requireNotNull(it.quiz), catalog.questions, id, choice))
+            val before = requireNotNull(it.quiz)
+            val next = Rules.answerQuiz(before, catalog.questions, id, choice)
+            if (id in before.answers || next === before) it
+            else {
+                val question = catalog.questions.single { q -> q.id == id }
+                it.copy(
+                    quiz = next,
+                    learningEvents = it.learningEvents + LearningEvent(
+                        clock.today().toString(), "quiz", id,
+                        if (choice == question.correct) "correct" else "wrong", choice,
+                    ),
+                )
+            }
         }
     }
 
     fun nextQuiz() {
         command({ s -> navigate(if (s.quiz!!.complete) "quizResult" else "quiz") }) {
             it.copy(quiz = Rules.advanceQuiz(requireNotNull(it.quiz)))
+        }
+    }
+
+    fun currentSpeedCard(): Card? =
+        state.value.speedReading?.let { session ->
+            catalog.cards.find { it.id == session.cardIds.getOrNull(session.index) }
+        }
+
+    fun speedChoiceCards(): List<Card> {
+        val session = state.value.speedReading ?: return emptyList()
+        val id = session.cardIds.getOrNull(session.index) ?: return emptyList()
+        return session.choiceOrders.getValue(id).mapNotNull { choiceId ->
+            catalog.cards.find { it.id == choiceId }
+        }
+    }
+
+    fun setSpeedSettings(count: Int? = null, exposureMs: Int? = null) {
+        val before = state.value.speedReadingSettings
+        val next =
+            before.copy(
+                count = count ?: before.count,
+                exposureMs = exposureMs ?: before.exposureMs,
+            )
+        require(next.count in listOf(5, 10) && next.exposureMs in listOf(1000, 3000, 5000))
+        command() { it.copy(speedReadingSettings = next) }
+    }
+
+    fun createSpeedReading(force: Boolean = false) {
+        if (state.value.speedReading?.complete == false && !force) {
+            updateUi { it.copy(modal = "speedConflict") }
+            return
+        }
+        val settings = state.value.speedReadingSettings
+        val session = Rules.createSpeedReading(catalog.cards, settings, random)
+        command({
+            _ui.update {
+                it.copy(
+                    screen = "speed",
+                    modal = null,
+                    speedPhase = "ready",
+                    speedQuestionStartedAt = 0,
+                )
+            }
+        }) { it.copy(speedReading = session) }
+    }
+
+    fun showSpeedSign() {
+        if (ui.value.busy || currentSpeedCard() == null || ui.value.speedPhase != "ready") return
+        _ui.update { it.copy(speedPhase = "exposure", speedQuestionStartedAt = 0) }
+    }
+
+    fun finishSpeedExposure() {
+        if (ui.value.screen != "speed" || ui.value.speedPhase != "exposure") return
+        _ui.update {
+            it.copy(speedPhase = "question", speedQuestionStartedAt = monotonic.now())
+        }
+    }
+
+    fun resetSpeedExposure() {
+        if (ui.value.screen == "speed" && state.value.speedReading?.complete == false) {
+            val phase = if (speedCurrentAnswered()) "feedback" else "ready"
+            _ui.update { it.copy(speedPhase = phase, speedQuestionStartedAt = 0) }
+        }
+    }
+
+    fun answerSpeedReading(selectedCardId: String) {
+        val session = state.value.speedReading ?: return
+        val id = session.cardIds.getOrNull(session.index) ?: return
+        if (ui.value.speedPhase != "question" || ui.value.speedQuestionStartedAt <= 0) return
+        val responseMs = (monotonic.now() - ui.value.speedQuestionStartedAt).coerceAtLeast(0)
+        command({ _ui.update { it.copy(speedPhase = "feedback") } }) {
+            it.copy(
+                speedReading =
+                    Rules.answerSpeedReading(
+                        requireNotNull(it.speedReading),
+                        id,
+                        selectedCardId,
+                        responseMs,
+                    )
+            )
+        }
+    }
+
+    fun nextSpeedReading() {
+        if (ui.value.speedPhase != "feedback") return
+        command({ next ->
+            if (next.speedReading!!.complete) navigate("speedResult")
+            else
+                _ui.update {
+                    it.copy(
+                        screen = "speed",
+                        modal = null,
+                        speedPhase = "exposure",
+                        speedQuestionStartedAt = 0,
+                    )
+                }
+        }) {
+            it.copy(speedReading = Rules.advanceSpeedReading(requireNotNull(it.speedReading)))
         }
     }
 
@@ -409,6 +563,7 @@ constructor(
     }
 
     fun changeLanguage(language: String) {
+        if (language !in catalog.languages) return
         stop()
         command() { it.copy(pendingLocale = language) }
     }

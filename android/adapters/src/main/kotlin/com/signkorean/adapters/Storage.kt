@@ -32,7 +32,7 @@ class RoomStateRepository(private val db: LearningDatabase, private val catalog:
     private fun decode(row: SnapshotEntity?): AppState {
         if (row == null) return AppState()
         val state = StateJsonCodec.decode(row.payload)
-        check(state.schemaVersion == 2 && state.revision == row.revision) {
+        check(state.schemaVersion == 4 && state.revision == row.revision) {
             "Unsupported or inconsistent saved state"
         }
         WebProgressCodec.validate(state, catalog)
