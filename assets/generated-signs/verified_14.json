@@ -1,0 +1,34 @@
+{
+  "id": "verified_14",
+  "file": "assets/photos/photo-14.jpg",
+  "sha256": "b45a8e3cb6d9225dd7f2e829e9ef68917455f643fc4e84dadc80416537bdc39c",
+  "width": 1120,
+  "height": 1400,
+  "ocr": [
+    {
+      "box": [
+        0.3027166240459921,
+        0.16612819218955,
+        0.278446306501116,
+        0.15147541591099334
+      ],
+      "confidence": 0.5,
+      "text": "건축"
+    }
+  ],
+  "targetMatches": [
+    {
+      "box": [
+        0.3027166240459921,
+        0.16612819218955,
+        0.278446306501116,
+        0.15147541591099334
+      ],
+      "confidence": 0.5,
+      "text": "건축"
+    }
+  ],
+  "status": "approved",
+  "generatedFileName": "exec-dc9393b7-01c9-4ed9-ae8d-8723f1ff7ff3.png",
+  "ocrStatus": "target-detected"
+}

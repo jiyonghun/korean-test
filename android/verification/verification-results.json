@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "verifiedOn": "2026-10-20",
+  "reviewBaseCommit": "6f156e0",
+  "branch": "feature/android-native",
+  "applicationId": "com.signkorean.prototype",
+  "variant": "debug",
+  "jvm": {
+    "core": {
+      "tests": 20,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "adapters": {
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "app": {
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "instrumentation": [
+    {
+      "module": "adapters",
+      "report": "adapters/build/outputs/androidTest-results/connected/debug/TEST-Sign_Korean_API_29(AVD) - 10-_adapters-.xml",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "module": "adapters",
+      "report": "adapters/build/outputs/androidTest-results/connected/debug/TEST-Medium_Phone_API_36.1(AVD) - 16-_adapters-.xml",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "module": "app",
+      "report": "app/build/outputs/androidTest-results/connected/debug/TEST-Sign_Korean_API_29(AVD) - 10-_app-.xml",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "module": "app",
+      "report": "app/build/outputs/androidTest-results/connected/debug/TEST-Medium_Phone_API_36.1(AVD) - 16-_app-.xml",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "separateProcessChecks": {
+    "29": {
+      "seedThenForceStopThenVerify": true,
+      "successfulInstrumentationInvocations": 2
+    },
+    "36": {
+      "seedThenForceStopThenVerify": true,
+      "successfulInstrumentationInvocations": 2
+    }
+  },
+  "web": {
+    "tests": 42,
+    "failures": 0,
+    "realBrowserExportDownloadVerified": true,
+    "exportBytes": 22972,
+    "userExportCommitted": false
+  },
+  "content": {
+    "photos": 180,
+    "cards": 180,
+    "quizQuestions": 50,
+    "mp3": 123,
+    "linkedCards": 180,
+    "locales": [
+      "en",
+      "ja",
+      "ko"
+    ],
+    "pythonTests": 3,
+    "regeneratedAudio": false,
+    "newTtsApiCalls": 0
+  },
+  "apk": {
+    "path": "android/app/build/outputs/apk/debug/app-debug.apk",
+    "bytes": 105944666,
+    "sha256": "eacee1453c07d85f63f846994e763471ea52a8a57d8f1ca787a71d894c0b448c"
+  },
+  "lint": {
+    "errors": 0,
+    "warnings": 11
+  },
+  "release": {
+    "built": false,
+    "gateCorrectlyRejectsUnreviewedContent": true,
+    "productionApplicationIdAndSigningConfirmed": false
+  },
+  "acceptance": {
+    "all91TestSpecificationRowsAccepted": false,
+    "physicalDeviceTested": false,
+    "nativeSpeakerAndEducationalReviewComplete": false,
+    "humanListeningInNativeAppComplete": false,
+    "mediaDistributionRightsConfirmed": false
+  }
+}

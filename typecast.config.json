@@ -1,0 +1,16 @@
+{
+  "source": "api-page",
+  "generated_by": "codex",
+  "voice_name": "소예",
+  "model": "ssfm-v30",
+  "language": "kor",
+  "output": {
+    "audio_format": "mp3",
+    "audio_tempo": 0.9
+  },
+  "prompt": {
+    "emotion_type": "preset",
+    "emotion_preset": "normal"
+  },
+  "voice_id": "tc_6837dec48fc46637a9272b88"
+}

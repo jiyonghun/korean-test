@@ -1,0 +1,34 @@
+{
+  "id": "verified_6",
+  "file": "assets/photos/photo-06.jpg",
+  "sha256": "49356d0ab9714c5d40e498ec49173d8dffae8e23c17445956a1c74169b92eeae",
+  "width": 1120,
+  "height": 1400,
+  "ocr": [
+    {
+      "box": [
+        0.39382940529538585,
+        0.1482558137425002,
+        0.28856623513357976,
+        0.11482558114188068
+      ],
+      "confidence": 1,
+      "text": "커피"
+    }
+  ],
+  "targetMatches": [
+    {
+      "box": [
+        0.39382940529538585,
+        0.1482558137425002,
+        0.28856623513357976,
+        0.11482558114188068
+      ],
+      "confidence": 1,
+      "text": "커피"
+    }
+  ],
+  "status": "approved",
+  "generatedFileName": "exec-bf12602c-1f7a-455f-82e0-76c2d0a479eb.png",
+  "ocrStatus": "target-detected"
+}

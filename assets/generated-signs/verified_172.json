@@ -1,0 +1,23 @@
+{
+  "id": "verified_172",
+  "file": "assets/photos/photo-172.jpg",
+  "sha256": "b2329202933328f61b874e182fcd55c1c03346e5f2f2866a9cc643806786251d",
+  "width": 1120,
+  "height": 1400,
+  "ocr": [
+    {
+      "box": [
+        0.36116152150983033,
+        0.2250000004954622,
+        0.4083484649658203,
+        0.15581395285470145
+      ],
+      "confidence": 1,
+      "text": "법어사"
+    }
+  ],
+  "targetMatches": [],
+  "status": "approved",
+  "generatedFileName": "exec-8053b18a-25cb-4162-ac54-aedb19aafbcd.png",
+  "ocrStatus": "needs-review"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "verified_35",
+  "file": "assets/photos/photo-35.jpg",
+  "sha256": "0f09ec10836c260752bf80e99388701ed9db3d7840546bfe9d90ba3dab27de40",
+  "width": 1120,
+  "height": 1400,
+  "ocr": [
+    {
+      "box": [
+        0.1721914876885752,
+        0.2809430433708664,
+        0.6810253688267299,
+        0.09654414585658488
+      ],
+      "confidence": 0.5,
+      "text": "속초관광시짱"
+    }
+  ],
+  "targetMatches": [],
+  "status": "approved",
+  "generatedFileName": "exec-e8a69883-fdef-4693-940e-420f1adc79f7.png",
+  "ocrStatus": "needs-review"
+}

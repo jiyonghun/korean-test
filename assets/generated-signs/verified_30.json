@@ -1,0 +1,34 @@
+{
+  "id": "verified_30",
+  "file": "assets/photos/photo-30.jpg",
+  "sha256": "a0a515005e341258bdf160612c654536c20776049056d9eccec23ff65fb429d4",
+  "width": 1120,
+  "height": 1400,
+  "ocr": [
+    {
+      "box": [
+        0.3375680547581423,
+        0.10755814016981158,
+        0.35753176552908755,
+        0.10610464913504458
+      ],
+      "confidence": 1,
+      "text": "여인숙"
+    }
+  ],
+  "targetMatches": [
+    {
+      "box": [
+        0.3375680547581423,
+        0.10755814016981158,
+        0.35753176552908755,
+        0.10610464913504458
+      ],
+      "confidence": 1,
+      "text": "여인숙"
+    }
+  ],
+  "status": "approved",
+  "generatedFileName": "exec-f3c0f0aa-7971-42e0-9bd2-c6b41ad295de.png",
+  "ocrStatus": "target-detected"
+}

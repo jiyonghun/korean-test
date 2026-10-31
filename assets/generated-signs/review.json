@@ -1,0 +1,3245 @@
+[
+  {
+    "id": "verified_4",
+    "status": "approved",
+    "box": [
+      0.5063520907838395,
+      0.2441860457273386,
+      0.12704173496791304,
+      0.07703488486153731
+    ],
+    "signRegion": [
+      0.4463520907838395,
+      0.1841860457273386,
+      0.24704173496791298,
+      0.1970348848615373
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection of sign spelling and physical street context on contact sheet 1; local OCR target bounds checked."
+  },
+  {
+    "id": "verified_8",
+    "status": "approved",
+    "box": [
+      0.27586207156831993,
+      0.12500000098223396,
+      0.5281306675502233,
+      0.14857142857142858
+    ],
+    "signRegion": [
+      0.21586207156831994,
+      0.06500000098223396,
+      0.6481306675502234,
+      0.26857142857142857
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection of sign spelling and physical street context on contact sheet 1; local OCR target bounds checked."
+  },
+  {
+    "id": "verified_2",
+    "status": "approved",
+    "box": [
+      0.3956442873073713,
+      0.19767441772356853,
+      0.24500906808035722,
+      0.07122093200683588
+    ],
+    "signRegion": [
+      0.3356442873073713,
+      0.13767441772356853,
+      0.36500906808035727,
+      0.19122093200683588
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection of sign spelling and physical street context on contact sheet 1; local OCR target bounds checked."
+  },
+  {
+    "id": "verified_20",
+    "status": "approved",
+    "box": [
+      0.3333333382327125,
+      0.09142857443661645,
+      0.3854166575840542,
+      0.20023809160505024
+    ],
+    "signRegion": [
+      0.2733333382327125,
+      0.03142857443661645,
+      0.5054166575840542,
+      0.32023809160505023
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection of sign spelling and physical street context on contact sheet 1; local OCR target bounds checked."
+  },
+  {
+    "id": "verified_21",
+    "status": "approved",
+    "box": [
+      0.5607985481124859,
+      0.20494185947738086,
+      0.1905407496861049,
+      0.08720930371965685
+    ],
+    "signRegion": [
+      0.5007985500914238,
+      0.14494185947738086,
+      0.4357894679478238,
+      0.20720930371965685
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection of sign spelling and physical street context on contact sheet 1; local OCR target bounds checked."
+  },
+  {
+    "id": "verified_1",
+    "status": "approved",
+    "box": [
+      0.34375000174278847,
+      0.18333333302884613,
+      0.453125,
+      0.1875000000000001
+    ],
+    "signRegion": [
+      0.28375000174278847,
+      0.12333333302884614,
+      0.5731249999999999,
+      0.3075000000000001
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection of sign spelling and physical street context on contact sheet 1; local OCR target bounds checked."
+  },
+  {
+    "id": "verified_6",
+    "status": "approved",
+    "box": [
+      0.39382940529538585,
+      0.1482558137425002,
+      0.28856623513357976,
+      0.11482558114188068
+    ],
+    "signRegion": [
+      0.33382940529538585,
+      0.08825581374250019,
+      0.4085662351335797,
+      0.23482558114188068
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection of sign spelling and physical street context on contact sheet 1; local OCR target bounds checked."
+  },
+  {
+    "id": "verified_3",
+    "status": "approved",
+    "box": [
+      0.37550926177191685,
+      0.13723983466557876,
+      0.44769638606480183,
+      0.14564631870814737
+    ],
+    "signRegion": [
+      0.34050926177191687,
+      0.10223983466557876,
+      0.5176963860648018,
+      0.2156463187081474
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_12",
+    "status": "approved",
+    "box": [
+      0.3171879937877759,
+      0.2808759369567001,
+      0.1421962533678327,
+      0.08704996653965547
+    ],
+    "signRegion": [
+      0.2821880088993234,
+      0.223837235130408,
+      0.571769747052874,
+      0.17908866882324223
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_13",
+    "status": "approved",
+    "box": [
+      0.3974591686888335,
+      0.15552325477538254,
+      0.24137930188860218,
+      0.11337209429059703
+    ],
+    "signRegion": [
+      0.36245916868883354,
+      0.12052325477538253,
+      0.3113793018886022,
+      0.18337209429059706
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_14",
+    "status": "approved",
+    "box": [
+      0.3027166240459921,
+      0.16612819218955,
+      0.278446306501116,
+      0.15147541591099334
+    ],
+    "signRegion": [
+      0.26771662404599206,
+      0.13112819218955,
+      0.3484463065011161,
+      0.22147541591099337
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_15",
+    "status": "approved",
+    "box": [
+      0.44900384345491445,
+      0.169269909325937,
+      0.24730319976806642,
+      0.10336068289620537
+    ],
+    "signRegion": [
+      0.4140038434549145,
+      0.134269909325937,
+      0.3173031997680664,
+      0.1733606828962054
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_16",
+    "status": "approved",
+    "box": [
+      0.3774954599388674,
+      0.20203488486554277,
+      0.31034483228411,
+      0.12796511513846254
+    ],
+    "signRegion": [
+      0.34249545993886743,
+      0.16703488486554277,
+      0.38034483228411,
+      0.19796511513846257
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_17",
+    "status": "approved",
+    "box": [
+      0.39382940748385764,
+      0.20494186164932848,
+      0.3520871026175363,
+      0.12791527884347098
+    ],
+    "signRegion": [
+      0.3588294074838576,
+      0.16994186164932848,
+      0.42208710261753635,
+      0.19791527884347102
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_19",
+    "status": "approved",
+    "box": [
+      0.3393829405983837,
+      0.16999999953858103,
+      0.25589836665562216,
+      0.08145348957606724
+    ],
+    "signRegion": [
+      0.30438294059838367,
+      0.13499999953858102,
+      0.3258983666556222,
+      0.15145348957606727
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_22",
+    "status": "approved",
+    "box": [
+      0.5408348521641354,
+      0.3575581379495919,
+      0.30127040318080356,
+      0.10174418858119416
+    ],
+    "signRegion": [
+      0.5058348521641354,
+      0.32255813794959187,
+      0.3712704031808036,
+      0.17174418858119422
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_23",
+    "status": "approved",
+    "box": [
+      0.6868946294980638,
+      0.38583183522200015,
+      0.12093165942600803,
+      0.0500626346043177
+    ],
+    "signRegion": [
+      0.47477806018353474,
+      0.3007142851110661,
+      0.36804823739188064,
+      0.17112830050447625
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_24",
+    "status": "approved",
+    "box": [
+      0.5226310527163199,
+      0.21339838431846858,
+      0.316068308694022,
+      0.12955952780587343
+    ],
+    "signRegion": [
+      0.16090354846300509,
+      0.17839837680550943,
+      0.7127958352225168,
+      0.25386776515415743
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_25",
+    "status": "approved",
+    "box": [
+      0.39382939752732804,
+      0.2278571433964638,
+      0.24682396480015345,
+      0.08642857142857141
+    ],
+    "signRegion": [
+      0.358829397527328,
+      0.1928571433964638,
+      0.3168239648001535,
+      0.15642857142857144
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_27",
+    "status": "approved",
+    "box": [
+      0.3666061750747707,
+      0.1814285714285715,
+      0.3085299355643137,
+      0.10499999999999998
+    ],
+    "signRegion": [
+      0.3316061762589806,
+      0.14642857133906675,
+      0.3785299355643136,
+      0.17500000000000002
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_28",
+    "status": "approved",
+    "box": [
+      0.38594661906358935,
+      0.2153512191380581,
+      0.3800983701433454,
+      0.08493327549525664
+    ],
+    "signRegion": [
+      0.35094661906358937,
+      0.1803512191380581,
+      0.4500983701433454,
+      0.15493327549525668
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_29",
+    "status": "approved",
+    "box": [
+      0.3593466371534597,
+      0.135,
+      0.3847549983433315,
+      0.1528571428571428
+    ],
+    "signRegion": [
+      0.3243466395080076,
+      0.09999999736859391,
+      0.45475499834333155,
+      0.2773672297396037
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_30",
+    "status": "approved",
+    "box": [
+      0.3375680547581423,
+      0.10755814016981158,
+      0.35753176552908755,
+      0.10610464913504458
+    ],
+    "signRegion": [
+      0.3025680547581423,
+      0.07255814016981157,
+      0.42753176552908756,
+      0.1761046491350446
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_31",
+    "status": "approved",
+    "box": [
+      0.39201451807959203,
+      0.23401162821335697,
+      0.12026226861136297,
+      0.055274085998535116
+    ],
+    "signRegion": [
+      0.35701451387730554,
+      0.19901162687818622,
+      0.34041743142264236,
+      0.28270459412471405
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_32",
+    "status": "approved",
+    "box": [
+      0.39745916468525433,
+      0.20928571397729412,
+      0.28312159946986604,
+      0.05088870457240513
+    ],
+    "signRegion": [
+      0.36245916538303424,
+      0.17428571455690503,
+      0.3531215994698661,
+      0.12088870457240528
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_35",
+    "status": "approved",
+    "box": [
+      0.62,
+      0.275,
+      0.235,
+      0.11
+    ],
+    "signRegion": [
+      0.15,
+      0.25,
+      0.74,
+      0.16
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Full-resolution visual inspection: sign lettering is correct; OCR did not recognize the target reliably. Bounds checked manually."
+  },
+  {
+    "id": "verified_36",
+    "status": "approved",
+    "box": [
+      0.44,
+      0.23,
+      0.28,
+      0.11
+    ],
+    "signRegion": [
+      0.4,
+      0.07,
+      0.35,
+      0.33
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Full-resolution visual inspection: sign lettering is correct; OCR did not recognize the target reliably. Bounds checked manually."
+  },
+  {
+    "id": "verified_37",
+    "status": "approved",
+    "reason": "Palace vocabulary must be shown at a Seoul palace entrance, not a seaside storefront.",
+    "box": [
+      0.12885662511545967,
+      0.5085714285714286,
+      0.3539019993373326,
+      0.09928571428571431
+    ],
+    "signRegion": [
+      0.08885662511545966,
+      0.4685714285714286,
+      0.4339019993373326,
+      0.17928571428571433
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Full-resolution visual review: correct Hangul at a Seoul palace entrance; misleading seaside version rejected."
+  },
+  {
+    "id": "verified_33",
+    "status": "approved",
+    "box": [
+      0.41848088156885643,
+      0.17291070015684618,
+      0.33265337262834827,
+      0.0743415233067104
+    ],
+    "signRegion": [
+      0.3724239149633981,
+      0.13778957069971,
+      0.5168622071402413,
+      0.14611212049211783
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_34",
+    "status": "approved",
+    "box": [
+      0.4373865680660589,
+      0.11918604698688084,
+      0.24564914703369145,
+      0.07867109571184439
+    ],
+    "signRegion": [
+      0.3860526324344524,
+      0.08418604648370578,
+      0.43297640119280134,
+      0.22581395404968682
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_100",
+    "status": "approved",
+    "box": [
+      0.41293661848822905,
+      0.2552237245990532,
+      0.2685083389282227,
+      0.11436688559395936
+    ],
+    "signRegion": [
+      0.377936618488229,
+      0.22022372459905318,
+      0.33850833892822274,
+      0.1843668855939594
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_101",
+    "status": "approved",
+    "box": [
+      0.45637763513453594,
+      0.4571618152110948,
+      0.25602876118251255,
+      0.07986241476876399
+    ],
+    "signRegion": [
+      0.4213776399473631,
+      0.3550350067051834,
+      0.3260287475585938,
+      0.21698922127815323
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_102",
+    "status": "approved",
+    "box": [
+      0.20319574427847706,
+      0.24137999403942434,
+      0.170015253339495,
+      0.11527159009660992
+    ],
+    "signRegion": [
+      0.16819574517808425,
+      0.14293392701606558,
+      0.7916297149658204,
+      0.24871765681675503
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_103",
+    "status": "approved",
+    "box": [
+      0.45024530181747247,
+      0.1813995849958432,
+      0.31018883841378353,
+      0.16249449593680243
+    ],
+    "signRegion": [
+      0.41524530181747243,
+      0.14639958499584318,
+      0.3801888384137836,
+      0.23249449593680246
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_104",
+    "status": "approved",
+    "box": [
+      0.34374998894676023,
+      0.17071428327276317,
+      0.46354168483189173,
+      0.1751190512520927
+    ],
+    "signRegion": [
+      0.30874999168003625,
+      0.13571428690580825,
+      0.5335416848318918,
+      0.24511904580252517
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_105",
+    "status": "approved",
+    "box": [
+      0.29668099983217716,
+      0.148256746565252,
+      0.46913555690220426,
+      0.16655293055943088
+    ],
+    "signRegion": [
+      0.26168099875358686,
+      0.11325674429882296,
+      0.5391355569022043,
+      0.2365529305594308
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_106",
+    "status": "approved",
+    "box": [
+      0.4479135941949893,
+      0.14666815809396883,
+      0.4136800084795271,
+      0.121355094909668
+    ],
+    "signRegion": [
+      0.41291360587969317,
+      0.11166816323246656,
+      0.4836799948556083,
+      0.19135508946010046
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_107",
+    "status": "approved",
+    "box": [
+      0.55,
+      0.16714285714285715,
+      0.09065335627142568,
+      0.09739202640042455
+    ],
+    "signRegion": [
+      0.37879310448710035,
+      0.13214285964366726,
+      0.29686025074550093,
+      0.16739202226911273
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_108",
+    "status": "approved",
+    "box": [
+      0.5660884424948498,
+      0.24281454019334436,
+      0.18431913512093678,
+      0.09506314413888117
+    ],
+    "signRegion": [
+      0.3019044233538719,
+      0.1970877625739144,
+      0.4835031563895089,
+      0.17578992571149551
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_109",
+    "status": "approved",
+    "box": [
+      0.40707101236638693,
+      0.2081860226260982,
+      0.2568838255746024,
+      0.07914266313825336
+    ],
+    "signRegion": [
+      0.3720710198598086,
+      0.17318602459949076,
+      0.3268838119506837,
+      0.14914265768868593
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_110",
+    "status": "approved",
+    "box": [
+      0.39382940350020734,
+      0.16857142598574681,
+      0.4337568010602678,
+      0.12939369201660156
+    ],
+    "signRegion": [
+      0.35882940429140264,
+      0.1335714269996199,
+      0.5037568010602679,
+      0.19939368656703402
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_111",
+    "status": "approved",
+    "box": [
+      0.35208711925658226,
+      0.18428571428571427,
+      0.3702359335763114,
+      0.10642857142857143
+    ],
+    "signRegion": [
+      0.317087115970465,
+      0.1492857121254443,
+      0.4402359335763114,
+      0.5543189389488664
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_112",
+    "status": "approved",
+    "box": [
+      0.48341610268909413,
+      0.18426745839913616,
+      0.25460771833147317,
+      0.11871960231236045
+    ],
+    "signRegion": [
+      0.44841610268909415,
+      0.14926745839913616,
+      0.32460771833147317,
+      0.18871960231236048
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_113",
+    "status": "approved",
+    "box": [
+      0.32304899893839,
+      0.15406976654324722,
+      0.4047186987740653,
+      0.15552325657435828
+    ],
+    "signRegion": [
+      0.28804899983861765,
+      0.11906976654324722,
+      0.47471869877406536,
+      0.22552325657435832
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_114",
+    "status": "approved",
+    "box": [
+      0.5045372043145225,
+      0.167142857761563,
+      0.28312159946986604,
+      0.12646179199218754
+    ],
+    "signRegion": [
+      0.4695372043145225,
+      0.13214285801503126,
+      0.3531215994698661,
+      0.19646179199218747
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_115",
+    "status": "approved",
+    "box": [
+      0.27083332464819887,
+      0.13333332970028833,
+      0.49479168483189173,
+      0.19595238821847105
+    ],
+    "signRegion": [
+      0.23583332464819887,
+      0.0983333364510274,
+      0.5647916848318918,
+      0.2659523773193361
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_116",
+    "status": "approved",
+    "box": [
+      0.38467006872991477,
+      0.14318828056072763,
+      0.39883747100830075,
+      0.21348122732979913
+    ],
+    "signRegion": [
+      0.3496700687299148,
+      0.10818828056072763,
+      0.46883747100830075,
+      0.2834812273297992
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_117",
+    "status": "approved",
+    "box": [
+      0.3738656933536668,
+      0.17428571428571427,
+      0.3647912979125977,
+      0.11214285714285721
+    ],
+    "signRegion": [
+      0.33886569309062886,
+      0.13928571515334634,
+      0.43479129791259774,
+      0.18214285714285713
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_118",
+    "status": "approved",
+    "box": [
+      0.5787946402238445,
+      0.215000001171733,
+      0.17438140596662255,
+      0.08441860198974616
+    ],
+    "signRegion": [
+      0.34612523484723523,
+      0.17999999937519065,
+      0.44205080304827005,
+      0.1544186047145298
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_119",
+    "status": "approved",
+    "box": [
+      0.3882038533883157,
+      0.2119978610939327,
+      0.25536684308733265,
+      0.11251835414341516
+    ],
+    "signRegion": [
+      0.3532038533883157,
+      0.1769978610939327,
+      0.32536684308733266,
+      0.1825183541434152
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_120",
+    "status": "approved",
+    "box": [
+      0.4301270419136923,
+      0.1991279069767442,
+      0.10163339326477111,
+      0.12936046439760984
+    ],
+    "signRegion": [
+      0.3951270425153248,
+      0.16412790889862386,
+      0.17163339206150607,
+      0.19936046055385045
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_121",
+    "status": "approved",
+    "box": [
+      0.4410163308648358,
+      0.20639535015216204,
+      0.3103448322841099,
+      0.12646179199218754
+    ],
+    "signRegion": [
+      0.4060163311701912,
+      0.1713953498986938,
+      0.38034483228411,
+      0.19646179199218758
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_122",
+    "status": "approved",
+    "box": [
+      0.36479128878402906,
+      0.17296511627906974,
+      0.20508166832425884,
+      0.09011627846899228
+    ],
+    "signRegion": [
+      0.32979128933671364,
+      0.13796511680245396,
+      0.2750816672188896,
+      0.16011627742222387
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_123",
+    "status": "approved",
+    "box": [
+      0.3539019939848168,
+      0.17714285714285716,
+      0.40834846496582033,
+      0.10928571428571432
+    ],
+    "signRegion": [
+      0.3189019939236234,
+      0.14214285984864364,
+      0.4783484649658204,
+      0.17928571428571435
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_124",
+    "status": "approved",
+    "box": [
+      0.28124999785156257,
+      0.12916666706597224,
+      0.515625,
+      0.1875
+    ],
+    "signRegion": [
+      0.24624999785156257,
+      0.09416666706597224,
+      0.5856250000000001,
+      0.25750000000000006
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_125",
+    "status": "approved",
+    "box": [
+      0.3390797120700853,
+      0.12308784347597812,
+      0.47832006726946147,
+      0.22928439549037383
+    ],
+    "signRegion": [
+      0.30407972230723357,
+      0.08808784520167681,
+      0.5483200400216239,
+      0.2992843954903739
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_126",
+    "status": "approved",
+    "box": [
+      0.5499092547998919,
+      0.23110465049453466,
+      0.30308529990059985,
+      0.07703488486153742
+    ],
+    "signRegion": [
+      0.5149092563347154,
+      0.19610465049453465,
+      0.3730852999006,
+      0.14703488486153746
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_127",
+    "status": "approved",
+    "box": [
+      0.4812499975932395,
+      0.2542857168974064,
+      0.1993307658604213,
+      0.0945514896937778
+    ],
+    "signRegion": [
+      0.3406805815206303,
+      0.21928571392795151,
+      0.37490017899065964,
+      0.1747259148270318
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_128",
+    "status": "approved",
+    "box": [
+      0.5417410714285714,
+      0.25,
+      0.13660714285714282,
+      0.07285714285714284
+    ],
+    "signRegion": [
+      0.3588294052707939,
+      0.21499999969157982,
+      0.40575316837855746,
+      0.3229069776370622
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_129",
+    "status": "approved",
+    "box": [
+      0.5426497238602922,
+      0.1685714285714286,
+      0.31760436466762,
+      0.10499999999999998
+    ],
+    "signRegion": [
+      0.5076497227977689,
+      0.13357143111427075,
+      0.38760436466762005,
+      0.17500000000000002
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_130",
+    "status": "approved",
+    "box": [
+      0.4337568114316732,
+      0.12642857225425608,
+      0.2377495356968471,
+      0.09450165884835382
+    ],
+    "signRegion": [
+      0.3987568114316732,
+      0.09142857301466081,
+      0.30774953569684715,
+      0.16450165884835385
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_131",
+    "status": "approved",
+    "box": [
+      0.4792141846482104,
+      0.22107807651959543,
+      0.24073871885027198,
+      0.11265002114432199
+    ],
+    "signRegion": [
+      0.4442141846482104,
+      0.18607807651959543,
+      0.31073871885027204,
+      0.18265002114432202
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_132",
+    "status": "approved",
+    "box": [
+      0.3956442903932128,
+      0.2542857141833095,
+      0.3248638698032924,
+      0.05821428571428566
+    ],
+    "signRegion": [
+      0.36064429088205285,
+      0.2192857137694704,
+      0.39486386980329247,
+      0.1282142857142857
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_133",
+    "status": "approved",
+    "box": [
+      0.5517241380099425,
+      0.23691860465116277,
+      0.18330308450248545,
+      0.07412790665444902
+    ],
+    "signRegion": [
+      0.516724138415046,
+      0.20191860512368578,
+      0.2986751353980224,
+      0.1441279057094029
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_134",
+    "status": "approved",
+    "box": [
+      0.5323412615541312,
+      0.36464385040944847,
+      0.24645769936697826,
+      0.08222968237740647
+    ],
+    "signRegion": [
+      0.3586148340180414,
+      0.3291729780497564,
+      0.4551841245378766,
+      0.1527005549839564
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_135",
+    "status": "approved",
+    "box": [
+      0.42351864760362645,
+      0.2195198726224804,
+      0.24568541390555243,
+      0.09634060450962612
+    ],
+    "signRegion": [
+      0.28855099202790246,
+      0.18070136422121155,
+      0.6032636151994979,
+      0.172498267037528
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_136",
+    "status": "approved",
+    "box": [
+      0.5396309919433033,
+      0.20769676703687134,
+      0.2780408041817801,
+      0.10746870858328683
+    ],
+    "signRegion": [
+      0.5046309919433033,
+      0.17269676703687134,
+      0.3480408041817802,
+      0.17746870858328687
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_137",
+    "status": "approved",
+    "box": [
+      0.41016333669274363,
+      0.26857142912879106,
+      0.3738656997680664,
+      0.11805647713797429
+    ],
+    "signRegion": [
+      0.3751633379290339,
+      0.23357142833294123,
+      0.44386569976806645,
+      0.18805647713797444
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_138",
+    "status": "approved",
+    "box": [
+      0.3371635692056129,
+      0.22652795050752206,
+      0.3346638815743583,
+      0.10191846575055807
+    ],
+    "signRegion": [
+      0.3021635825914012,
+      0.19152795303867945,
+      0.40466385432652074,
+      0.17191846030099064
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_139",
+    "status": "approved",
+    "box": [
+      0.3938294089279828,
+      0.11773255921677495,
+      0.23049000331333702,
+      0.07441029684884215
+    ],
+    "signRegion": [
+      0.3191666577793667,
+      0.08273255850846298,
+      0.4241666848318918,
+      0.25226746928624966
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_140",
+    "status": "approved",
+    "box": [
+      0.4101633419938088,
+      0.16714285714285715,
+      0.24863883427211214,
+      0.11214285714285721
+    ],
+    "signRegion": [
+      0.37516334199380885,
+      0.1321428565666032,
+      0.31863883427211215,
+      0.18214285714285725
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_141",
+    "status": "approved",
+    "box": [
+      0.3901996449814878,
+      0.2221428571428572,
+      0.3012704031808036,
+      0.13857142857142857
+    ],
+    "signRegion": [
+      0.3551996449814878,
+      0.187142856804602,
+      0.3712704031808036,
+      0.2085714285714286
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_142",
+    "status": "approved",
+    "box": [
+      0.7091351076899725,
+      0.12541079931695953,
+      0.15280141830444338,
+      0.08554814474923278
+    ],
+    "signRegion": [
+      0.2852917217269386,
+      0.09041079354240336,
+      0.6116448320661273,
+      0.2158996636526926
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_143",
+    "status": "approved",
+    "box": [
+      0.44646097658358935,
+      0.2776162810862035,
+      0.2468239648001534,
+      0.09309800284249437
+    ],
+    "signRegion": [
+      0.4114609765835894,
+      0.24261627864681537,
+      0.3168239648001534,
+      0.16309800829206197
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_144",
+    "status": "approved",
+    "box": [
+      0.4137931048593059,
+      0.4735714289302111,
+      0.24863883427211214,
+      0.08456810542515347
+    ],
+    "signRegion": [
+      0.37879310485930595,
+      0.4385714290162305,
+      0.31863883427211215,
+      0.15456810542515342
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_145",
+    "status": "approved",
+    "box": [
+      0.5680580763322883,
+      0.19767441860465118,
+      0.08711433717208383,
+      0.0799418601017442
+    ],
+    "signRegion": [
+      0.5330580778651075,
+      0.16267441937347107,
+      0.15711433410644537,
+      0.14994185856410444
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_146",
+    "status": "approved",
+    "box": [
+      0.5022222393060704,
+      0.18790673093419552,
+      0.16967464174543112,
+      0.06889286586216525
+    ],
+    "signRegion": [
+      0.4672222393060703,
+      0.1529067315516233,
+      0.29194278595415146,
+      0.5393173304281604
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_147",
+    "status": "approved",
+    "box": [
+      0.4481565743186201,
+      0.3877491625507743,
+      0.12914496149335586,
+      0.05558994293212882
+    ],
+    "signRegion": [
+      0.4131565819026489,
+      0.29473213961026545,
+      0.30980298723493316,
+      0.18391404791433885
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_148",
+    "status": "approved",
+    "box": [
+      0.39382940901389907,
+      0.2221428568612438,
+      0.37931033543178017,
+      0.0903571428571428
+    ],
+    "signRegion": [
+      0.35882940575847466,
+      0.18714285603747197,
+      0.4493103354317801,
+      0.16035714285714284
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_149",
+    "status": "approved",
+    "box": [
+      0.5045371997645477,
+      0.1757142857142857,
+      0.2504537309919085,
+      0.10214285714285709
+    ],
+    "signRegion": [
+      0.46953719976454766,
+      0.14071428311756398,
+      0.32045373099190855,
+      0.17214285714285713
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_150",
+    "status": "approved",
+    "box": [
+      0.6495234890016048,
+      0.3878650587675425,
+      0.12689244406563893,
+      0.07405790056501127
+    ],
+    "signRegion": [
+      0.47657529981306146,
+      0.3523334318718244,
+      0.4594663582758407,
+      0.20766656819487828
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_151",
+    "status": "approved",
+    "box": [
+      0.6140625015603133,
+      0.4069767439970926,
+      0.14637306758335655,
+      0.07302325657435826
+    ],
+    "signRegion": [
+      0.4584109145691443,
+      0.30442654449338546,
+      0.35904023851667133,
+      0.2105734563315338
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_152",
+    "status": "approved",
+    "box": [
+      0.5335753161775886,
+      0.23401162834502598,
+      0.16696914945329944,
+      0.08455980028424936
+    ],
+    "signRegion": [
+      0.49857531617758855,
+      0.1990116286618613,
+      0.2369691494532995,
+      0.1545598002842495
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_153",
+    "status": "approved",
+    "box": [
+      0.4053172710427478,
+      0.1924548994679358,
+      0.4547157696315221,
+      0.11859761919294076
+    ],
+    "signRegion": [
+      0.37031728064876557,
+      0.15745489846728314,
+      0.5247157560076032,
+      0.6712150772333808
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_154",
+    "status": "approved",
+    "box": [
+      0.43801954616290256,
+      0.18912596596820064,
+      0.22004162924630305,
+      0.13876626150948657
+    ],
+    "signRegion": [
+      0.23994660021215633,
+      0.12991278968465184,
+      0.6647891780308315,
+      0.2518604714529855
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_155",
+    "status": "approved",
+    "box": [
+      0.29830924044634577,
+      0.18356714329736157,
+      0.31746226719447546,
+      0.12538710457938063
+    ],
+    "signRegion": [
+      0.26330924044634574,
+      0.14856714329736156,
+      0.3874622671944755,
+      0.19538710457938066
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_156",
+    "status": "approved",
+    "box": [
+      0.6631602823659666,
+      0.18206979295104686,
+      0.12764607838221964,
+      0.07621427263532365
+    ],
+    "signRegion": [
+      0.3015469918602266,
+      0.14321983425976662,
+      0.6396661267961775,
+      0.16161259787423274
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_157",
+    "status": "approved",
+    "box": [
+      0.5022321365876169,
+      0.16642857142857137,
+      0.252976199558803,
+      0.16285714285714292
+    ],
+    "signRegion": [
+      0.33999999373047396,
+      0.13142857008553369,
+      0.450208342415946,
+      0.23285714285714296
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_158",
+    "status": "approved",
+    "box": [
+      0.3938294061341573,
+      0.19912790681379988,
+      0.3321234021868025,
+      0.10319767543247771
+    ],
+    "signRegion": [
+      0.3588294068497325,
+      0.16412790681379988,
+      0.4021234021868024,
+      0.17319767543247774
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_159",
+    "status": "approved",
+    "box": [
+      0.5067977718902188,
+      0.1793830581536069,
+      0.285395131792341,
+      0.14802528381347657
+    ],
+    "signRegion": [
+      0.47179777189021876,
+      0.14438305815360689,
+      0.35539513179234106,
+      0.2180252838134766
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_160",
+    "status": "approved",
+    "box": [
+      0.5734382299809059,
+      0.4037913408775178,
+      0.13182559694562646,
+      0.042410118920462425
+    ],
+    "signRegion": [
+      0.5384382245138791,
+      0.32837209348259466,
+      0.3532505907331195,
+      0.20004659863384633
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_161",
+    "status": "approved",
+    "box": [
+      0.4374999954586938,
+      0.12916667046340224,
+      0.3645833424159459,
+      0.20011904035295758
+    ],
+    "signRegion": [
+      0.24625001094273166,
+      0.09416666627976192,
+      0.5908333151681081,
+      0.2701190512520927
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_162",
+    "status": "approved",
+    "box": [
+      0.36458334027550104,
+      0.15416666485014419,
+      0.35416665758405413,
+      0.17083333696637826
+    ],
+    "signRegion": [
+      0.32958333858486677,
+      0.119166664073629,
+      0.42416665758405414,
+      0.2408333369663784
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_163",
+    "status": "approved",
+    "box": [
+      0.4957396144793963,
+      0.2641353551203427,
+      0.18813701357160295,
+      0.10316321781703408
+    ],
+    "signRegion": [
+      0.34902234368619145,
+      0.22913535280669997,
+      0.3698542785644532,
+      0.1736227634974888
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_170",
+    "status": "approved",
+    "box": [
+      0.47,
+      0.205,
+      0.235,
+      0.1
+    ],
+    "signRegion": [
+      0.43,
+      0.16499999999999998,
+      0.315,
+      0.18
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: correct Korean lettering and matching telephone/temple context. OCR recognition error checked manually."
+  },
+  {
+    "id": "verified_172",
+    "status": "approved",
+    "box": [
+      0.36116152150983033,
+      0.2250000004954622,
+      0.4083484649658203,
+      0.15581395285470145
+    ],
+    "signRegion": [
+      0.32116152150983035,
+      0.1850000004954622,
+      0.4883484649658203,
+      0.23581395285470144
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: correct Korean lettering and matching telephone/temple context. OCR recognition error checked manually."
+  },
+  {
+    "id": "verified_164",
+    "status": "approved",
+    "box": [
+      0.3593749988020834,
+      0.1500000016776336,
+      0.35937500000000006,
+      0.14166666303362174
+    ],
+    "signRegion": [
+      0.3243749988020834,
+      0.11500000201096697,
+      0.42937500000000006,
+      0.21166666303362167
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_165",
+    "status": "approved",
+    "box": [
+      0.4264972831899966,
+      0.14214285831436713,
+      0.3357531683785575,
+      0.12093853541782928
+    ],
+    "signRegion": [
+      0.39149728255867955,
+      0.10714285669452253,
+      0.40575316837855757,
+      0.19093854086739678
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_166",
+    "status": "approved",
+    "box": [
+      0.35170372116644455,
+      0.2735691425879736,
+      0.18388338088989253,
+      0.06603330884660985
+    ],
+    "signRegion": [
+      0.15919237710781128,
+      0.2385691425879736,
+      0.4113947249485258,
+      0.13603330884660988
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_167",
+    "status": "approved",
+    "box": [
+      0.5312904392692701,
+      0.1506918666277277,
+      0.2297164916992187,
+      0.07626444680350164
+    ],
+    "signRegion": [
+      0.4962904393042221,
+      0.11569186719567007,
+      0.29971649169921877,
+      0.14626444680350167
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_168",
+    "status": "approved",
+    "box": [
+      0.45580169587039143,
+      0.28233918293471416,
+      0.22942096165248327,
+      0.09070127759660984
+    ],
+    "signRegion": [
+      0.4208016958703914,
+      0.24733918304859173,
+      0.29942096165248333,
+      0.16070127759660988
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_169",
+    "status": "approved",
+    "box": [
+      0.4791288586140334,
+      0.19186046283506475,
+      0.20326678412301202,
+      0.09599668230329239
+    ],
+    "signRegion": [
+      0.4441288586140334,
+      0.1568604659904134,
+      0.2732667841230121,
+      0.16599667685372496
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_171",
+    "status": "approved",
+    "box": [
+      0.42468240154633685,
+      0.19331395288311137,
+      0.30852993556431363,
+      0.10319767543247771
+    ],
+    "signRegion": [
+      0.3896824015463368,
+      0.15831395288311137,
+      0.3785299355643137,
+      0.17319767543247774
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_173",
+    "status": "approved",
+    "box": [
+      0.4591651555972766,
+      0.1800000016475436,
+      0.37386569976806644,
+      0.12523255484444762
+    ],
+    "signRegion": [
+      0.4241651531468199,
+      0.1449999981580198,
+      0.44386569976806634,
+      0.19523256029401512
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_174",
+    "status": "approved",
+    "box": [
+      0.34242743342472964,
+      0.14363884935258187,
+      0.5260984693254744,
+      0.18066005706787103
+    ],
+    "signRegion": [
+      0.30742742814071244,
+      0.10863885503681706,
+      0.5960984693254743,
+      0.2506600516183035
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_175",
+    "status": "approved",
+    "box": [
+      0.48647695585378486,
+      0.16757586045009476,
+      0.3308624540056501,
+      0.1932749394008091
+    ],
+    "signRegion": [
+      0.30192557571332923,
+      0.13257586257691892,
+      0.5504138183593751,
+      0.2639180319649833
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_176",
+    "status": "approved",
+    "box": [
+      0.39382939981880927,
+      0.17999999992211424,
+      0.2123411996023996,
+      0.08598837171282092
+    ],
+    "signRegion": [
+      0.35882939981880924,
+      0.14499999884487416,
+      0.2823411996023997,
+      0.28281837913198715
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_177",
+    "status": "approved",
+    "box": [
+      0.3847550042576654,
+      0.2671428571428571,
+      0.38475497109549384,
+      0.06285714285714294
+    ],
+    "signRegion": [
+      0.349754988590844,
+      0.23214285625160194,
+      0.45475499834333144,
+      0.13285714285714287
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_178",
+    "status": "approved",
+    "box": [
+      0.4791288542747788,
+      0.2107142845296066,
+      0.18471043450491764,
+      0.08434385572160985
+    ],
+    "signRegion": [
+      0.39873559964715644,
+      0.17571428579694795,
+      0.4075892611738091,
+      0.20525831021289806
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_179",
+    "status": "approved",
+    "box": [
+      0.4954627973205017,
+      0.200581395298434,
+      0.15426496778215681,
+      0.0625
+    ],
+    "signRegion": [
+      0.46046279732050166,
+      0.165581395298434,
+      0.22426496778215688,
+      0.13250000000000003
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_180",
+    "status": "approved",
+    "box": [
+      0.5027223207244979,
+      0.1947674435080088,
+      0.17942053931100033,
+      0.09594684055873326
+    ],
+    "signRegion": [
+      0.4677223224353386,
+      0.15976744279252833,
+      0.4202722331455777,
+      0.20094684315138342
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_181",
+    "status": "approved",
+    "box": [
+      0.5099818496889662,
+      0.27761628121423865,
+      0.19056261607578817,
+      0.0973837171282087
+    ],
+    "signRegion": [
+      0.4749818496889662,
+      0.24261628121423864,
+      0.26056261607578823,
+      0.16738371712820874
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_182",
+    "status": "approved",
+    "box": [
+      0.5823660736786197,
+      0.17285714385240114,
+      0.1308825629098075,
+      0.048073087419782445
+    ],
+    "signRegion": [
+      0.3824228707621612,
+      0.1378571417705954,
+      0.36945552836955264,
+      0.18202657975040412
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_183",
+    "status": "approved",
+    "box": [
+      0.3935807323743327,
+      0.22604565696746604,
+      0.4324392591203962,
+      0.10023426600864949
+    ],
+    "signRegion": [
+      0.35858073243416355,
+      0.19104565776284646,
+      0.5024392591203962,
+      0.17023426055908206
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_184",
+    "status": "approved",
+    "box": [
+      0.43683036168416334,
+      0.09571428571428575,
+      0.30796130044119696,
+      0.18785714285714283
+    ],
+    "signRegion": [
+      0.22541666868489577,
+      0.06071428164721296,
+      0.5543750000000001,
+      0.2578571428571428
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_185",
+    "status": "approved",
+    "box": [
+      0.5144250001077249,
+      0.10537134732503295,
+      0.29238091877528594,
+      0.16747804369245256
+    ],
+    "signRegion": [
+      0.4794250001077248,
+      0.07037134732503295,
+      0.362380918775286,
+      0.2374780436924526
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_186",
+    "status": "approved",
+    "box": [
+      0.40794608559067475,
+      0.3434458624414466,
+      0.2370904105050224,
+      0.08243195669991632
+    ],
+    "signRegion": [
+      0.37294608559067477,
+      0.30844586244144656,
+      0.3070904105050224,
+      0.15243195669991638
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_187",
+    "status": "approved",
+    "box": [
+      0.6632414527679077,
+      0.22516888123881462,
+      0.23113994598388665,
+      0.11447085244315014
+    ],
+    "signRegion": [
+      0.33263542543796953,
+      0.19016888148746428,
+      0.5967459869384765,
+      0.22324765886579243
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_188",
+    "status": "approved",
+    "box": [
+      0.6557229733568645,
+      0.17630235477622458,
+      0.11768118994576593,
+      0.058831781659807514
+    ],
+    "signRegion": [
+      0.3152722325134283,
+      0.13974958587064804,
+      0.5328465876031555,
+      0.2531075572306558
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_189",
+    "status": "approved",
+    "box": [
+      0.39382939669192435,
+      0.2063953480946541,
+      0.38838476453508647,
+      0.08146179471697135
+    ],
+    "signRegion": [
+      0.31890199501444805,
+      0.1713953480946541,
+      0.4983121662125628,
+      0.22198395751925012
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_190",
+    "status": "approved",
+    "box": [
+      0.4428312172050401,
+      0.1875,
+      0.13430126735142306,
+      0.05535714285714288
+    ],
+    "signRegion": [
+      0.4078312172050401,
+      0.1524999987603112,
+      0.2421392576306418,
+      0.5425000014794191
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_191",
+    "status": "approved",
+    "box": [
+      0.5287167141608261,
+      0.18176822273779658,
+      0.25970366341727114,
+      0.10376658848353792
+    ],
+    "signRegion": [
+      0.4937167141608261,
+      0.14676822273779658,
+      0.3297036634172712,
+      0.17376658848353796
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_192",
+    "status": "approved",
+    "box": [
+      0.3532145818579776,
+      0.18353972273133157,
+      0.33693907601492745,
+      0.0756944383893694
+    ],
+    "signRegion": [
+      0.21677011713452807,
+      0,
+      0.508383538382394,
+      0.29423415824413346
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_193",
+    "status": "approved",
+    "box": [
+      0.7011160714285715,
+      0.2064285714285714,
+      0.06830357142857135,
+      0.07285714285714295
+    ],
+    "signRegion": [
+      0.35882941445618854,
+      0.17139534850860186,
+      0.5781669398716519,
+      0.1428903661455427
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_194",
+    "status": "approved",
+    "box": [
+      0.5898366645669683,
+      0.1918604655598486,
+      0.17604355130876814,
+      0.05385381971086767
+    ],
+    "signRegion": [
+      0.5548366634842449,
+      0.15686046579657545,
+      0.2460435513087682,
+      0.1238538197108677
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_195",
+    "status": "approved",
+    "box": [
+      0.39564427342806424,
+      0.19186046441533522,
+      0.4283121653965541,
+      0.06104651314871645
+    ],
+    "signRegion": [
+      0.36064427930469267,
+      0.15686046441533522,
+      0.4983121653965542,
+      0.2197093031861754
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_196",
+    "status": "approved",
+    "box": [
+      0.5094282418261411,
+      0.22958664381987348,
+      0.26780602591378344,
+      0.09512856619698662
+    ],
+    "signRegion": [
+      0.4744282418261411,
+      0.19458664381987348,
+      0.3378060259137835,
+      0.16512856619698665
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_197",
+    "status": "approved",
+    "box": [
+      0.5553539021415608,
+      0.2267441860465116,
+      0.10163339342286748,
+      0.07703488341279074
+    ],
+    "signRegion": [
+      0.5203539028222415,
+      0.19174418532213824,
+      0.17163339206150607,
+      0.14703488486153735
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_198",
+    "status": "approved",
+    "box": [
+      0.41666666250596923,
+      0.20416666536296468,
+      0.31335566384451735,
+      0.1336904798235211
+    ],
+    "signRegion": [
+      0.38166667030653056,
+      0.16916666536296468,
+      0.5022916575840543,
+      0.20369047982352115
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_199",
+    "status": "approved",
+    "box": [
+      0.6384517678280722,
+      0.13009906963767903,
+      0.07991769654410219,
+      0.057527640206473274
+    ],
+    "signRegion": [
+      0.4086513593334079,
+      0.08579519108443082,
+      0.5582037026541573,
+      0.45088588117223327
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_208",
+    "status": "approved",
+    "reason": "Place AM/PM in a coherent time range; do not use PM as a heading for an AM opening time.",
+    "box": [
+      0.6775269532968397,
+      0.4662832579281011,
+      0.07720834187098913,
+      0.056081891741071366
+    ],
+    "signRegion": [
+      0.5933680111436387,
+      0.2580827462173856,
+      0.38066881997244706,
+      0.3074957977543141
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Full-resolution visual review: coherent AM 09:00 to PM 10:00 notice, matching the existing morning-start quiz and PM vocabulary."
+  },
+  {
+    "id": "verified_200",
+    "status": "approved",
+    "box": [
+      0.47436102917476847,
+      0.17787003382310917,
+      0.2818597793579101,
+      0.11650100708007827
+    ],
+    "signRegion": [
+      0.4393610291747685,
+      0.14287003382310917,
+      0.35185977935791013,
+      0.1865010070800783
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_201",
+    "status": "approved",
+    "box": [
+      0.4537205083992741,
+      0.13517441860465118,
+      0.14882032608348456,
+      0.11191860420348831
+    ],
+    "signRegion": [
+      0.29530852842725297,
+      0.09436046430149628,
+      0.34223230907298496,
+      0.18773256012455594
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_202",
+    "status": "approved",
+    "box": [
+      0.39382939606010986,
+      0.2192857142857143,
+      0.25045373099190854,
+      0.14142857142857146
+    ],
+    "signRegion": [
+      0.3588293960601099,
+      0.18428571220493997,
+      0.32045373099190855,
+      0.2114285714285715
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_203",
+    "status": "approved",
+    "box": [
+      0.3938294006320837,
+      0.19476744185230543,
+      0.35027223314557754,
+      0.10465116228376126
+    ],
+    "signRegion": [
+      0.35882940120851803,
+      0.15976744185230543,
+      0.6035753163464139,
+      0.5716611297637535
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_204",
+    "status": "approved",
+    "box": [
+      0.31941923710295317,
+      0.15552325662051247,
+      0.33030853271484373,
+      0.1280481719970703
+    ],
+    "signRegion": [
+      0.28441923710295314,
+      0.12052325776111963,
+      0.4003085327148438,
+      0.19804817199707034
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_205",
+    "status": "approved",
+    "box": [
+      0.36458332965340523,
+      0.15416666719551286,
+      0.3177083424159459,
+      0.13749999999999996
+    ],
+    "signRegion": [
+      0.32797640599452893,
+      0.11916666719551286,
+      0.38931526607482225,
+      0.5233914735089683
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_206",
+    "status": "approved",
+    "box": [
+      0.3974591601792887,
+      0.1613372066409089,
+      0.25045373099190843,
+      0.11651993887765066
+    ],
+    "signRegion": [
+      0.3624591601792887,
+      0.12633720984746724,
+      0.32045373099190844,
+      0.18651993342808312
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_207",
+    "status": "approved",
+    "box": [
+      0.7342247931605986,
+      0.43794676632805796,
+      0.125369085584368,
+      0.05894333430698939
+    ],
+    "signRegion": [
+      0.3918644589067526,
+      0.3440205269482023,
+      0.5027294213431223,
+      0.18786957423978623
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_209",
+    "status": "approved",
+    "box": [
+      0.3684210529314224,
+      0.4084302300354423,
+      0.27949183327811106,
+      0.11046512058803015
+    ],
+    "signRegion": [
+      0.33342105293142243,
+      0.3734302300354423,
+      0.34949183327811106,
+      0.18046512058803021
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_210",
+    "status": "approved",
+    "box": [
+      0.5027223233860513,
+      0.19040697674418605,
+      0.14337567955665032,
+      0.15261627797965116
+    ],
+    "signRegion": [
+      0.4677223217489711,
+      0.15540697429811592,
+      0.21337568283081065,
+      0.22261628287179133
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_211",
+    "status": "approved",
+    "box": [
+      0.3938293993866797,
+      0.20203488337068976,
+      0.33030853271484373,
+      0.11367940085274841
+    ],
+    "signRegion": [
+      0.3588293993866797,
+      0.16703488337068975,
+      0.4003085327148438,
+      0.18367940085274845
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_212",
+    "status": "approved",
+    "box": [
+      0.3938294015383423,
+      0.12642856904783528,
+      0.3233580998011997,
+      0.09886213030133928
+    ],
+    "signRegion": [
+      0.35882941606701024,
+      0.09142856980824013,
+      0.5309800066266742,
+      0.16886212485177174
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_213",
+    "status": "approved",
+    "box": [
+      0.3611615247048953,
+      0.11918604595063165,
+      0.11138311794825967,
+      0.050872094290597136
+    ],
+    "signRegion": [
+      0.31890200284337167,
+      0.08418604595063164,
+      0.3984936359950474,
+      0.19509966875073012
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_214",
+    "status": "approved",
+    "box": [
+      0.5087053570237413,
+      0.2398255805615045,
+      0.20998792648315434,
+      0.07122093200683599
+    ],
+    "signRegion": [
+      0.2916787685881903,
+      0.2048255805615045,
+      0.4620145154997618,
+      0.14122093200683603
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_215",
+    "status": "approved",
+    "box": [
+      0.39927404885689555,
+      0.21071428571428574,
+      0.2014519010271345,
+      0.07428571428571418
+    ],
+    "signRegion": [
+      0.3533847536440734,
+      0.17571428622598742,
+      0.31319419078314703,
+      0.37750097914047687
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_216",
+    "status": "approved",
+    "box": [
+      0.5484375,
+      0.475,
+      0.0920758928571428,
+      0.03928571428571426
+    ],
+    "signRegion": [
+      0.37879310219305784,
+      0.3878612527269466,
+      0.4039382989065988,
+      0.16167363082106767
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_217",
+    "status": "approved",
+    "box": [
+      0.46885704999445504,
+      0.2373619548452348,
+      0.3361229624067034,
+      0.06333254132952015
+    ],
+    "signRegion": [
+      0.3189019979584444,
+      0.20236195458009046,
+      0.5210780031326886,
+      0.14368455725259863
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_218",
+    "status": "approved",
+    "box": [
+      0.4410163342355006,
+      0.25142857142857145,
+      0.17081402369907916,
+      0.07285714285714284
+    ],
+    "signRegion": [
+      0.4060163380269358,
+      0.2164285703574146,
+      0.35856623513357977,
+      0.14285714285714288
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_219",
+    "status": "approved",
+    "box": [
+      0.5190562643226171,
+      0.20494186046273033,
+      0.20728302001953125,
+      0.08866279057094029
+    ],
+    "signRegion": [
+      0.3279764098139102,
+      0.16994186046273033,
+      0.5636479139201254,
+      0.21389534886197145
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_220",
+    "status": "approved",
+    "box": [
+      0.2740472015003781,
+      0.18285714188253976,
+      0.5698729378836496,
+      0.12818937029157373
+    ],
+    "signRegion": [
+      0.2390471986195469,
+      0.147857145173292,
+      0.6398729378836496,
+      0.1981893648420062
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_221",
+    "status": "approved",
+    "box": [
+      0.3887274586156794,
+      0.24524916336350788,
+      0.3213936260768346,
+      0.09575110299246647
+    ],
+    "signRegion": [
+      0.298938293505988,
+      0.21024916848936717,
+      0.5910344549527327,
+      0.16575109754289905
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_224",
+    "status": "approved",
+    "box": [
+      0.44775843329185555,
+      0.2932873954260554,
+      0.4438660757882254,
+      0.08784381321498325
+    ],
+    "signRegion": [
+      0.04485480871398187,
+      0.2582873954260554,
+      0.8817697003660991,
+      0.20403818588093647
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_228",
+    "status": "approved",
+    "box": [
+      0.5398948972159648,
+      0.22696278927378932,
+      0.22238535199846543,
+      0.13540288652692523
+    ],
+    "signRegion": [
+      0.5048948972159648,
+      0.19196278927378932,
+      0.2923853519984655,
+      0.20540288652692526
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_222",
+    "status": "approved",
+    "box": [
+      0.457,
+      0.225,
+      0.065,
+      0.165
+    ],
+    "signRegion": [
+      0.39,
+      0.04,
+      0.18,
+      0.45
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Full-resolution visual review: correct vertical 지게골 lettering; OCR missed vertical text. Bounds set manually."
+  },
+  {
+    "id": "verified_223",
+    "status": "approved",
+    "box": [
+      0.5020112618898912,
+      0.25653572671684743,
+      0.20640935216631218,
+      0.04929371425083706
+    ],
+    "signRegion": [
+      0.4670112648390753,
+      0.22153573226409964,
+      0.28328431308846835,
+      0.3652034055047756
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_225",
+    "status": "approved",
+    "box": [
+      0.3928178127615833,
+      0.21472764654857313,
+      0.36104443413870674,
+      0.07358910969325472
+    ],
+    "signRegion": [
+      0.35781783696151026,
+      0.17972765006107086,
+      0.5548032815115793,
+      0.14395228249686107
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_226",
+    "status": "approved",
+    "box": [
+      0.5081503770141993,
+      0.19793897953773065,
+      0.23874376841953815,
+      0.10655264173235213
+    ],
+    "signRegion": [
+      0.36971869499090415,
+      0.16293897953773065,
+      0.4121754504428333,
+      0.18601450939776984
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_227",
+    "status": "approved",
+    "box": [
+      0.41597069751554494,
+      0.13047659899942776,
+      0.353087534223284,
+      0.07509634017944333
+    ],
+    "signRegion": [
+      0.3809706989145769,
+      0.09547660124962257,
+      0.42308753422328405,
+      0.2595233981712126
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_229",
+    "status": "approved",
+    "box": [
+      0.4699670341294923,
+      0.24115796656350885,
+      0.2691797256469726,
+      0.0951754651750838
+    ],
+    "signRegion": [
+      0.43496703412949234,
+      0.20615796656350885,
+      0.33917972564697263,
+      0.16517546517508383
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_230",
+    "status": "approved",
+    "box": [
+      0.2813067143361984,
+      0.2192857142857143,
+      0.19056261607578828,
+      0.07000000000000006
+    ],
+    "signRegion": [
+      0.09567150723448148,
+      0.18428571332590096,
+      0.4111978231775052,
+      0.1778571441282135
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_231",
+    "status": "approved",
+    "box": [
+      0.531760435168889,
+      0.2034883715506417,
+      0.1806279591151646,
+      0.061046513148716564
+    ],
+    "signRegion": [
+      0.39875680625775545,
+      0.1684883715506417,
+      0.45656986847133674,
+      0.16621671402379154
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_232",
+    "status": "approved",
+    "box": [
+      0.46279491966634306,
+      0.2848837211919759,
+      0.1578947339739118,
+      0.06831395285470154
+    ],
+    "signRegion": [
+      0.4277949196663431,
+      0.2498837211919759,
+      0.2278947339739118,
+      0.13831395285470158
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_233",
+    "status": "approved",
+    "box": [
+      0.38974487515184697,
+      0.22925723454220526,
+      0.2625037057059152,
+      0.14887464250837046
+    ],
+    "signRegion": [
+      0.35474487515184694,
+      0.19425723454220525,
+      0.33250370570591525,
+      0.2188746425083705
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_234",
+    "status": "approved",
+    "box": [
+      0.556004639033306,
+      0.17720319753364389,
+      0.09730683054242817,
+      0.05678133828299381
+    ],
+    "signRegion": [
+      0.36229946035273053,
+      0.14162498441465246,
+      0.4550743974958148,
+      0.12808723994663793
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_235",
+    "status": "approved",
+    "box": [
+      0.5068021485691747,
+      0.27381186607280195,
+      0.18236872809273863,
+      0.08028376443045482
+    ],
+    "signRegion": [
+      0.4718021485691747,
+      0.23881186607280194,
+      0.2523687280927387,
+      0.15028376443045485
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_238",
+    "status": "approved",
+    "box": [
+      0.39,
+      0.195,
+      0.25,
+      0.1
+    ],
+    "signRegion": [
+      0.29,
+      0.15,
+      0.55,
+      0.19
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Full-resolution visual review: clear 서울 lettering; OCR recognition failed, bounds checked manually."
+  },
+  {
+    "id": "verified_244",
+    "status": "approved",
+    "reason": "Remove dense illegible generated stop labels; retain a clear educational route/fare heading and simple diagram.",
+    "box": [
+      0.26860254289896346,
+      0.20058139497490046,
+      0.10595102991376604,
+      0.05668604714529857
+    ],
+    "signRegion": [
+      0.23360255101520908,
+      0.16558139497490046,
+      0.5527586037772043,
+      0.4728993211849306
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Full-resolution visual review: clear route/fare heading and simple readable diagram; dense illegible stop list rejected."
+  },
+  {
+    "id": "verified_236",
+    "status": "approved",
+    "box": [
+      0.35353520507255437,
+      0.20491689443909955,
+      0.4270945957728794,
+      0.21608980451311388
+    ],
+    "signRegion": [
+      0.3185352050725544,
+      0.16991689443909955,
+      0.4970945957728794,
+      0.28608980451311394
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_237",
+    "status": "approved",
+    "box": [
+      0.6333938335764909,
+      0.16569767552398984,
+      0.2196007183619908,
+      0.09011627742222383
+    ],
+    "signRegion": [
+      0.5221687820356944,
+      0.13069767552398984,
+      0.36582576990278737,
+      0.25930232514527063
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_239",
+    "status": "approved",
+    "box": [
+      0.4715161097218352,
+      0.1382721792970324,
+      0.2769362722124372,
+      0.07299973351614819
+    ],
+    "signRegion": [
+      0.3497549904629428,
+      0.10327217996547158,
+      0.5494820620831593,
+      0.24277433141889068
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_240",
+    "status": "approved",
+    "box": [
+      0.5263157894703971,
+      0.15697674380584414,
+      0.23230490003313342,
+      0.08159468514578683
+    ],
+    "signRegion": [
+      0.41509074435116944,
+      0.12197674312254217,
+      0.37852994515236116,
+      0.21552124658149915
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_241",
+    "status": "approved",
+    "box": [
+      0.45906407037886804,
+      0.239535650658118,
+      0.3450297491891044,
+      0.07761474336896623
+    ],
+    "signRegion": [
+      0.42406407253255873,
+      0.2045356531909122,
+      0.4150297491891044,
+      0.14761474064418242
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_242",
+    "status": "approved",
+    "box": [
+      0.42987029224164053,
+      0.254711565699967,
+      0.4233810016087123,
+      0.06615826742989683
+    ],
+    "signRegion": [
+      0.295308529609177,
+      0.20337209399022707,
+      0.5929427753800347,
+      0.15720930038141465
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_243",
+    "status": "approved",
+    "box": [
+      0.44987930360145784,
+      0.20764917299439423,
+      0.26057949066162106,
+      0.08082758222307473
+    ],
+    "signRegion": [
+      0.41487930659409633,
+      0.1721627809159854,
+      0.47332668849400117,
+      0.15131397247314457
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_245",
+    "status": "approved",
+    "box": [
+      0.49183303546425755,
+      0.26428571428571423,
+      0.3121597017560686,
+      0.09357142857142864
+    ],
+    "signRegion": [
+      0.45683303534020536,
+      0.22928571247420707,
+      0.3821597017560686,
+      0.16357142857142867
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_246",
+    "status": "approved",
+    "box": [
+      0.3938294005241758,
+      0.2557142857142858,
+      0.29009917122977125,
+      0.0714285714285714
+    ],
+    "signRegion": [
+      0.27352994550844645,
+      0.22071428522341444,
+      0.5654627915350044,
+      0.14142857142857143
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_247",
+    "status": "approved",
+    "box": [
+      0.393829398330435,
+      0.15843023183904403,
+      0.35753176552908755,
+      0.12656976972307477
+    ],
+    "signRegion": [
+      0.35882939833043503,
+      0.12343023374005593,
+      0.42753176552908756,
+      0.19656976427350722
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_248",
+    "status": "approved",
+    "box": [
+      0.39004239419744763,
+      0.17223371800996523,
+      0.21024874278477262,
+      0.0718185642787389
+    ],
+    "signRegion": [
+      0.32,
+      0.12,
+      0.64,
+      0.4
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  },
+  {
+    "id": "verified_249",
+    "status": "approved",
+    "box": [
+      0.3938294018555654,
+      0.227857142707519,
+      0.2369741712297712,
+      0.08464285714285713
+    ],
+    "signRegion": [
+      0.35882939742964615,
+      0.19285714229890674,
+      0.48197823115757543,
+      0.555805648553424
+    ],
+    "quizEvidenceVerified": true,
+    "review": "Visual inspection: Hangul spelling, physical sign and street context; quiz evidence matches required text. Local OCR bounds checked."
+  }
+]

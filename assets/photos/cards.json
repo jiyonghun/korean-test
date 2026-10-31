@@ -1,0 +1,3422 @@
+[
+  {
+    "id": "verified_1",
+    "cat": "shopping",
+    "korean": "약국",
+    "meaning": "Pharmacy",
+    "roman": "yakguk",
+    "level": "low",
+    "photo": "assets/photos/photo-01.jpg",
+    "location": "Seoul · AI scene",
+    "box": [
+      0.34375000174278847,
+      0.18333333302884613,
+      0.453125,
+      0.1875000000000001
+    ],
+    "signText": "약국",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_2",
+    "cat": "public",
+    "korean": "화장실",
+    "meaning": "Restroom",
+    "roman": "hwajangsil",
+    "level": "low",
+    "photo": "assets/photos/photo-02.jpg",
+    "location": "Myeongdong · AI scene",
+    "box": [
+      0.3956442873073713,
+      0.19767441772356853,
+      0.24500906808035722,
+      0.07122093200683588
+    ],
+    "signText": "화장실",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_4",
+    "cat": "transport",
+    "korean": "역",
+    "meaning": "Station",
+    "roman": "yeok",
+    "level": "low",
+    "photo": "assets/photos/photo-04.jpg",
+    "location": "Seongsu · AI scene",
+    "box": [
+      0.5063520907838395,
+      0.2441860457273386,
+      0.12704173496791304,
+      0.07703488486153731
+    ],
+    "signText": "역",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_21",
+    "cat": "transport",
+    "korean": "지하",
+    "meaning": "Underground",
+    "roman": "jiha",
+    "level": "low",
+    "photo": "assets/photos/photo-21.jpg",
+    "location": "Insadong · AI scene",
+    "box": [
+      0.5607985481124859,
+      0.20494185947738086,
+      0.1905407496861049,
+      0.08720930371965685
+    ],
+    "signText": "지하",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_6",
+    "cat": "food",
+    "korean": "커피",
+    "meaning": "Coffee",
+    "roman": "keopi",
+    "level": "low",
+    "photo": "assets/photos/photo-06.jpg",
+    "location": "Gwangjang Market · AI scene",
+    "box": [
+      0.39382940529538585,
+      0.1482558137425002,
+      0.28856623513357976,
+      0.11482558114188068
+    ],
+    "signText": "커피",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_8",
+    "cat": "shopping",
+    "korean": "세탁소",
+    "meaning": "Laundry / dry cleaner",
+    "roman": "setakso",
+    "level": "medium",
+    "photo": "assets/photos/photo-08.jpg",
+    "location": "Hongdae · AI scene",
+    "box": [
+      0.27586207156831993,
+      0.12500000098223396,
+      0.5281306675502233,
+      0.14857142857142858
+    ],
+    "signText": "세탁소",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_20",
+    "cat": "shopping",
+    "korean": "수선",
+    "meaning": "Clothing alterations",
+    "roman": "suseon",
+    "level": "low",
+    "photo": "assets/photos/photo-20.jpg",
+    "location": "Haeundae · AI scene",
+    "box": [
+      0.3333333382327125,
+      0.09142857443661645,
+      0.3854166575840542,
+      0.20023809160505024
+    ],
+    "signText": "수선",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_14",
+    "cat": "shopping",
+    "korean": "건축",
+    "meaning": "Construction / architecture",
+    "roman": "geonchuk",
+    "level": "low",
+    "photo": "assets/photos/photo-14.jpg",
+    "location": "Nampo-dong · AI scene",
+    "box": [
+      0.3027166240459921,
+      0.16612819218955,
+      0.278446306501116,
+      0.15147541591099334
+    ],
+    "signText": "건축",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_16",
+    "cat": "shopping",
+    "korean": "전기",
+    "meaning": "Electrical / electricity",
+    "roman": "jeongi",
+    "level": "low",
+    "photo": "assets/photos/photo-16.jpg",
+    "location": "Jeonju Hanok Village · AI scene",
+    "box": [
+      0.3774954599388674,
+      0.20203488486554277,
+      0.31034483228411,
+      0.12796511513846254
+    ],
+    "signText": "전기",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_17",
+    "cat": "public",
+    "korean": "태권도",
+    "meaning": "Taekwondo",
+    "roman": "taegwondo",
+    "level": "medium",
+    "photo": "assets/photos/photo-17.jpg",
+    "location": "Jeju coast · AI scene",
+    "box": [
+      0.39382940748385764,
+      0.20494186164932848,
+      0.3520871026175363,
+      0.12791527884347098
+    ],
+    "signText": "태권도",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_15",
+    "cat": "food",
+    "korean": "식당",
+    "meaning": "Restaurant",
+    "roman": "sikdang",
+    "level": "low",
+    "photo": "assets/photos/photo-15.jpg",
+    "location": "Ikseon-dong · AI scene",
+    "box": [
+      0.44900384345491445,
+      0.169269909325937,
+      0.24730319976806642,
+      0.10336068289620537
+    ],
+    "signText": "식당",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_19",
+    "cat": "food",
+    "korean": "제육볶음",
+    "meaning": "Stir-fried pork",
+    "roman": "jeyukbokkeum",
+    "level": "high",
+    "photo": "assets/photos/photo-19.jpg",
+    "location": "Myeongdong · AI scene",
+    "box": [
+      0.3393829405983837,
+      0.16999999953858103,
+      0.25589836665562216,
+      0.08145348957606724
+    ],
+    "signText": "제육볶음",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_27",
+    "cat": "food",
+    "korean": "커피숍",
+    "meaning": "Coffee shop",
+    "roman": "keopisyop",
+    "level": "medium",
+    "photo": "assets/photos/photo-27.jpg",
+    "location": "Seongsu · AI scene",
+    "box": [
+      0.3666061750747707,
+      0.1814285714285715,
+      0.3085299355643137,
+      0.10499999999999998
+    ],
+    "signText": "커피숍",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_28",
+    "cat": "food",
+    "korean": "베이커리",
+    "meaning": "Bakery",
+    "roman": "beikeori",
+    "level": "high",
+    "photo": "assets/photos/photo-28.jpg",
+    "location": "Insadong · AI scene",
+    "box": [
+      0.38594661906358935,
+      0.2153512191380581,
+      0.3800983701433454,
+      0.08493327549525664
+    ],
+    "signText": "베이커리",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_13",
+    "cat": "public",
+    "korean": "학원",
+    "meaning": "Academy / private school",
+    "roman": "hagwon",
+    "level": "low",
+    "photo": "assets/photos/photo-13.jpg",
+    "location": "Gwangjang Market · AI scene",
+    "box": [
+      0.3974591686888335,
+      0.15552325477538254,
+      0.24137930188860218,
+      0.11337209429059703
+    ],
+    "signText": "학원",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_12",
+    "cat": "public",
+    "korean": "회원",
+    "meaning": "Member",
+    "roman": "hoewon",
+    "level": "low",
+    "photo": "assets/photos/photo-12.jpg",
+    "location": "Hongdae · AI scene",
+    "box": [
+      0.3171879937877759,
+      0.2808759369567001,
+      0.1421962533678327,
+      0.08704996653965547
+    ],
+    "signText": "회원을 모집합니다",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_3",
+    "cat": "stays",
+    "korean": "환영합니다",
+    "meaning": "Welcome",
+    "roman": "hwanyeonghamnida",
+    "level": "high",
+    "photo": "assets/photos/photo-03.jpg",
+    "location": "Haeundae · AI scene",
+    "box": [
+      0.37550926177191685,
+      0.13723983466557876,
+      0.44769638606480183,
+      0.14564631870814737
+    ],
+    "signText": "환영합니다",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_24",
+    "cat": "stays",
+    "korean": "박물관",
+    "meaning": "Museum",
+    "roman": "bangmulgwan",
+    "level": "medium",
+    "photo": "assets/photos/photo-24.jpg",
+    "location": "Seoul museum · AI scene",
+    "box": [
+      0.5226310527163199,
+      0.21339838431846858,
+      0.316068308694022,
+      0.12955952780587343
+    ],
+    "signText": "국립중앙박물관",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_25",
+    "cat": "stays",
+    "korean": "미술관",
+    "meaning": "Art museum",
+    "roman": "misulgwan",
+    "level": "medium",
+    "photo": "assets/photos/photo-25.jpg",
+    "location": "Jeonju Hanok Village · AI scene",
+    "box": [
+      0.39382939752732804,
+      0.2278571433964638,
+      0.24682396480015345,
+      0.08642857142857141
+    ],
+    "signText": "미술관",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_22",
+    "cat": "safety",
+    "korean": "경고",
+    "meaning": "Warning",
+    "roman": "gyeonggo",
+    "level": "low",
+    "photo": "assets/photos/photo-22.jpg",
+    "location": "Jeju coast · AI scene",
+    "box": [
+      0.5408348521641354,
+      0.3575581379495919,
+      0.30127040318080356,
+      0.10174418858119416
+    ],
+    "signText": "경고",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_23",
+    "cat": "safety",
+    "korean": "주의",
+    "meaning": "Caution",
+    "roman": "juui",
+    "level": "low",
+    "photo": "assets/photos/photo-23.jpg",
+    "location": "Ikseon-dong · AI scene",
+    "box": [
+      0.6868946294980638,
+      0.38583183522200015,
+      0.12093165942600803,
+      0.0500626346043177
+    ],
+    "signText": "보행 중 스마트폰 주의",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_29",
+    "cat": "shopping",
+    "korean": "편의점",
+    "meaning": "Convenience store",
+    "roman": "pyeonuijeom",
+    "level": "low",
+    "photo": "assets/photos/photo-29.jpg",
+    "location": "Myeongdong · AI scene",
+    "box": [
+      0.3593466371534597,
+      0.135,
+      0.3847549983433315,
+      0.1528571428571428
+    ],
+    "signText": "편의점 / 24시 OPEN",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_30",
+    "cat": "stays",
+    "korean": "여인숙",
+    "meaning": "Budget inn",
+    "roman": "yeoinsuk",
+    "level": "medium",
+    "photo": "assets/photos/photo-30.jpg",
+    "location": "Seongsu · AI scene",
+    "box": [
+      0.3375680547581423,
+      0.10755814016981158,
+      0.35753176552908755,
+      0.10610464913504458
+    ],
+    "signText": "여인숙",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_31",
+    "cat": "transport",
+    "korean": "시내",
+    "meaning": "Within the city",
+    "roman": "sinae",
+    "level": "low",
+    "photo": "assets/photos/photo-31.jpg",
+    "location": "Insadong · AI scene",
+    "box": [
+      0.39201451807959203,
+      0.23401162821335697,
+      0.12026226861136297,
+      0.055274085998535116
+    ],
+    "signText": "시내 버스",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_32",
+    "cat": "safety",
+    "korean": "주정차금지",
+    "meaning": "No parking or stopping",
+    "roman": "jujeongchageumji",
+    "level": "high",
+    "photo": "assets/photos/photo-32.jpg",
+    "location": "Gwangjang Market · AI scene",
+    "box": [
+      0.39745916468525433,
+      0.20928571397729412,
+      0.28312159946986604,
+      0.05088870457240513
+    ],
+    "signText": "주정차금지",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_33",
+    "cat": "transport",
+    "korean": "나가는 곳",
+    "meaning": "Way out",
+    "roman": "naganeun got",
+    "level": "high",
+    "photo": "assets/photos/photo-33.jpg",
+    "location": "Hongdae · AI scene",
+    "box": [
+      0.41848088156885643,
+      0.17291070015684618,
+      0.33265337262834827,
+      0.0743415233067104
+    ],
+    "signText": "나가는 곳",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_34",
+    "cat": "transport",
+    "korean": "탑승구",
+    "meaning": "Boarding gate",
+    "roman": "tapseunggu",
+    "level": "medium",
+    "photo": "assets/photos/photo-34.jpg",
+    "location": "Haeundae · AI scene",
+    "box": [
+      0.4373865680660589,
+      0.11918604698688084,
+      0.24564914703369145,
+      0.07867109571184439
+    ],
+    "signText": "탑승구 1 / 탑승시각 15:45",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_35",
+    "cat": "shopping",
+    "korean": "시장",
+    "meaning": "Market",
+    "roman": "sijang",
+    "level": "low",
+    "photo": "assets/photos/photo-35.jpg",
+    "location": "Sokcho Market · AI scene",
+    "box": [
+      0.62,
+      0.275,
+      0.235,
+      0.11
+    ],
+    "signText": "속초관광시장",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_36",
+    "cat": "safety",
+    "korean": "경찰",
+    "meaning": "Police",
+    "roman": "gyeongchal",
+    "level": "low",
+    "photo": "assets/photos/photo-36.jpg",
+    "location": "Jeonju Hanok Village · AI scene",
+    "box": [
+      0.44,
+      0.23,
+      0.28,
+      0.11
+    ],
+    "signText": "경찰",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_37",
+    "cat": "stays",
+    "korean": "경복궁",
+    "meaning": "Gyeongbokgung Palace",
+    "roman": "gyeongbokgung",
+    "level": "medium",
+    "photo": "assets/photos/photo-37.jpg",
+    "location": "Gyeongbokgung · AI scene",
+    "box": [
+      0.12885662511545967,
+      0.5085714285714286,
+      0.3539019993373326,
+      0.09928571428571431
+    ],
+    "signText": "경복궁",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_100",
+    "cat": "shopping",
+    "korean": "마트",
+    "meaning": "Supermarket",
+    "roman": "mateu",
+    "level": "low",
+    "photo": "assets/photos/photo-100.jpg",
+    "location": "Ikseon-dong · AI scene",
+    "box": [
+      0.41293661848822905,
+      0.2552237245990532,
+      0.2685083389282227,
+      0.11436688559395936
+    ],
+    "signText": "마트",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_101",
+    "cat": "safety",
+    "korean": "촬영중",
+    "meaning": "Recording in progress",
+    "roman": "chwaryeongjung",
+    "level": "high",
+    "photo": "assets/photos/photo-101.jpg",
+    "location": "Myeongdong · AI scene",
+    "box": [
+      0.45637763513453594,
+      0.4571618152110948,
+      0.25602876118251255,
+      0.07986241476876399
+    ],
+    "signText": "CCTV 촬영중",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_102",
+    "cat": "shopping",
+    "korean": "운동화",
+    "meaning": "Trainers / sneakers",
+    "roman": "undonghwa",
+    "level": "medium",
+    "photo": "assets/photos/photo-102.jpg",
+    "location": "Seongsu · AI scene",
+    "box": [
+      0.20319574427847706,
+      0.24137999403942434,
+      0.170015253339495,
+      0.11527159009660992
+    ],
+    "signText": "운동화·구두·이불 빨래방",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_103",
+    "cat": "shopping",
+    "korean": "복권",
+    "meaning": "Lottery ticket",
+    "roman": "bokgwon",
+    "level": "medium",
+    "photo": "assets/photos/photo-103.jpg",
+    "location": "Insadong · AI scene",
+    "box": [
+      0.45024530181747247,
+      0.1813995849958432,
+      0.31018883841378353,
+      0.16249449593680243
+    ],
+    "signText": "복권",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_104",
+    "cat": "food",
+    "korean": "삼겹살",
+    "meaning": "Pork belly",
+    "roman": "samgyeopsal",
+    "level": "medium",
+    "photo": "assets/photos/photo-104.jpg",
+    "location": "Gwangjang Market · AI scene",
+    "box": [
+      0.34374998894676023,
+      0.17071428327276317,
+      0.46354168483189173,
+      0.1751190512520927
+    ],
+    "signText": "삼겹살",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_105",
+    "cat": "food",
+    "korean": "중화요리",
+    "meaning": "Chinese cuisine",
+    "roman": "junghwayori",
+    "level": "medium",
+    "photo": "assets/photos/photo-105.jpg",
+    "location": "Hongdae · AI scene",
+    "box": [
+      0.29668099983217716,
+      0.148256746565252,
+      0.46913555690220426,
+      0.16655293055943088
+    ],
+    "signText": "중화요리",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_106",
+    "cat": "food",
+    "korean": "일반음식점",
+    "meaning": "Licensed restaurant",
+    "roman": "ilbaneumsikjeom",
+    "level": "high",
+    "photo": "assets/photos/photo-106.jpg",
+    "location": "Haeundae · AI scene",
+    "box": [
+      0.4479135941949893,
+      0.14666815809396883,
+      0.4136800084795271,
+      0.121355094909668
+    ],
+    "signText": "일반음식점",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_107",
+    "cat": "public",
+    "korean": "층",
+    "meaning": "Floor",
+    "roman": "cheung",
+    "level": "low",
+    "photo": "assets/photos/photo-107.jpg",
+    "location": "Nampo-dong · AI scene",
+    "box": [
+      0.55,
+      0.16714285714285715,
+      0.09065335627142568,
+      0.09739202640042455
+    ],
+    "signText": "2층",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_108",
+    "cat": "shopping",
+    "korean": "수리",
+    "meaning": "Repair",
+    "roman": "suri",
+    "level": "medium",
+    "photo": "assets/photos/photo-108.jpg",
+    "location": "Jeonju Hanok Village · AI scene",
+    "box": [
+      0.5660884424948498,
+      0.24281454019334436,
+      0.18431913512093678,
+      0.09506314413888117
+    ],
+    "signText": "출장 상담 수리",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_109",
+    "cat": "shopping",
+    "korean": "영업중",
+    "meaning": "Open for business",
+    "roman": "yeongeopjung",
+    "level": "medium",
+    "photo": "assets/photos/photo-109.jpg",
+    "location": "Jeju coast · AI scene",
+    "box": [
+      0.40707101236638693,
+      0.2081860226260982,
+      0.2568838255746024,
+      0.07914266313825336
+    ],
+    "signText": "영업중",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_110",
+    "cat": "food",
+    "korean": "순대국",
+    "meaning": "Blood sausage soup",
+    "roman": "sundaeguk",
+    "level": "medium",
+    "photo": "assets/photos/photo-110.jpg",
+    "location": "Ikseon-dong · AI scene",
+    "box": [
+      0.39382940350020734,
+      0.16857142598574681,
+      0.4337568010602678,
+      0.12939369201660156
+    ],
+    "signText": "순대국",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_111",
+    "cat": "food",
+    "korean": "일반음식점",
+    "meaning": "Licensed restaurant",
+    "roman": "ilbaneumsikjeom",
+    "level": "high",
+    "photo": "assets/photos/photo-111.jpg",
+    "location": "Myeongdong · AI scene",
+    "box": [
+      0.35208711925658226,
+      0.18428571428571427,
+      0.3702359335763114,
+      0.10642857142857143
+    ],
+    "signText": "일반음식점",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_112",
+    "cat": "food",
+    "korean": "짬뽕",
+    "meaning": "Spicy seafood noodles",
+    "roman": "jjamppong",
+    "level": "medium",
+    "photo": "assets/photos/photo-112.jpg",
+    "location": "Seongsu · AI scene",
+    "box": [
+      0.48341610268909413,
+      0.18426745839913616,
+      0.25460771833147317,
+      0.11871960231236045
+    ],
+    "signText": "짬뽕",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_113",
+    "cat": "shopping",
+    "korean": "당구장",
+    "meaning": "Billiards hall",
+    "roman": "danggujang",
+    "level": "medium",
+    "photo": "assets/photos/photo-113.jpg",
+    "location": "Insadong · AI scene",
+    "box": [
+      0.32304899893839,
+      0.15406976654324722,
+      0.4047186987740653,
+      0.15552325657435828
+    ],
+    "signText": "당구장",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_114",
+    "cat": "food",
+    "korean": "포장",
+    "meaning": "Takeaway",
+    "roman": "pojang",
+    "level": "low",
+    "photo": "assets/photos/photo-114.jpg",
+    "location": "Gwangjang Market · AI scene",
+    "box": [
+      0.5045372043145225,
+      0.167142857761563,
+      0.28312159946986604,
+      0.12646179199218754
+    ],
+    "signText": "포장",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_115",
+    "cat": "shopping",
+    "korean": "철물",
+    "meaning": "Hardware",
+    "roman": "cheolmul",
+    "level": "medium",
+    "photo": "assets/photos/photo-115.jpg",
+    "location": "Hongdae · AI scene",
+    "box": [
+      0.27083332464819887,
+      0.13333332970028833,
+      0.49479168483189173,
+      0.19595238821847105
+    ],
+    "signText": "철물",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_116",
+    "cat": "shopping",
+    "korean": "도장",
+    "meaning": "Personal seal",
+    "roman": "dojang",
+    "level": "medium",
+    "photo": "assets/photos/photo-116.jpg",
+    "location": "Haeundae · AI scene",
+    "box": [
+      0.38467006872991477,
+      0.14318828056072763,
+      0.39883747100830075,
+      0.21348122732979913
+    ],
+    "signText": "도장",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_117",
+    "cat": "food",
+    "korean": "포장가능",
+    "meaning": "Takeaway available",
+    "roman": "pojang ganeung",
+    "level": "high",
+    "photo": "assets/photos/photo-117.jpg",
+    "location": "Nampo-dong · AI scene",
+    "box": [
+      0.3738656933536668,
+      0.17428571428571427,
+      0.3647912979125977,
+      0.11214285714285721
+    ],
+    "signText": "포장가능",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_118",
+    "cat": "food",
+    "korean": "맥주",
+    "meaning": "Beer",
+    "roman": "maekju",
+    "level": "low",
+    "photo": "assets/photos/photo-118.jpg",
+    "location": "Jeonju Hanok Village · AI scene",
+    "box": [
+      0.5787946402238445,
+      0.215000001171733,
+      0.17438140596662255,
+      0.08441860198974616
+    ],
+    "signText": "소주 / 맥주",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_119",
+    "cat": "food",
+    "korean": "한식",
+    "meaning": "Korean cuisine",
+    "roman": "hansik",
+    "level": "medium",
+    "photo": "assets/photos/photo-119.jpg",
+    "location": "Jeju coast · AI scene",
+    "box": [
+      0.3882038533883157,
+      0.2119978610939327,
+      0.25536684308733265,
+      0.11251835414341516
+    ],
+    "signText": "한식",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_120",
+    "cat": "shopping",
+    "korean": "책",
+    "meaning": "Book",
+    "roman": "chaek",
+    "level": "low",
+    "photo": "assets/photos/photo-120.jpg",
+    "location": "Ikseon-dong · AI scene",
+    "box": [
+      0.4301270419136923,
+      0.1991279069767442,
+      0.10163339326477111,
+      0.12936046439760984
+    ],
+    "signText": "책",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_121",
+    "cat": "food",
+    "korean": "무한리필",
+    "meaning": "Unlimited refills",
+    "roman": "muhanripil",
+    "level": "high",
+    "photo": "assets/photos/photo-121.jpg",
+    "location": "Myeongdong · AI scene",
+    "box": [
+      0.4410163308648358,
+      0.20639535015216204,
+      0.3103448322841099,
+      0.12646179199218754
+    ],
+    "signText": "무한리필",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_122",
+    "cat": "transport",
+    "korean": "길",
+    "meaning": "Road / way",
+    "roman": "gil",
+    "level": "low",
+    "photo": "assets/photos/photo-122.jpg",
+    "location": "Seongsu · AI scene",
+    "box": [
+      0.36479128878402906,
+      0.17296511627906974,
+      0.20508166832425884,
+      0.09011627846899228
+    ],
+    "signText": "길",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_123",
+    "cat": "shopping",
+    "korean": "부동산",
+    "meaning": "Real estate",
+    "roman": "budongsan",
+    "level": "medium",
+    "photo": "assets/photos/photo-123.jpg",
+    "location": "Insadong · AI scene",
+    "box": [
+      0.3539019939848168,
+      0.17714285714285716,
+      0.40834846496582033,
+      0.10928571428571432
+    ],
+    "signText": "부동산",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_124",
+    "cat": "food",
+    "korean": "해장국",
+    "meaning": "Hangover soup",
+    "roman": "haejangguk",
+    "level": "medium",
+    "photo": "assets/photos/photo-124.jpg",
+    "location": "Gwangjang Market · AI scene",
+    "box": [
+      0.28124999785156257,
+      0.12916666706597224,
+      0.515625,
+      0.1875
+    ],
+    "signText": "해장국",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_125",
+    "cat": "food",
+    "korean": "삼겹살",
+    "meaning": "Pork belly",
+    "roman": "samgyeopsal",
+    "level": "medium",
+    "photo": "assets/photos/photo-125.jpg",
+    "location": "Hongdae · AI scene",
+    "box": [
+      0.3390797120700853,
+      0.12308784347597812,
+      0.47832006726946147,
+      0.22928439549037383
+    ],
+    "signText": "삼겹살",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_126",
+    "cat": "public",
+    "korean": "출입구",
+    "meaning": "Entrance / exit",
+    "roman": "churipgu",
+    "level": "medium",
+    "photo": "assets/photos/photo-126.jpg",
+    "location": "Haeundae · AI scene",
+    "box": [
+      0.5499092547998919,
+      0.23110465049453466,
+      0.30308529990059985,
+      0.07703488486153742
+    ],
+    "signText": "출입구",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_127",
+    "cat": "public",
+    "korean": "입구",
+    "meaning": "Entrance",
+    "roman": "ipgu",
+    "level": "low",
+    "photo": "assets/photos/photo-127.jpg",
+    "location": "Nampo-dong · AI scene",
+    "box": [
+      0.4812499975932395,
+      0.2542857168974064,
+      0.1993307658604213,
+      0.0945514896937778
+    ],
+    "signText": "입구",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_128",
+    "cat": "shopping",
+    "korean": "휴일",
+    "meaning": "Holiday",
+    "roman": "hyuil",
+    "level": "medium",
+    "photo": "assets/photos/photo-128.jpg",
+    "location": "Jeonju Hanok Village · AI scene",
+    "box": [
+      0.5417410714285714,
+      0.25,
+      0.13660714285714282,
+      0.07285714285714284
+    ],
+    "signText": "다음의 휴일날 폐점합니다 / 새해(1월 1일)",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_129",
+    "cat": "stays",
+    "korean": "미술관",
+    "meaning": "Art museum",
+    "roman": "misulgwan",
+    "level": "medium",
+    "photo": "assets/photos/photo-129.jpg",
+    "location": "Jeju coast · AI scene",
+    "box": [
+      0.5426497238602922,
+      0.1685714285714286,
+      0.31760436466762,
+      0.10499999999999998
+    ],
+    "signText": "미술관",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_130",
+    "cat": "safety",
+    "korean": "소방",
+    "meaning": "Fire services",
+    "roman": "sobang",
+    "level": "medium",
+    "photo": "assets/photos/photo-130.jpg",
+    "location": "Ikseon-dong · AI scene",
+    "box": [
+      0.4337568114316732,
+      0.12642857225425608,
+      0.2377495356968471,
+      0.09450165884835382
+    ],
+    "signText": "소방",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_131",
+    "cat": "public",
+    "korean": "센터",
+    "meaning": "Centre",
+    "roman": "senteo",
+    "level": "medium",
+    "photo": "assets/photos/photo-131.jpg",
+    "location": "Myeongdong · AI scene",
+    "box": [
+      0.4792141846482104,
+      0.22107807651959543,
+      0.24073871885027198,
+      0.11265002114432199
+    ],
+    "signText": "센터",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_132",
+    "cat": "transport",
+    "korean": "나가는 곳",
+    "meaning": "Way out",
+    "roman": "naganeun got",
+    "level": "medium",
+    "photo": "assets/photos/photo-132.jpg",
+    "location": "Seongsu · AI scene",
+    "box": [
+      0.3956442903932128,
+      0.2542857141833095,
+      0.3248638698032924,
+      0.05821428571428566
+    ],
+    "signText": "나가는 곳",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_133",
+    "cat": "transport",
+    "korean": "역",
+    "meaning": "Station",
+    "roman": "yeok",
+    "level": "low",
+    "photo": "assets/photos/photo-133.jpg",
+    "location": "Insadong · AI scene",
+    "box": [
+      0.5517241380099425,
+      0.23691860465116277,
+      0.18330308450248545,
+      0.07412790665444902
+    ],
+    "signText": "역",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_134",
+    "cat": "safety",
+    "korean": "출입금지",
+    "meaning": "No entry",
+    "roman": "churipgeumji",
+    "level": "high",
+    "photo": "assets/photos/photo-134.jpg",
+    "location": "Gwangjang Market · AI scene",
+    "box": [
+      0.5323412615541312,
+      0.36464385040944847,
+      0.24645769936697826,
+      0.08222968237740647
+    ],
+    "signText": "무단출입금지",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_135",
+    "cat": "stays",
+    "korean": "관람",
+    "meaning": "Viewing / visiting",
+    "roman": "gwallam",
+    "level": "medium",
+    "photo": "assets/photos/photo-135.jpg",
+    "location": "Hongdae · AI scene",
+    "box": [
+      0.42351864760362645,
+      0.2195198726224804,
+      0.24568541390555243,
+      0.09634060450962612
+    ],
+    "signText": "관람안내",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_136",
+    "cat": "public",
+    "korean": "보관",
+    "meaning": "Storage",
+    "roman": "bogwan",
+    "level": "medium",
+    "photo": "assets/photos/photo-136.jpg",
+    "location": "Haeundae · AI scene",
+    "box": [
+      0.5396309919433033,
+      0.20769676703687134,
+      0.2780408041817801,
+      0.10746870858328683
+    ],
+    "signText": "보관",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_137",
+    "cat": "stays",
+    "korean": "문화재",
+    "meaning": "Cultural heritage",
+    "roman": "munhwajae",
+    "level": "high",
+    "photo": "assets/photos/photo-137.jpg",
+    "location": "Nampo-dong · AI scene",
+    "box": [
+      0.41016333669274363,
+      0.26857142912879106,
+      0.3738656997680664,
+      0.11805647713797429
+    ],
+    "signText": "문화재",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_138",
+    "cat": "stays",
+    "korean": "문화재",
+    "meaning": "Cultural heritage",
+    "roman": "munhwajae",
+    "level": "high",
+    "photo": "assets/photos/photo-138.jpg",
+    "location": "Jeonju Hanok Village · AI scene",
+    "box": [
+      0.3371635692056129,
+      0.22652795050752206,
+      0.3346638815743583,
+      0.10191846575055807
+    ],
+    "signText": "문화재",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_139",
+    "cat": "transport",
+    "korean": "도로",
+    "meaning": "Road",
+    "roman": "doro",
+    "level": "low",
+    "photo": "assets/photos/photo-139.jpg",
+    "location": "Jeju coast · AI scene",
+    "box": [
+      0.3938294089279828,
+      0.11773255921677495,
+      0.23049000331333702,
+      0.07441029684884215
+    ],
+    "signText": "도로",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_140",
+    "cat": "food",
+    "korean": "정식",
+    "meaning": "Set meal",
+    "roman": "jeongsik",
+    "level": "medium",
+    "photo": "assets/photos/photo-140.jpg",
+    "location": "Ikseon-dong · AI scene",
+    "box": [
+      0.4101633419938088,
+      0.16714285714285715,
+      0.24863883427211214,
+      0.11214285714285721
+    ],
+    "signText": "정식",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_141",
+    "cat": "stays",
+    "korean": "문화",
+    "meaning": "Culture",
+    "roman": "munhwa",
+    "level": "medium",
+    "photo": "assets/photos/photo-141.jpg",
+    "location": "Myeongdong · AI scene",
+    "box": [
+      0.3901996449814878,
+      0.2221428571428572,
+      0.3012704031808036,
+      0.13857142857142857
+    ],
+    "signText": "문화",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_142",
+    "cat": "public",
+    "korean": "안내",
+    "meaning": "Information / guidance",
+    "roman": "annae",
+    "level": "medium",
+    "photo": "assets/photos/photo-142.jpg",
+    "location": "Seongsu · AI scene",
+    "box": [
+      0.7091351076899725,
+      0.12541079931695953,
+      0.15280141830444338,
+      0.08554814474923278
+    ],
+    "signText": "테러 의심 인물 물품 신고 안내",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_143",
+    "cat": "public",
+    "korean": "학교",
+    "meaning": "School",
+    "roman": "hakgyo",
+    "level": "low",
+    "photo": "assets/photos/photo-143.jpg",
+    "location": "Insadong · AI scene",
+    "box": [
+      0.44646097658358935,
+      0.2776162810862035,
+      0.2468239648001534,
+      0.09309800284249437
+    ],
+    "signText": "학교",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_144",
+    "cat": "safety",
+    "korean": "금지",
+    "meaning": "Prohibited",
+    "roman": "geumji",
+    "level": "medium",
+    "photo": "assets/photos/photo-144.jpg",
+    "location": "Gwangjang Market · AI scene",
+    "box": [
+      0.4137931048593059,
+      0.4735714289302111,
+      0.24863883427211214,
+      0.08456810542515347
+    ],
+    "signText": "금지",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_145",
+    "cat": "transport",
+    "korean": "역",
+    "meaning": "Station",
+    "roman": "yeok",
+    "level": "low",
+    "photo": "assets/photos/photo-145.jpg",
+    "location": "Hongdae · AI scene",
+    "box": [
+      0.5680580763322883,
+      0.19767441860465118,
+      0.08711433717208383,
+      0.0799418601017442
+    ],
+    "signText": "역",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_146",
+    "cat": "food",
+    "korean": "메뉴",
+    "meaning": "Menu",
+    "roman": "menyu",
+    "level": "low",
+    "photo": "assets/photos/photo-146.jpg",
+    "location": "Haeundae · AI scene",
+    "box": [
+      0.5022222393060704,
+      0.18790673093419552,
+      0.16967464174543112,
+      0.06889286586216525
+    ],
+    "signText": "메뉴",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_147",
+    "cat": "safety",
+    "korean": "흡연",
+    "meaning": "Smoking",
+    "roman": "heubyeon",
+    "level": "medium",
+    "photo": "assets/photos/photo-147.jpg",
+    "location": "Nampo-dong · AI scene",
+    "box": [
+      0.4481565743186201,
+      0.3877491625507743,
+      0.12914496149335586,
+      0.05558994293212882
+    ],
+    "signText": "출입구앞 흡연금지",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_148",
+    "cat": "stays",
+    "korean": "환영합니다",
+    "meaning": "Welcome",
+    "roman": "hwanyeonghamnida",
+    "level": "high",
+    "photo": "assets/photos/photo-148.jpg",
+    "location": "Jeonju Hanok Village · AI scene",
+    "box": [
+      0.39382940901389907,
+      0.2221428568612438,
+      0.37931033543178017,
+      0.0903571428571428
+    ],
+    "signText": "환영합니다",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_149",
+    "cat": "safety",
+    "korean": "소방",
+    "meaning": "Fire services",
+    "roman": "sobang",
+    "level": "medium",
+    "photo": "assets/photos/photo-149.jpg",
+    "location": "Jeju coast · AI scene",
+    "box": [
+      0.5045371997645477,
+      0.1757142857142857,
+      0.2504537309919085,
+      0.10214285714285709
+    ],
+    "signText": "소방",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_150",
+    "cat": "safety",
+    "korean": "위험",
+    "meaning": "Danger",
+    "roman": "wiheom",
+    "level": "medium",
+    "photo": "assets/photos/photo-150.jpg",
+    "location": "Ikseon-dong · AI scene",
+    "box": [
+      0.6495234890016048,
+      0.3878650587675425,
+      0.12689244406563893,
+      0.07405790056501127
+    ],
+    "signText": "재난위험시설 / 항상 주의하시기 바랍니다",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_151",
+    "cat": "safety",
+    "korean": "조심",
+    "meaning": "Be careful",
+    "roman": "josim",
+    "level": "medium",
+    "photo": "assets/photos/photo-151.jpg",
+    "location": "Myeongdong · AI scene",
+    "box": [
+      0.6140625015603133,
+      0.4069767439970926,
+      0.14637306758335655,
+      0.07302325657435826
+    ],
+    "signText": "화기주의 / 불조심",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_152",
+    "cat": "stays",
+    "korean": "공원",
+    "meaning": "Park",
+    "roman": "gongwon",
+    "level": "low",
+    "photo": "assets/photos/photo-152.jpg",
+    "location": "Seongsu · AI scene",
+    "box": [
+      0.5335753161775886,
+      0.23401162834502598,
+      0.16696914945329944,
+      0.08455980028424936
+    ],
+    "signText": "공원",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_153",
+    "cat": "stays",
+    "korean": "환영합니다",
+    "meaning": "Welcome",
+    "roman": "hwanyeonghamnida",
+    "level": "high",
+    "photo": "assets/photos/photo-153.jpg",
+    "location": "Insadong · AI scene",
+    "box": [
+      0.4053172710427478,
+      0.1924548994679358,
+      0.4547157696315221,
+      0.11859761919294076
+    ],
+    "signText": "환영합니다",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_154",
+    "cat": "stays",
+    "korean": "예약",
+    "meaning": "Reservation",
+    "roman": "yeyak",
+    "level": "medium",
+    "photo": "assets/photos/photo-154.jpg",
+    "location": "Gwangjang Market · AI scene",
+    "box": [
+      0.43801954616290256,
+      0.18912596596820064,
+      0.22004162924630305,
+      0.13876626150948657
+    ],
+    "signText": "단체예약환영",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_155",
+    "cat": "safety",
+    "korean": "안전",
+    "meaning": "Safety",
+    "roman": "anjeon",
+    "level": "medium",
+    "photo": "assets/photos/photo-155.jpg",
+    "location": "Hongdae · AI scene",
+    "box": [
+      0.29830924044634577,
+      0.18356714329736157,
+      0.31746226719447546,
+      0.12538710457938063
+    ],
+    "signText": "안전",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_156",
+    "cat": "public",
+    "korean": "센터",
+    "meaning": "Centre",
+    "roman": "senteo",
+    "level": "medium",
+    "photo": "assets/photos/photo-156.jpg",
+    "location": "Haeundae · AI scene",
+    "box": [
+      0.6631602823659666,
+      0.18206979295104686,
+      0.12764607838221964,
+      0.07621427263532365
+    ],
+    "signText": "한-아세안센터 8F",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_157",
+    "cat": "public",
+    "korean": "병원",
+    "meaning": "Hospital",
+    "roman": "byeongwon",
+    "level": "low",
+    "photo": "assets/photos/photo-157.jpg",
+    "location": "Nampo-dong · AI scene",
+    "box": [
+      0.5022321365876169,
+      0.16642857142857137,
+      0.252976199558803,
+      0.16285714285714292
+    ],
+    "signText": "병원",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_158",
+    "cat": "food",
+    "korean": "순대국",
+    "meaning": "Blood sausage soup",
+    "roman": "sundaeguk",
+    "level": "medium",
+    "photo": "assets/photos/photo-158.jpg",
+    "location": "Jeonju Hanok Village · AI scene",
+    "box": [
+      0.3938294061341573,
+      0.19912790681379988,
+      0.3321234021868025,
+      0.10319767543247771
+    ],
+    "signText": "순대국",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_159",
+    "cat": "shopping",
+    "korean": "판매",
+    "meaning": "Sale",
+    "roman": "panmae",
+    "level": "medium",
+    "photo": "assets/photos/photo-159.jpg",
+    "location": "Jeju coast · AI scene",
+    "box": [
+      0.5067977718902188,
+      0.1793830581536069,
+      0.285395131792341,
+      0.14802528381347657
+    ],
+    "signText": "판매",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_160",
+    "cat": "public",
+    "korean": "쓰레기",
+    "meaning": "Rubbish",
+    "roman": "sseuregi",
+    "level": "medium",
+    "photo": "assets/photos/photo-160.jpg",
+    "location": "Ikseon-dong · AI scene",
+    "box": [
+      0.5734382299809059,
+      0.4037913408775178,
+      0.13182559694562646,
+      0.042410118920462425
+    ],
+    "signText": "이곳은 쓰레기를 버리는 곳이 아닙니다",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_161",
+    "cat": "shopping",
+    "korean": "약국",
+    "meaning": "Pharmacy",
+    "roman": "yakguk",
+    "level": "low",
+    "photo": "assets/photos/photo-161.jpg",
+    "location": "Myeongdong · AI scene",
+    "box": [
+      0.4374999954586938,
+      0.12916667046340224,
+      0.3645833424159459,
+      0.20011904035295758
+    ],
+    "signText": "약국",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_162",
+    "cat": "food",
+    "korean": "삼겹살",
+    "meaning": "Pork belly",
+    "roman": "samgyeopsal",
+    "level": "medium",
+    "photo": "assets/photos/photo-162.jpg",
+    "location": "Seongsu · AI scene",
+    "box": [
+      0.36458334027550104,
+      0.15416666485014419,
+      0.35416665758405413,
+      0.17083333696637826
+    ],
+    "signText": "삼겹살",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_163",
+    "cat": "shopping",
+    "korean": "은행",
+    "meaning": "Bank",
+    "roman": "eunhaeng",
+    "level": "low",
+    "photo": "assets/photos/photo-163.jpg",
+    "location": "Insadong · AI scene",
+    "box": [
+      0.4957396144793963,
+      0.2641353551203427,
+      0.18813701357160295,
+      0.10316321781703408
+    ],
+    "signText": "은행",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_164",
+    "cat": "food",
+    "korean": "국수",
+    "meaning": "Noodles",
+    "roman": "guksu",
+    "level": "low",
+    "photo": "assets/photos/photo-164.jpg",
+    "location": "Gwangjang Market · AI scene",
+    "box": [
+      0.3593749988020834,
+      0.1500000016776336,
+      0.35937500000000006,
+      0.14166666303362174
+    ],
+    "signText": "국수",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_165",
+    "cat": "food",
+    "korean": "갈비탕",
+    "meaning": "Short rib soup",
+    "roman": "galbitang",
+    "level": "medium",
+    "photo": "assets/photos/photo-165.jpg",
+    "location": "Hongdae · AI scene",
+    "box": [
+      0.4264972831899966,
+      0.14214285831436713,
+      0.3357531683785575,
+      0.12093853541782928
+    ],
+    "signText": "갈비탕",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_166",
+    "cat": "transport",
+    "korean": "부산",
+    "meaning": "Busan",
+    "roman": "busan",
+    "level": "low",
+    "photo": "assets/photos/photo-166.jpg",
+    "location": "Haeundae · AI scene",
+    "box": [
+      0.35170372116644455,
+      0.2735691425879736,
+      0.18388338088989253,
+      0.06603330884660985
+    ],
+    "signText": "부산",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_167",
+    "cat": "safety",
+    "korean": "소화기",
+    "meaning": "Fire extinguisher",
+    "roman": "sohwagi",
+    "level": "high",
+    "photo": "assets/photos/photo-167.jpg",
+    "location": "Nampo-dong · AI scene",
+    "box": [
+      0.5312904392692701,
+      0.1506918666277277,
+      0.2297164916992187,
+      0.07626444680350164
+    ],
+    "signText": "소화기",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_168",
+    "cat": "public",
+    "korean": "센터",
+    "meaning": "Centre",
+    "roman": "senteo",
+    "level": "medium",
+    "photo": "assets/photos/photo-168.jpg",
+    "location": "Jeonju Hanok Village · AI scene",
+    "box": [
+      0.45580169587039143,
+      0.28233918293471416,
+      0.22942096165248327,
+      0.09070127759660984
+    ],
+    "signText": "센터",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_169",
+    "cat": "food",
+    "korean": "커피",
+    "meaning": "Coffee",
+    "roman": "keopi",
+    "level": "low",
+    "photo": "assets/photos/photo-169.jpg",
+    "location": "Jeju coast · AI scene",
+    "box": [
+      0.4791288586140334,
+      0.19186046283506475,
+      0.20326678412301202,
+      0.09599668230329239
+    ],
+    "signText": "커피",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_170",
+    "cat": "public",
+    "korean": "전화",
+    "meaning": "Telephone",
+    "roman": "jeonhwa",
+    "level": "low",
+    "photo": "assets/photos/photo-170.jpg",
+    "location": "Ikseon-dong · AI scene",
+    "box": [
+      0.47,
+      0.205,
+      0.235,
+      0.1
+    ],
+    "signText": "전화",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_171",
+    "cat": "stays",
+    "korean": "공원",
+    "meaning": "Park",
+    "roman": "gongwon",
+    "level": "low",
+    "photo": "assets/photos/photo-171.jpg",
+    "location": "Myeongdong · AI scene",
+    "box": [
+      0.42468240154633685,
+      0.19331395288311137,
+      0.30852993556431363,
+      0.10319767543247771
+    ],
+    "signText": "공원",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_172",
+    "cat": "stays",
+    "korean": "범어사",
+    "meaning": "Beomeosa Temple",
+    "roman": "beomeosa",
+    "level": "high",
+    "photo": "assets/photos/photo-172.jpg",
+    "location": "Beomeosa · AI scene",
+    "box": [
+      0.36116152150983033,
+      0.2250000004954622,
+      0.4083484649658203,
+      0.15581395285470145
+    ],
+    "signText": "범어사",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_173",
+    "cat": "stays",
+    "korean": "미술관",
+    "meaning": "Art museum",
+    "roman": "misulgwan",
+    "level": "medium",
+    "photo": "assets/photos/photo-173.jpg",
+    "location": "Insadong · AI scene",
+    "box": [
+      0.4591651555972766,
+      0.1800000016475436,
+      0.37386569976806644,
+      0.12523255484444762
+    ],
+    "signText": "미술관",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_174",
+    "cat": "public",
+    "korean": "국제금융센터",
+    "meaning": "International finance centre",
+    "roman": "gukjegeumyungsenteo",
+    "level": "high",
+    "photo": "assets/photos/photo-174.jpg",
+    "location": "Gwangjang Market · AI scene",
+    "box": [
+      0.34242743342472964,
+      0.14363884935258187,
+      0.5260984693254744,
+      0.18066005706787103
+    ],
+    "signText": "국제금융센터",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_175",
+    "cat": "shopping",
+    "korean": "약국",
+    "meaning": "Pharmacy",
+    "roman": "yakguk",
+    "level": "low",
+    "photo": "assets/photos/photo-175.jpg",
+    "location": "Hongdae · AI scene",
+    "box": [
+      0.48647695585378486,
+      0.16757586045009476,
+      0.3308624540056501,
+      0.1932749394008091
+    ],
+    "signText": "약국",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_176",
+    "cat": "transport",
+    "korean": "부산",
+    "meaning": "Busan",
+    "roman": "busan",
+    "level": "low",
+    "photo": "assets/photos/photo-176.jpg",
+    "location": "Haeundae · AI scene",
+    "box": [
+      0.39382939981880927,
+      0.17999999992211424,
+      0.2123411996023996,
+      0.08598837171282092
+    ],
+    "signText": "부산",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_177",
+    "cat": "public",
+    "korean": "종합운동장",
+    "meaning": "Sports complex",
+    "roman": "jonghabundongjang",
+    "level": "high",
+    "photo": "assets/photos/photo-177.jpg",
+    "location": "Nampo-dong · AI scene",
+    "box": [
+      0.3847550042576654,
+      0.2671428571428571,
+      0.38475497109549384,
+      0.06285714285714294
+    ],
+    "signText": "종합운동장",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_178",
+    "cat": "transport",
+    "korean": "서울",
+    "meaning": "Seoul",
+    "roman": "seoul",
+    "level": "low",
+    "photo": "assets/photos/photo-178.jpg",
+    "location": "Jeonju Hanok Village · AI scene",
+    "box": [
+      0.4791288542747788,
+      0.2107142845296066,
+      0.18471043450491764,
+      0.08434385572160985
+    ],
+    "signText": "서울",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_179",
+    "cat": "transport",
+    "korean": "버스",
+    "meaning": "Bus",
+    "roman": "beoseu",
+    "level": "low",
+    "photo": "assets/photos/photo-179.jpg",
+    "location": "Jeju coast · AI scene",
+    "box": [
+      0.4954627973205017,
+      0.200581395298434,
+      0.15426496778215681,
+      0.0625
+    ],
+    "signText": "버스",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_180",
+    "cat": "transport",
+    "korean": "부산",
+    "meaning": "Busan",
+    "roman": "busan",
+    "level": "low",
+    "photo": "assets/photos/photo-180.jpg",
+    "location": "Ikseon-dong · AI scene",
+    "box": [
+      0.5027223207244979,
+      0.1947674435080088,
+      0.17942053931100033,
+      0.09594684055873326
+    ],
+    "signText": "부산",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_181",
+    "cat": "public",
+    "korean": "대학",
+    "meaning": "University",
+    "roman": "daehak",
+    "level": "medium",
+    "photo": "assets/photos/photo-181.jpg",
+    "location": "Myeongdong · AI scene",
+    "box": [
+      0.5099818496889662,
+      0.27761628121423865,
+      0.19056261607578817,
+      0.0973837171282087
+    ],
+    "signText": "대학",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_182",
+    "cat": "transport",
+    "korean": "방면",
+    "meaning": "Towards",
+    "roman": "bangmyeon",
+    "level": "medium",
+    "photo": "assets/photos/photo-182.jpg",
+    "location": "Seongsu · AI scene",
+    "box": [
+      0.5823660736786197,
+      0.17285714385240114,
+      0.1308825629098075,
+      0.048073087419782445
+    ],
+    "signText": "토성동 방면 / 5 6 7 8 →",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_183",
+    "cat": "stays",
+    "korean": "해수욕장",
+    "meaning": "Beach (swimming area)",
+    "roman": "haesuyokjang",
+    "level": "high",
+    "photo": "assets/photos/photo-183.jpg",
+    "location": "Insadong · AI scene",
+    "box": [
+      0.3935807323743327,
+      0.22604565696746604,
+      0.4324392591203962,
+      0.10023426600864949
+    ],
+    "signText": "해수욕장",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_184",
+    "cat": "public",
+    "korean": "병원",
+    "meaning": "Hospital",
+    "roman": "byeongwon",
+    "level": "low",
+    "photo": "assets/photos/photo-184.jpg",
+    "location": "Gwangjang Market · AI scene",
+    "box": [
+      0.43683036168416334,
+      0.09571428571428575,
+      0.30796130044119696,
+      0.18785714285714283
+    ],
+    "signText": "병원",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_185",
+    "cat": "public",
+    "korean": "병원",
+    "meaning": "Hospital",
+    "roman": "byeongwon",
+    "level": "low",
+    "photo": "assets/photos/photo-185.jpg",
+    "location": "Hongdae · AI scene",
+    "box": [
+      0.5144250001077249,
+      0.10537134732503295,
+      0.29238091877528594,
+      0.16747804369245256
+    ],
+    "signText": "병원",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_186",
+    "cat": "safety",
+    "korean": "안전",
+    "meaning": "Safety",
+    "roman": "anjeon",
+    "level": "medium",
+    "photo": "assets/photos/photo-186.jpg",
+    "location": "Haeundae · AI scene",
+    "box": [
+      0.40794608559067475,
+      0.3434458624414466,
+      0.2370904105050224,
+      0.08243195669991632
+    ],
+    "signText": "안전",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_187",
+    "cat": "public",
+    "korean": "센터",
+    "meaning": "Centre",
+    "roman": "senteo",
+    "level": "medium",
+    "photo": "assets/photos/photo-187.jpg",
+    "location": "Nampo-dong · AI scene",
+    "box": [
+      0.6632414527679077,
+      0.22516888123881462,
+      0.23113994598388665,
+      0.11447085244315014
+    ],
+    "signText": "센터",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_188",
+    "cat": "public",
+    "korean": "안내",
+    "meaning": "Information / guidance",
+    "roman": "annae",
+    "level": "medium",
+    "photo": "assets/photos/photo-188.jpg",
+    "location": "Jeonju Hanok Village · AI scene",
+    "box": [
+      0.6557229733568645,
+      0.17630235477622458,
+      0.11768118994576593,
+      0.058831781659807514
+    ],
+    "signText": "열차시각안내",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_189",
+    "cat": "transport",
+    "korean": "부산",
+    "meaning": "Busan",
+    "roman": "busan",
+    "level": "low",
+    "photo": "assets/photos/photo-189.jpg",
+    "location": "Jeju coast · AI scene",
+    "box": [
+      0.39382939669192435,
+      0.2063953480946541,
+      0.38838476453508647,
+      0.08146179471697135
+    ],
+    "signText": "부산",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_190",
+    "cat": "transport",
+    "korean": "버스",
+    "meaning": "Bus",
+    "roman": "beoseu",
+    "level": "low",
+    "photo": "assets/photos/photo-190.jpg",
+    "location": "Ikseon-dong · AI scene",
+    "box": [
+      0.4428312172050401,
+      0.1875,
+      0.13430126735142306,
+      0.05535714285714288
+    ],
+    "signText": "버스",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_191",
+    "cat": "public",
+    "korean": "안내",
+    "meaning": "Information / guidance",
+    "roman": "annae",
+    "level": "medium",
+    "photo": "assets/photos/photo-191.jpg",
+    "location": "Myeongdong · AI scene",
+    "box": [
+      0.5287167141608261,
+      0.18176822273779658,
+      0.25970366341727114,
+      0.10376658848353792
+    ],
+    "signText": "안내",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_192",
+    "cat": "transport",
+    "korean": "나가는 곳",
+    "meaning": "Way out",
+    "roman": "naganeun got",
+    "level": "medium",
+    "photo": "assets/photos/photo-192.jpg",
+    "location": "Seongsu · AI scene",
+    "box": [
+      0.3532145818579776,
+      0.18353972273133157,
+      0.33693907601492745,
+      0.0756944383893694
+    ],
+    "signText": "나가는 곳",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_193",
+    "cat": "transport",
+    "korean": "역",
+    "meaning": "Station",
+    "roman": "yeok",
+    "level": "low",
+    "photo": "assets/photos/photo-193.jpg",
+    "location": "Insadong · AI scene",
+    "box": [
+      0.7011160714285715,
+      0.2064285714285714,
+      0.06830357142857135,
+      0.07285714285714295
+    ],
+    "signText": "일광 / 당역종착",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_194",
+    "cat": "safety",
+    "korean": "소화기",
+    "meaning": "Fire extinguisher",
+    "roman": "sohwagi",
+    "level": "high",
+    "photo": "assets/photos/photo-194.jpg",
+    "location": "Gwangjang Market · AI scene",
+    "box": [
+      0.5898366645669683,
+      0.1918604655598486,
+      0.17604355130876814,
+      0.05385381971086767
+    ],
+    "signText": "소화기",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_195",
+    "cat": "transport",
+    "korean": "종합버스터미널",
+    "meaning": "Bus terminal",
+    "roman": "jonghabbeoseuteomineol",
+    "level": "high",
+    "photo": "assets/photos/photo-195.jpg",
+    "location": "Hongdae · AI scene",
+    "box": [
+      0.39564427342806424,
+      0.19186046441533522,
+      0.4283121653965541,
+      0.06104651314871645
+    ],
+    "signText": "종합버스터미널",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_196",
+    "cat": "public",
+    "korean": "병원",
+    "meaning": "Hospital",
+    "roman": "byeongwon",
+    "level": "low",
+    "photo": "assets/photos/photo-196.jpg",
+    "location": "Haeundae · AI scene",
+    "box": [
+      0.5094282418261411,
+      0.22958664381987348,
+      0.26780602591378344,
+      0.09512856619698662
+    ],
+    "signText": "병원",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_197",
+    "cat": "transport",
+    "korean": "역",
+    "meaning": "Station",
+    "roman": "yeok",
+    "level": "low",
+    "photo": "assets/photos/photo-197.jpg",
+    "location": "Nampo-dong · AI scene",
+    "box": [
+      0.5553539021415608,
+      0.2267441860465116,
+      0.10163339342286748,
+      0.07703488341279074
+    ],
+    "signText": "역",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_198",
+    "cat": "public",
+    "korean": "병원",
+    "meaning": "Hospital",
+    "roman": "byeongwon",
+    "level": "low",
+    "photo": "assets/photos/photo-198.jpg",
+    "location": "Jeonju Hanok Village · AI scene",
+    "box": [
+      0.41666666250596923,
+      0.20416666536296468,
+      0.31335566384451735,
+      0.1336904798235211
+    ],
+    "signText": "병원",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_199",
+    "cat": "transport",
+    "korean": "계단",
+    "meaning": "Stairs",
+    "roman": "gyedan",
+    "level": "low",
+    "photo": "assets/photos/photo-199.jpg",
+    "location": "Jeju coast · AI scene",
+    "box": [
+      0.6384517678280722,
+      0.13009906963767903,
+      0.07991769654410219,
+      0.057527640206473274
+    ],
+    "signText": "이동식 피난계단 사용 안내",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_200",
+    "cat": "shopping",
+    "korean": "도장",
+    "meaning": "Personal seal",
+    "roman": "dojang",
+    "level": "medium",
+    "photo": "assets/photos/photo-200.jpg",
+    "location": "Ikseon-dong · AI scene",
+    "box": [
+      0.47436102917476847,
+      0.17787003382310917,
+      0.2818597793579101,
+      0.11650100708007827
+    ],
+    "signText": "도장",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_201",
+    "cat": "food",
+    "korean": "물",
+    "meaning": "Water",
+    "roman": "mul",
+    "level": "low",
+    "photo": "assets/photos/photo-201.jpg",
+    "location": "Myeongdong · AI scene",
+    "box": [
+      0.4537205083992741,
+      0.13517441860465118,
+      0.14882032608348456,
+      0.11191860420348831
+    ],
+    "signText": "물",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_202",
+    "cat": "public",
+    "korean": "구청",
+    "meaning": "District office",
+    "roman": "gucheong",
+    "level": "medium",
+    "photo": "assets/photos/photo-202.jpg",
+    "location": "Seongsu · AI scene",
+    "box": [
+      0.39382939606010986,
+      0.2192857142857143,
+      0.25045373099190854,
+      0.14142857142857146
+    ],
+    "signText": "구청",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_203",
+    "cat": "public",
+    "korean": "연구원",
+    "meaning": "Research institute",
+    "roman": "yeonguwon",
+    "level": "high",
+    "photo": "assets/photos/photo-203.jpg",
+    "location": "Insadong · AI scene",
+    "box": [
+      0.3938294006320837,
+      0.19476744185230543,
+      0.35027223314557754,
+      0.10465116228376126
+    ],
+    "signText": "연구원",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_204",
+    "cat": "stays",
+    "korean": "관광",
+    "meaning": "Sightseeing",
+    "roman": "gwangwang",
+    "level": "medium",
+    "photo": "assets/photos/photo-204.jpg",
+    "location": "Gwangjang Market · AI scene",
+    "box": [
+      0.31941923710295317,
+      0.15552325662051247,
+      0.33030853271484373,
+      0.1280481719970703
+    ],
+    "signText": "관광",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_205",
+    "cat": "food",
+    "korean": "포장",
+    "meaning": "Takeaway",
+    "roman": "pojang",
+    "level": "low",
+    "photo": "assets/photos/photo-205.jpg",
+    "location": "Hongdae · AI scene",
+    "box": [
+      0.36458332965340523,
+      0.15416666719551286,
+      0.3177083424159459,
+      0.13749999999999996
+    ],
+    "signText": "포장",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_206",
+    "cat": "food",
+    "korean": "식사",
+    "meaning": "Meal",
+    "roman": "siksa",
+    "level": "low",
+    "photo": "assets/photos/photo-206.jpg",
+    "location": "Haeundae · AI scene",
+    "box": [
+      0.3974591601792887,
+      0.1613372066409089,
+      0.25045373099190843,
+      0.11651993887765066
+    ],
+    "signText": "식사",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_207",
+    "cat": "safety",
+    "korean": "주의",
+    "meaning": "Caution",
+    "roman": "juui",
+    "level": "medium",
+    "photo": "assets/photos/photo-207.jpg",
+    "location": "Nampo-dong · AI scene",
+    "box": [
+      0.7342247931605986,
+      0.43794676632805796,
+      0.125369085584368,
+      0.05894333430698939
+    ],
+    "signText": "나무에 손상이 가지 않도록 각별히 주의",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_208",
+    "cat": "public",
+    "korean": "오후",
+    "meaning": "Afternoon / PM",
+    "roman": "ohu",
+    "level": "low",
+    "photo": "assets/photos/photo-208.jpg",
+    "location": "Seoul · AI scene",
+    "box": [
+      0.6775269532968397,
+      0.4662832579281011,
+      0.07720834187098913,
+      0.056081891741071366
+    ],
+    "signText": "청소년 이용가능시간 / 오전 09:00 ~ 오후 10:00",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_209",
+    "cat": "safety",
+    "korean": "금지",
+    "meaning": "Prohibited",
+    "roman": "geumji",
+    "level": "medium",
+    "photo": "assets/photos/photo-209.jpg",
+    "location": "Jeju coast · AI scene",
+    "box": [
+      0.3684210529314224,
+      0.4084302300354423,
+      0.27949183327811106,
+      0.11046512058803015
+    ],
+    "signText": "금지",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_210",
+    "cat": "food",
+    "korean": "빵",
+    "meaning": "Bread",
+    "roman": "ppang",
+    "level": "low",
+    "photo": "assets/photos/photo-210.jpg",
+    "location": "Ikseon-dong · AI scene",
+    "box": [
+      0.5027223233860513,
+      0.19040697674418605,
+      0.14337567955665032,
+      0.15261627797965116
+    ],
+    "signText": "빵",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_211",
+    "cat": "shopping",
+    "korean": "광고",
+    "meaning": "Advertisement",
+    "roman": "gwanggo",
+    "level": "medium",
+    "photo": "assets/photos/photo-211.jpg",
+    "location": "Myeongdong · AI scene",
+    "box": [
+      0.3938293993866797,
+      0.20203488337068976,
+      0.33030853271484373,
+      0.11367940085274841
+    ],
+    "signText": "광고",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_212",
+    "cat": "transport",
+    "korean": "마산",
+    "meaning": "Masan",
+    "roman": "masan",
+    "level": "medium",
+    "photo": "assets/photos/photo-212.jpg",
+    "location": "Seongsu · AI scene",
+    "box": [
+      0.3938294015383423,
+      0.12642856904783528,
+      0.3233580998011997,
+      0.09886213030133928
+    ],
+    "signText": "마산",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_213",
+    "cat": "transport",
+    "korean": "도로",
+    "meaning": "Road",
+    "roman": "doro",
+    "level": "low",
+    "photo": "assets/photos/photo-213.jpg",
+    "location": "Insadong · AI scene",
+    "box": [
+      0.3611615247048953,
+      0.11918604595063165,
+      0.11138311794825967,
+      0.050872094290597136
+    ],
+    "signText": "도로 불편신고 / 080-523-1111",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_214",
+    "cat": "transport",
+    "korean": "장산",
+    "meaning": "Jangsan",
+    "roman": "jangsan",
+    "level": "medium",
+    "photo": "assets/photos/photo-214.jpg",
+    "location": "Gwangjang Market · AI scene",
+    "box": [
+      0.5087053570237413,
+      0.2398255805615045,
+      0.20998792648315434,
+      0.07122093200683599
+    ],
+    "signText": "장산",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_215",
+    "cat": "transport",
+    "korean": "버스",
+    "meaning": "Bus",
+    "roman": "beoseu",
+    "level": "low",
+    "photo": "assets/photos/photo-215.jpg",
+    "location": "Hongdae · AI scene",
+    "box": [
+      0.39927404885689555,
+      0.21071428571428574,
+      0.2014519010271345,
+      0.07428571428571418
+    ],
+    "signText": "버스",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_216",
+    "cat": "public",
+    "korean": "촬영",
+    "meaning": "Filming / photography",
+    "roman": "chwaryeong",
+    "level": "medium",
+    "photo": "assets/photos/photo-216.jpg",
+    "location": "Haeundae · AI scene",
+    "box": [
+      0.5484375,
+      0.475,
+      0.0920758928571428,
+      0.03928571428571426
+    ],
+    "signText": "이 시설물(장비)의 무단 사진 촬영을 금함",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_217",
+    "cat": "transport",
+    "korean": "갈아타는 곳",
+    "meaning": "Transfer",
+    "roman": "garataneun got",
+    "level": "high",
+    "photo": "assets/photos/photo-217.jpg",
+    "location": "Nampo-dong · AI scene",
+    "box": [
+      0.46885704999445504,
+      0.2373619548452348,
+      0.3361229624067034,
+      0.06333254132952015
+    ],
+    "signText": "3 / 갈아타는 곳",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_218",
+    "cat": "transport",
+    "korean": "부산",
+    "meaning": "Busan",
+    "roman": "busan",
+    "level": "low",
+    "photo": "assets/photos/photo-218.jpg",
+    "location": "Jeonju Hanok Village · AI scene",
+    "box": [
+      0.4410163342355006,
+      0.25142857142857145,
+      0.17081402369907916,
+      0.07285714285714284
+    ],
+    "signText": "부산",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_219",
+    "cat": "transport",
+    "korean": "안동",
+    "meaning": "Andong",
+    "roman": "andong",
+    "level": "medium",
+    "photo": "assets/photos/photo-219.jpg",
+    "location": "Jeju coast · AI scene",
+    "box": [
+      0.5190562643226171,
+      0.20494186046273033,
+      0.20728302001953125,
+      0.08866279057094029
+    ],
+    "signText": "안동",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_220",
+    "cat": "stays",
+    "korean": "해수욕장",
+    "meaning": "Beach (swimming area)",
+    "roman": "haesuyokjang",
+    "level": "high",
+    "photo": "assets/photos/photo-220.jpg",
+    "location": "Ikseon-dong · AI scene",
+    "box": [
+      0.2740472015003781,
+      0.18285714188253976,
+      0.5698729378836496,
+      0.12818937029157373
+    ],
+    "signText": "해수욕장",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_221",
+    "cat": "transport",
+    "korean": "신해운대",
+    "meaning": "Sinhaeundae",
+    "roman": "sinhaeundae",
+    "level": "high",
+    "photo": "assets/photos/photo-221.jpg",
+    "location": "Myeongdong · AI scene",
+    "box": [
+      0.3887274586156794,
+      0.24524916336350788,
+      0.3213936260768346,
+      0.09575110299246647
+    ],
+    "signText": "신해운대",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_222",
+    "cat": "transport",
+    "korean": "지게골",
+    "meaning": "Jigegol",
+    "roman": "jigegol",
+    "level": "medium",
+    "photo": "assets/photos/photo-222.jpg",
+    "location": "Seongsu · AI scene",
+    "box": [
+      0.457,
+      0.225,
+      0.065,
+      0.165
+    ],
+    "signText": "지게골",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_223",
+    "cat": "public",
+    "korean": "이용안내",
+    "meaning": "Usage instructions",
+    "roman": "iyongannae",
+    "level": "high",
+    "photo": "assets/photos/photo-223.jpg",
+    "location": "Insadong · AI scene",
+    "box": [
+      0.5020112618898912,
+      0.25653572671684743,
+      0.20640935216631218,
+      0.04929371425083706
+    ],
+    "signText": "이용안내",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_224",
+    "cat": "transport",
+    "korean": "타는 곳",
+    "meaning": "Boarding area",
+    "roman": "taneun got",
+    "level": "medium",
+    "photo": "assets/photos/photo-224.jpg",
+    "location": "Gwangjang Market · AI scene",
+    "box": [
+      0.44775843329185555,
+      0.2932873954260554,
+      0.4438660757882254,
+      0.08784381321498325
+    ],
+    "signText": "타는 곳",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_225",
+    "cat": "transport",
+    "korean": "갈아타는 곳",
+    "meaning": "Transfer",
+    "roman": "garataneun got",
+    "level": "high",
+    "photo": "assets/photos/photo-225.jpg",
+    "location": "Hongdae · AI scene",
+    "box": [
+      0.3928178127615833,
+      0.21472764654857313,
+      0.36104443413870674,
+      0.07358910969325472
+    ],
+    "signText": "갈아타는 곳",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_226",
+    "cat": "public",
+    "korean": "센터",
+    "meaning": "Centre",
+    "roman": "senteo",
+    "level": "medium",
+    "photo": "assets/photos/photo-226.jpg",
+    "location": "Haeundae · AI scene",
+    "box": [
+      0.5081503770141993,
+      0.19793897953773065,
+      0.23874376841953815,
+      0.10655264173235213
+    ],
+    "signText": "센터",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_227",
+    "cat": "transport",
+    "korean": "에스컬레이터",
+    "meaning": "Escalator",
+    "roman": "eseukalleiteo",
+    "level": "high",
+    "photo": "assets/photos/photo-227.jpg",
+    "location": "Nampo-dong · AI scene",
+    "box": [
+      0.41597069751554494,
+      0.13047659899942776,
+      0.353087534223284,
+      0.07509634017944333
+    ],
+    "signText": "에스컬레이터 / 정비안내 / 계단을 이용하여 주시기 바랍니다",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_228",
+    "cat": "public",
+    "korean": "안내",
+    "meaning": "Information / guidance",
+    "roman": "annae",
+    "level": "medium",
+    "photo": "assets/photos/photo-228.jpg",
+    "location": "Jeonju Hanok Village · AI scene",
+    "box": [
+      0.5398948972159648,
+      0.22696278927378932,
+      0.22238535199846543,
+      0.13540288652692523
+    ],
+    "signText": "안내",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_229",
+    "cat": "public",
+    "korean": "센터",
+    "meaning": "Centre",
+    "roman": "senteo",
+    "level": "medium",
+    "photo": "assets/photos/photo-229.jpg",
+    "location": "Jeju coast · AI scene",
+    "box": [
+      0.4699670341294923,
+      0.24115796656350885,
+      0.2691797256469726,
+      0.0951754651750838
+    ],
+    "signText": "센터",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_230",
+    "cat": "transport",
+    "korean": "안산",
+    "meaning": "Ansan",
+    "roman": "ansan",
+    "level": "medium",
+    "photo": "assets/photos/photo-230.jpg",
+    "location": "Ikseon-dong · AI scene",
+    "box": [
+      0.2813067143361984,
+      0.2192857142857143,
+      0.19056261607578828,
+      0.07000000000000006
+    ],
+    "signText": "안산",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_231",
+    "cat": "transport",
+    "korean": "강동",
+    "meaning": "Gangdong",
+    "roman": "gangdong",
+    "level": "medium",
+    "photo": "assets/photos/photo-231.jpg",
+    "location": "Myeongdong · AI scene",
+    "box": [
+      0.531760435168889,
+      0.2034883715506417,
+      0.1806279591151646,
+      0.061046513148716564
+    ],
+    "signText": "강동",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_232",
+    "cat": "public",
+    "korean": "입구",
+    "meaning": "Entrance",
+    "roman": "ipgu",
+    "level": "low",
+    "photo": "assets/photos/photo-232.jpg",
+    "location": "Seongsu · AI scene",
+    "box": [
+      0.46279491966634306,
+      0.2848837211919759,
+      0.1578947339739118,
+      0.06831395285470154
+    ],
+    "signText": "입구",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_233",
+    "cat": "public",
+    "korean": "시청",
+    "meaning": "City hall",
+    "roman": "sicheong",
+    "level": "medium",
+    "photo": "assets/photos/photo-233.jpg",
+    "location": "Insadong · AI scene",
+    "box": [
+      0.38974487515184697,
+      0.22925723454220526,
+      0.2625037057059152,
+      0.14887464250837046
+    ],
+    "signText": "시청",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_234",
+    "cat": "safety",
+    "korean": "비상",
+    "meaning": "Emergency",
+    "roman": "bisang",
+    "level": "high",
+    "photo": "assets/photos/photo-234.jpg",
+    "location": "Gwangjang Market · AI scene",
+    "box": [
+      0.556004639033306,
+      0.17720319753364389,
+      0.09730683054242817,
+      0.05678133828299381
+    ],
+    "signText": "휴대용비상조명등",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_235",
+    "cat": "public",
+    "korean": "시청",
+    "meaning": "City hall",
+    "roman": "sicheong",
+    "level": "medium",
+    "photo": "assets/photos/photo-235.jpg",
+    "location": "Hongdae · AI scene",
+    "box": [
+      0.5068021485691747,
+      0.27381186607280195,
+      0.18236872809273863,
+      0.08028376443045482
+    ],
+    "signText": "시청",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_236",
+    "cat": "shopping",
+    "korean": "시장",
+    "meaning": "Market",
+    "roman": "sijang",
+    "level": "low",
+    "photo": "assets/photos/photo-236.jpg",
+    "location": "Haeundae · AI scene",
+    "box": [
+      0.35353520507255437,
+      0.20491689443909955,
+      0.4270945957728794,
+      0.21608980451311388
+    ],
+    "signText": "시장",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_237",
+    "cat": "transport",
+    "korean": "공항",
+    "meaning": "Airport",
+    "roman": "gonghang",
+    "level": "low",
+    "photo": "assets/photos/photo-237.jpg",
+    "location": "Nampo-dong · AI scene",
+    "box": [
+      0.6333938335764909,
+      0.16569767552398984,
+      0.2196007183619908,
+      0.09011627742222383
+    ],
+    "signText": "공항",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_238",
+    "cat": "transport",
+    "korean": "서울",
+    "meaning": "Seoul",
+    "roman": "seoul",
+    "level": "low",
+    "photo": "assets/photos/photo-238.jpg",
+    "location": "Jeonju Hanok Village · AI scene",
+    "box": [
+      0.39,
+      0.195,
+      0.25,
+      0.1
+    ],
+    "signText": "서울",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_239",
+    "cat": "transport",
+    "korean": "고속버스",
+    "meaning": "Express bus",
+    "roman": "gosokbeoseu",
+    "level": "high",
+    "photo": "assets/photos/photo-239.jpg",
+    "location": "Jeju coast · AI scene",
+    "box": [
+      0.4715161097218352,
+      0.1382721792970324,
+      0.2769362722124372,
+      0.07299973351614819
+    ],
+    "signText": "고속버스",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_240",
+    "cat": "transport",
+    "korean": "쌍문",
+    "meaning": "Ssangmun",
+    "roman": "ssangmun",
+    "level": "medium",
+    "photo": "assets/photos/photo-240.jpg",
+    "location": "Ikseon-dong · AI scene",
+    "box": [
+      0.5263157894703971,
+      0.15697674380584414,
+      0.23230490003313342,
+      0.08159468514578683
+    ],
+    "signText": "쌍문",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_241",
+    "cat": "transport",
+    "korean": "타는 곳",
+    "meaning": "Boarding area",
+    "roman": "taneun got",
+    "level": "medium",
+    "photo": "assets/photos/photo-241.jpg",
+    "location": "Myeongdong · AI scene",
+    "box": [
+      0.45906407037886804,
+      0.239535650658118,
+      0.3450297491891044,
+      0.07761474336896623
+    ],
+    "signText": "타는 곳",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_242",
+    "cat": "transport",
+    "korean": "갈아타는 곳",
+    "meaning": "Transfer",
+    "roman": "garataneun got",
+    "level": "high",
+    "photo": "assets/photos/photo-242.jpg",
+    "location": "Seongsu · AI scene",
+    "box": [
+      0.42987029224164053,
+      0.254711565699967,
+      0.4233810016087123,
+      0.06615826742989683
+    ],
+    "signText": "갈아타는 곳",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_243",
+    "cat": "transport",
+    "korean": "타는 곳",
+    "meaning": "Boarding area",
+    "roman": "taneun got",
+    "level": "medium",
+    "photo": "assets/photos/photo-243.jpg",
+    "location": "Insadong · AI scene",
+    "box": [
+      0.44987930360145784,
+      0.20764917299439423,
+      0.26057949066162106,
+      0.08082758222307473
+    ],
+    "signText": "타는 곳",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_244",
+    "cat": "transport",
+    "korean": "노선",
+    "meaning": "Route",
+    "roman": "noseon",
+    "level": "medium",
+    "photo": "assets/photos/photo-244.jpg",
+    "location": "Seoul · AI scene",
+    "box": [
+      0.26860254289896346,
+      0.20058139497490046,
+      0.10595102991376604,
+      0.05668604714529857
+    ],
+    "signText": "노선도 및 요금안내도",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_245",
+    "cat": "public",
+    "korean": "출입구",
+    "meaning": "Entrance / exit",
+    "roman": "churipgu",
+    "level": "medium",
+    "photo": "assets/photos/photo-245.jpg",
+    "location": "Hongdae · AI scene",
+    "box": [
+      0.49183303546425755,
+      0.26428571428571423,
+      0.3121597017560686,
+      0.09357142857142864
+    ],
+    "signText": "출입구",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_246",
+    "cat": "transport",
+    "korean": "왕십리",
+    "meaning": "Wangsimni",
+    "roman": "wangsimni",
+    "level": "high",
+    "photo": "assets/photos/photo-246.jpg",
+    "location": "Haeundae · AI scene",
+    "box": [
+      0.3938294005241758,
+      0.2557142857142858,
+      0.29009917122977125,
+      0.0714285714285714
+    ],
+    "signText": "왕십리",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_247",
+    "cat": "public",
+    "korean": "구청",
+    "meaning": "District office",
+    "roman": "gucheong",
+    "level": "medium",
+    "photo": "assets/photos/photo-247.jpg",
+    "location": "Nampo-dong · AI scene",
+    "box": [
+      0.393829398330435,
+      0.15843023183904403,
+      0.35753176552908755,
+      0.12656976972307477
+    ],
+    "signText": "구청",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_248",
+    "cat": "transport",
+    "korean": "승차권",
+    "meaning": "Travel ticket",
+    "roman": "seungchagwon",
+    "level": "high",
+    "photo": "assets/photos/photo-248.jpg",
+    "location": "Jeonju Hanok Village · AI scene",
+    "box": [
+      0.39004239419744763,
+      0.17223371800996523,
+      0.21024874278477262,
+      0.0718185642787389
+    ],
+    "signText": "승차권 발매현황",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  },
+  {
+    "id": "verified_249",
+    "cat": "transport",
+    "korean": "공항",
+    "meaning": "Airport",
+    "roman": "gonghang",
+    "level": "low",
+    "photo": "assets/photos/photo-249.jpg",
+    "location": "Jeju coast · AI scene",
+    "box": [
+      0.3938294018555654,
+      0.227857142707519,
+      0.2369741712297712,
+      0.08464285714285713
+    ],
+    "signText": "공항",
+    "reviewed_at": "2026-10-20",
+    "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
+  }
+]

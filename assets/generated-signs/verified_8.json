@@ -1,0 +1,34 @@
+{
+  "id": "verified_8",
+  "file": "assets/photos/photo-08.jpg",
+  "sha256": "5773df2c56305b9b3ef8910ea420a324db9d4ff2ca66896972ca88e1a5c59bc2",
+  "width": 1120,
+  "height": 1400,
+  "ocr": [
+    {
+      "box": [
+        0.27586207156831993,
+        0.12500000098223396,
+        0.5281306675502233,
+        0.14857142857142858
+      ],
+      "confidence": 1,
+      "text": "세탁소"
+    }
+  ],
+  "targetMatches": [
+    {
+      "box": [
+        0.27586207156831993,
+        0.12500000098223396,
+        0.5281306675502233,
+        0.14857142857142858
+      ],
+      "confidence": 1,
+      "text": "세탁소"
+    }
+  ],
+  "status": "approved",
+  "generatedFileName": "exec-d8f37dec-b858-4a7f-b7a9-60e06734f52d.png",
+  "ocrStatus": "target-detected"
+}

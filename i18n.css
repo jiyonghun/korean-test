@@ -1,0 +1,13 @@
+.language-toggle{display:inline-flex;align-items:center;justify-content:center;gap:5px;flex-shrink:0;white-space:nowrap;min-height:40px;padding:8px 10px;border:1px solid var(--line,#ddd);border-radius:12px;background:var(--paper,#fff);color:var(--ink,#151515);font:inherit;font-size:12px;cursor:pointer}
+.language-toggle .chosen{font-weight:800;text-decoration:underline;text-underline-offset:4px}
+.language-toggle:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.header-tools{display:flex;align-items:center;gap:8px}
+.welcome-language{display:flex;justify-content:flex-end;margin-bottom:12px}
+.immersive-top .header-tools{gap:5px}.immersive-top .language-toggle{padding:7px;font-size:11px}
+.sq-top{flex-wrap:wrap;gap:8px}.sq-top>.tiny{margin-left:auto}
+html[lang="ko"] .eyebrow,html[lang="ko"] .tiny,html[lang="ko"] .sheet-meta{letter-spacing:.02em}
+html[lang="ko"] .photo-home-title h1{font-size:clamp(28px,7vw,38px);word-break:keep-all;line-height:1.25}
+html[lang="ko"] .sq-question{word-break:keep-all;line-height:1.45}
+html[lang="ko"] .sub,html[lang="ko"] p{word-break:keep-all;overflow-wrap:anywhere}
+@media(max-width:350px){.immersive-top .study-brand small{display:none}.immersive-top .study-brand strong{font-size:13px}.header-tools{gap:4px}.language-toggle{padding:7px;font-size:11px}}
+

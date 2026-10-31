@@ -1,0 +1,8 @@
+{
+  "id": "verified_244",
+  "scene": "Fictional Korean bus-shelter information board with clear low-density lettering",
+  "location": "Seoul · AI scene",
+  "evidence": "노선도 및 요금안내도",
+  "prompt": "Use case: photorealistic-natural. Generate ONE vertical 4:5 full-color Korean pedestrian street photograph. Show a real-looking physical transit-information board installed at a bus shelter in a Korean market street, with pavement, shops and shelter context visible. Large main heading reads EXACTLY '노선도 및 요금안내도'. Below it make a SIMPLE clean diagram with three connected colored circular stops, labeled ONLY '출발', '환승', '도착', in large clear correct Hangul. A separate small section has ONLY the clear heading '요금안내' and a simple coin pictogram, no prices. Treat this as a simplified fictional educational sign, not an operational timetable. ABSOLUTELY NO dense station lists, tiny labels, invented syllables, gibberish, fare numbers, QR codes, route schedules, other readable text, English translation, logos, watermark, or app UI. All Korean lettering must be crisp and correct. Main sign nearly frontal, sign fully inside frame with generous margins, natural daylight and realistic materials. No text floating over the photograph; lettering belongs only to the installed board. This is a fictional Korean street scene for sign-learning.",
+  "reason": "Replace dense illegible stop labels with a clear simple educational route diagram and fare-information heading."
+}

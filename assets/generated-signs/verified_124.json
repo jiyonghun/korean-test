@@ -1,0 +1,46 @@
+{
+  "id": "verified_124",
+  "file": "assets/photos/photo-124.jpg",
+  "sha256": "171973c8fc960847edadddadfe55daf847a20e464a86e00a33d981c5cfc75b2d",
+  "width": 1120,
+  "height": 1400,
+  "ocr": [
+    {
+      "box": [
+        0.28124999785156257,
+        0.12916666706597224,
+        0.515625,
+        0.1875
+      ],
+      "confidence": 0.5,
+      "targetBox": [
+        0.28124999785156257,
+        0.12916666706597224,
+        0.515625,
+        0.1875
+      ],
+      "text": "해장국"
+    }
+  ],
+  "targetMatches": [
+    {
+      "box": [
+        0.28124999785156257,
+        0.12916666706597224,
+        0.515625,
+        0.1875
+      ],
+      "confidence": 0.5,
+      "targetBox": [
+        0.28124999785156257,
+        0.12916666706597224,
+        0.515625,
+        0.1875
+      ],
+      "text": "해장국"
+    }
+  ],
+  "status": "approved",
+  "generatedFileName": "exec-b25dd735-15e5-4063-ba40-d72cf07d2f5b.png",
+  "ocrStatus": "target-detected"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "verified_171",
+  "file": "assets/photos/photo-171.jpg",
+  "sha256": "eff466f11b314c227528236e5c0a8ebd35326fe5e3966b97cb69dca696885c58",
+  "width": 1120,
+  "height": 1400,
+  "ocr": [
+    {
+      "box": [
+        0.42468240154633685,
+        0.19331395288311137,
+        0.30852993556431363,
+        0.10319767543247771
+      ],
+      "confidence": 0.30000001192092896,
+      "text": "공 원"
+    }
+  ],
+  "targetMatches": [
+    {
+      "box": [
+        0.42468240154633685,
+        0.19331395288311137,
+        0.30852993556431363,
+        0.10319767543247771
+      ],
+      "confidence": 0.30000001192092896,
+      "text": "공 원"
+    }
+  ],
+  "status": "approved",
+  "generatedFileName": "exec-cd1d8aeb-1312-412d-872c-d0e7033c0f8e.png",
+  "ocrStatus": "target-detected"
+}
