@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "verified_1",
+    "cat": "shopping",
+    "korean": "약국",
+    "meaning": "Pharmacy",
+    "roman": "yakguk",
+    "level": "low",
+    "photoSha256": "cb91b23934be41c3714bd61c023522e3895a36cfc4018c1febf6dd79a111f6a0"
+  },
+  {
+    "id": "verified_2",
+    "cat": "public",
+    "korean": "화장실",
+    "meaning": "Restroom",
+    "roman": "hwajangsil",
+    "level": "low",
+    "photoSha256": "00c653b4bb57dd6ebfda095420a22f2203fc9d11bde79f9ed813feaa30cf7cd4"
+  },
+  {
+    "id": "verified_4",
+    "cat": "transport",
+    "korean": "역",
+    "meaning": "Station",
+    "roman": "yeok",
+    "level": "low",
+    "photoSha256": "0fed4a1f96bfe9caa6c09b349e6a8a0a9403e29ea7ad716aee9f67482735275c"
+  },
+  {
+    "id": "verified_21",
+    "cat": "transport",
+    "korean": "지하",
+    "meaning": "Underground",
+    "roman": "jiha",
+    "level": "low",
+    "photoSha256": "f0b5fe9174eecaf215849798de143de0e3e88256faf26857f5dd8c3c56d54ac4"
+  },
+  {
+    "id": "verified_6",
+    "cat": "food",
+    "korean": "커피",
+    "meaning": "Coffee",
+    "roman": "keopi",
+    "level": "low",
+    "photoSha256": "b3c52aae7d5c3ad443f4c7dc2a5c8c31f722a854eb7151c92ea569d1ca2184f2"
+  },
+  {
+    "id": "verified_8",
+    "cat": "shopping",
+    "korean": "세탁소",
+    "meaning": "Laundry / dry cleaner",
+    "roman": "setakso",
+    "level": "medium",
+    "photoSha256": "913d64a3973b540f56eea4baaaddb8e104012054a7090f62c4e9e0004cbff2cf"
+  },
+  {
+    "id": "verified_20",
+    "cat": "shopping",
+    "korean": "수선",
+    "meaning": "Clothing alterations",
+    "roman": "suseon",
+    "level": "low",
+    "photoSha256": "f7dc7b1c066c46321e0e58a074096ffe9acd3f6cd78df4847ee63730e2b2566a"
+  },
+  {
+    "id": "verified_14",
+    "cat": "shopping",
+    "korean": "건축",
+    "meaning": "Construction / architecture",
+    "roman": "geonchuk",
+    "level": "low",
+    "photoSha256": "81b08e00fbdd4765fdd5127108895411e1ab8b889efa7210249c3fabe648940d"
+  },
+  {
+    "id": "verified_16",
+    "cat": "shopping",
+    "korean": "전기",
+    "meaning": "Electrical / electricity",
+    "roman": "jeongi",
+    "level": "low",
+    "photoSha256": "35adb347d03eae315bde0c8c0bce1dc0ab3abba97a2f6e88f2a071264cb81f8f"
+  },
+  {
+    "id": "verified_17",
+    "cat": "public",
+    "korean": "태권도",
+    "meaning": "Taekwondo",
+    "roman": "taegwondo",
+    "level": "medium",
+    "photoSha256": "a4755e8d4cf507c10edb8447de563cb86f2fcafbb48e9ecb1b075dfba5abb74e"
+  },
+  {
+    "id": "verified_15",
+    "cat": "food",
+    "korean": "식당",
+    "meaning": "Restaurant",
+    "roman": "sikdang",
+    "level": "low",
+    "photoSha256": "39120b294e20eb0af06bbf161c58084459862661a9a1f56b63543750a3719e80"
+  },
+  {
+    "id": "verified_19",
+    "cat": "food",
+    "korean": "제육볶음",
+    "meaning": "Stir-fried pork",
+    "roman": "jeyukbokkeum",
+    "level": "high",
+    "photoSha256": "c7c603c6358730e469db9624e5200f2c8b6fdcad67dceb04c81ff0d35caafe08"
+  },
+  {
+    "id": "verified_27",
+    "cat": "food",
+    "korean": "커피숍",
+    "meaning": "Coffee shop",
+    "roman": "keopisyop",
+    "level": "medium",
+    "photoSha256": "d44937256815b79890d3f951d310f405be1a94cafd024615f92c0c11a8c6000b"
+  },
+  {
+    "id": "verified_28",
+    "cat": "food",
+    "korean": "베이커리",
+    "meaning": "Bakery",
+    "roman": "beikeori",
+    "level": "high",
+    "photoSha256": "263736d205c280addcbbd963be74955292bebf355fec984019f5ad01df57399f"
+  },
+  {
+    "id": "verified_13",
+    "cat": "public",
+    "korean": "학원",
+    "meaning": "Academy / private school",
+    "roman": "hagwon",
+    "level": "low",
+    "photoSha256": "c42427bd9bbbf0feeaed386d70aa7e3145ae321c5eb8da20d79e1d2f82851aaf"
+  },
+  {
+    "id": "verified_12",
+    "cat": "public",
+    "korean": "회원",
+    "meaning": "Member",
+    "roman": "hoewon",
+    "level": "low",
+    "photoSha256": "417c9ed577ba7bd9d6880d1a1139f3aade4fa6adf4c888723d8620c8c3df73e2"
+  },
+  {
+    "id": "verified_3",
+    "cat": "stays",
+    "korean": "환영합니다",
+    "meaning": "Welcome",
+    "roman": "hwanyeonghamnida",
+    "level": "high",
+    "photoSha256": "78982e3ca45506ed090d73028936bdfd166ff731b461646d01c0995a825e96f8"
+  },
+  {
+    "id": "verified_24",
+    "cat": "stays",
+    "korean": "박물관",
+    "meaning": "Museum",
+    "roman": "bangmulgwan",
+    "level": "medium",
+    "photoSha256": "a11fb65d5f1af75633641b6fe664e00cd12311f76e86dbe47cf1a4907d433f71"
+  },
+  {
+    "id": "verified_25",
+    "cat": "stays",
+    "korean": "미술관",
+    "meaning": "Art museum",
+    "roman": "misulgwan",
+    "level": "medium",
+    "photoSha256": "0ea9904750da53e25efce96ab1bcbe802a8083a48049863280e9e79561e39a72"
+  },
+  {
+    "id": "verified_22",
+    "cat": "safety",
+    "korean": "경고",
+    "meaning": "Warning",
+    "roman": "gyeonggo",
+    "level": "low",
+    "photoSha256": "3861884f6dd3f0275e3f171e10ea9b148ddd2b60ae10e64c9565808f55029e46"
+  },
+  {
+    "id": "verified_23",
+    "cat": "safety",
+    "korean": "주의",
+    "meaning": "Caution",
+    "roman": "juui",
+    "level": "low",
+    "photoSha256": "cb79c93155be4705ab3c96ddb9c51b2d68c94ffc5764a7c882a29e288af0d145"
+  },
+  {
+    "id": "verified_29",
+    "cat": "shopping",
+    "korean": "편의점",
+    "meaning": "Convenience store",
+    "roman": "pyeonuijeom",
+    "level": "low",
+    "photoSha256": "5dfa1f20bfe7fe2011f1110d3ba7b7f9d96eaf7642852c33bba3ab537a7d2b55"
+  },
+  {
+    "id": "verified_30",
+    "cat": "stays",
+    "korean": "여인숙",
+    "meaning": "Budget inn",
+    "roman": "yeoinsuk",
+    "level": "medium",
+    "photoSha256": "3b08b71bcf2139fd9199f6861daf3967c075556aa59704ce7452e3f93cc3a5ae"
+  },
+  {
+    "id": "verified_31",
+    "cat": "transport",
+    "korean": "시내",
+    "meaning": "Within the city",
+    "roman": "sinae",
+    "level": "low",
+    "photoSha256": "362cd7f177e9fb39b95374c13ef5fac8a2a8c88b0a3024c762dea48bfc360643"
+  },
+  {
+    "id": "verified_32",
+    "cat": "safety",
+    "korean": "주정차금지",
+    "meaning": "No parking or stopping",
+    "roman": "jujeongchageumji",
+    "level": "high",
+    "photoSha256": "7bca360a024df28153d4262174e80feeb45ffa1dd54de0c0bf336fded4cda5c9"
+  },
+  {
+    "id": "verified_33",
+    "cat": "transport",
+    "korean": "나가는 곳",
+    "meaning": "Way out",
+    "roman": "naganeun got",
+    "level": "high",
+    "photoSha256": "7576473f03d85f24006363fbfbf21ad90310e2231147dd57f66abd384c48426c"
+  },
+  {
+    "id": "verified_34",
+    "cat": "transport",
+    "korean": "탑승구",
+    "meaning": "Boarding gate",
+    "roman": "tapseunggu",
+    "level": "medium",
+    "photoSha256": "cb39877e66054e5069ff1313943e4b80f6f11f11a4da367c8151d5af351948c0"
+  },
+  {
+    "id": "verified_35",
+    "cat": "shopping",
+    "korean": "시장",
+    "meaning": "Market",
+    "roman": "sijang",
+    "level": "low",
+    "photoSha256": "775c5ba01af75df21e8f1bc839e90530e7b26ab39bea32b0d77ef2f0cd3de052"
+  },
+  {
+    "id": "verified_36",
+    "cat": "safety",
+    "korean": "경찰",
+    "meaning": "Police",
+    "roman": "gyeongchal",
+    "level": "low",
+    "photoSha256": "9ca957bea0daebb810c2a99ed95b4886ea91aa0bf78c74cb06aa5e49710e502c"
+  },
+  {
+    "id": "verified_37",
+    "cat": "stays",
+    "korean": "경복궁",
+    "meaning": "Gyeongbokgung Palace",
+    "roman": "gyeongbokgung",
+    "level": "medium",
+    "photoSha256": "fbae3bbc4dc98193d7c04771d422c1e584264ba83c9d0ebd08e5872be4aa476a"
+  },
+  {
+    "id": "verified_100",
+    "cat": "shopping",
+    "korean": "마트",
+    "meaning": "Supermarket",
+    "roman": "mateu",
+    "level": "low",
+    "photoSha256": "7dcc0aa0eb41e345be326ef59ca0a0e1901b82860d3b148c6776b8e65fe5f678"
+  },
+  {
+    "id": "verified_101",
+    "cat": "safety",
+    "korean": "촬영중",
+    "meaning": "Recording in progress",
+    "roman": "chwaryeongjung",
+    "level": "high",
+    "photoSha256": "dc71cb30341d39a7a1f5fcb595f165af090e13e9f74090372580fce1c4b26990"
+  },
+  {
+    "id": "verified_102",
+    "cat": "shopping",
+    "korean": "운동화",
+    "meaning": "Trainers / sneakers",
+    "roman": "undonghwa",
+    "level": "medium",
+    "photoSha256": "119e8a344187f5c296e1f4690ebc63a2af8cc8baf1487cf1f1acb6f65762556b"
+  },
+  {
+    "id": "verified_103",
+    "cat": "shopping",
+    "korean": "복권",
+    "meaning": "Lottery ticket",
+    "roman": "bokgwon",
+    "level": "medium",
+    "photoSha256": "5a04916d79ada18b17649fb09c3706b1e5172b7c9de41a39eba0fb347ae2f44a"
+  },
+  {
+    "id": "verified_104",
+    "cat": "food",
+    "korean": "삼겹살",
+    "meaning": "Pork belly",
+    "roman": "samgyeopsal",
+    "level": "medium",
+    "photoSha256": "68d1024c1f36fbf38f495944044cb6f9371350ba5ebd0fed2d1fa5a4d0f5856a"
+  },
+  {
+    "id": "verified_105",
+    "cat": "food",
+    "korean": "중화요리",
+    "meaning": "Chinese cuisine",
+    "roman": "junghwayori",
+    "level": "medium",
+    "photoSha256": "d096330262dadd32d6ca4bfa7f525dad3bc5998dfff70e2bc9c1dec4012fe536"
+  },
+  {
+    "id": "verified_106",
+    "cat": "food",
+    "korean": "일반음식점",
+    "meaning": "Licensed restaurant",
+    "roman": "ilbaneumsikjeom",
+    "level": "high",
+    "photoSha256": "ea833934112c81dafb71a429d063f7f195a2379b873477075ae3a30d95be6117"
+  },
+  {
+    "id": "verified_107",
+    "cat": "public",
+    "korean": "층",
+    "meaning": "Floor",
+    "roman": "cheung",
+    "level": "low",
+    "photoSha256": "85300e6cf43b292f38198ab7bf9a101b4cd85142514b72eae5f2f72e07efdb0b"
+  },
+  {
+    "id": "verified_108",
+    "cat": "shopping",
+    "korean": "수리",
+    "meaning": "Repair",
+    "roman": "suri",
+    "level": "medium",
+    "photoSha256": "6b2b53fa4e80ee17c8bf196c962f17245e0ec41ae035717862065ad53263139a"
+  },
+  {
+    "id": "verified_109",
+    "cat": "shopping",
+    "korean": "영업중",
+    "meaning": "Open for business",
+    "roman": "yeongeopjung",
+    "level": "medium",
+    "photoSha256": "7c6ddc13f20470e62706e8b2d7e2694f53ef84d82a246ddf2d5338a76e807026"
+  },
+  {
+    "id": "verified_110",
+    "cat": "food",
+    "korean": "순대국",
+    "meaning": "Blood sausage soup",
+    "roman": "sundaeguk",
+    "level": "medium",
+    "photoSha256": "b750238a20c5cd9cccb5da0a0106fd68ddbb649c1aa362bb6051f9d010085a1b"
+  },
+  {
+    "id": "verified_111",
+    "cat": "food",
+    "korean": "일반음식점",
+    "meaning": "Licensed restaurant",
+    "roman": "ilbaneumsikjeom",
+    "level": "high",
+    "photoSha256": "1f3e5d70fe1a078630931188d274fcee51e33f7db099443c8e68961d29b9d0b6"
+  },
+  {
+    "id": "verified_112",
+    "cat": "food",
+    "korean": "짬뽕",
+    "meaning": "Spicy seafood noodles",
+    "roman": "jjamppong",
+    "level": "medium",
+    "photoSha256": "17fba54b77936089058307f888b9fc81a2b8f3dea4beecca165d5d27fcc089c6"
+  },
+  {
+    "id": "verified_113",
+    "cat": "shopping",
+    "korean": "당구장",
+    "meaning": "Billiards hall",
+    "roman": "danggujang",
+    "level": "medium",
+    "photoSha256": "96cdd1ee395e790171c86e555f0b81938c56e4ae25f5242daca3165520015f26"
+  },
+  {
+    "id": "verified_114",
+    "cat": "food",
+    "korean": "포장",
+    "meaning": "Takeaway",
+    "roman": "pojang",
+    "level": "low",
+    "photoSha256": "66ab9c58f4e6252ed8b9c5d2a9fdbc0d226a778fd6ff2f3cdd01ddf5dd408470"
+  },
+  {
+    "id": "verified_115",
+    "cat": "shopping",
+    "korean": "철물",
+    "meaning": "Hardware",
+    "roman": "cheolmul",
+    "level": "medium",
+    "photoSha256": "4693171937057163c6ce9c0fee5fbc290cb4d09c5ab4203dba077e65771cc0ca"
+  },
+  {
+    "id": "verified_116",
+    "cat": "shopping",
+    "korean": "도장",
+    "meaning": "Personal seal",
+    "roman": "dojang",
+    "level": "medium",
+    "photoSha256": "d9b35924d5d963a9dab9ec06bbc29f80ec909191ca8fb39a7eebf4f882ae25a6"
+  },
+  {
+    "id": "verified_117",
+    "cat": "food",
+    "korean": "포장가능",
+    "meaning": "Takeaway available",
+    "roman": "pojang ganeung",
+    "level": "high",
+    "photoSha256": "c79278380edfa12594ed0dafbf8705fd825ce7244bae7d27a59a5a4ab2030e69"
+  },
+  {
+    "id": "verified_118",
+    "cat": "food",
+    "korean": "맥주",
+    "meaning": "Beer",
+    "roman": "maekju",
+    "level": "low",
+    "photoSha256": "530559c5977952faa99acf7737af56a6ded0390cb8110d81b34d5794f3ee14b9"
+  },
+  {
+    "id": "verified_119",
+    "cat": "food",
+    "korean": "한식",
+    "meaning": "Korean cuisine",
+    "roman": "hansik",
+    "level": "medium",
+    "photoSha256": "d9682efd5310610cf425baa30d6a518ddd1b153cadb736962438479f4da15aa2"
+  },
+  {
+    "id": "verified_120",
+    "cat": "shopping",
+    "korean": "책",
+    "meaning": "Book",
+    "roman": "chaek",
+    "level": "low",
+    "photoSha256": "75a20f2c03e2a05c54a0b74c58103fb6af1cc7acc477a1cc2c0e4699ce4bc795"
+  },
+  {
+    "id": "verified_121",
+    "cat": "food",
+    "korean": "무한리필",
+    "meaning": "Unlimited refills",
+    "roman": "muhanripil",
+    "level": "high",
+    "photoSha256": "11b937981fffbe0c4a5e346764a4a249be8f37b3efbdb8e3bf2551bdcba8b592"
+  },
+  {
+    "id": "verified_122",
+    "cat": "transport",
+    "korean": "길",
+    "meaning": "Road / way",
+    "roman": "gil",
+    "level": "low",
+    "photoSha256": "5c896e3dea0cf09a9bd831c2fb142d4ccbc50bb4f57835e6a385cd6cec6acde4"
+  },
+  {
+    "id": "verified_123",
+    "cat": "shopping",
+    "korean": "부동산",
+    "meaning": "Real estate",
+    "roman": "budongsan",
+    "level": "medium",
+    "photoSha256": "6682c2dc6bc03e1d964407a8b4d02836d8c536873e7e72726db4dc658d9be5b4"
+  },
+  {
+    "id": "verified_124",
+    "cat": "food",
+    "korean": "해장국",
+    "meaning": "Hangover soup",
+    "roman": "haejangguk",
+    "level": "medium",
+    "photoSha256": "d7d9621e82d553850a8e096cb72ea47c8c7f70d2e17749c8fba3e8a8abf96c19"
+  },
+  {
+    "id": "verified_125",
+    "cat": "food",
+    "korean": "삼겹살",
+    "meaning": "Pork belly",
+    "roman": "samgyeopsal",
+    "level": "medium",
+    "photoSha256": "9f0045ff3c1ddc8ccef044fc2ea06f2b9ef2ac3fc091146d919f32a503617ae8"
+  },
+  {
+    "id": "verified_126",
+    "cat": "public",
+    "korean": "출입구",
+    "meaning": "Entrance / exit",
+    "roman": "churipgu",
+    "level": "medium",
+    "photoSha256": "632ef5e9e7206e0a09ee2f9a1c9d4d33dcf664003e0097dafbabd4296bce7e99"
+  },
+  {
+    "id": "verified_127",
+    "cat": "public",
+    "korean": "입구",
+    "meaning": "Entrance",
+    "roman": "ipgu",
+    "level": "low",
+    "photoSha256": "1b27981ba730ade6d3083273fbb44ea3c5b8ffaf04592c7cdf2a4d93c34cc626"
+  },
+  {
+    "id": "verified_128",
+    "cat": "shopping",
+    "korean": "휴일",
+    "meaning": "Holiday",
+    "roman": "hyuil",
+    "level": "medium",
+    "photoSha256": "3b54fb97c9045be272b309dfd39280ba18cf30f75a1bfa674619458c6eee2e8f"
+  },
+  {
+    "id": "verified_129",
+    "cat": "stays",
+    "korean": "미술관",
+    "meaning": "Art museum",
+    "roman": "misulgwan",
+    "level": "medium",
+    "photoSha256": "eed0968586ac1b73c0e0369f173179e0661d5638a41c1e64f1a5af9ebca6174f"
+  },
+  {
+    "id": "verified_130",
+    "cat": "safety",
+    "korean": "소방",
+    "meaning": "Fire services",
+    "roman": "sobang",
+    "level": "medium",
+    "photoSha256": "97cbef2e4a9f8334cb55eb5549f8977abf1b02e4bd485e79a949f2b6e95d5cf3"
+  },
+  {
+    "id": "verified_131",
+    "cat": "public",
+    "korean": "센터",
+    "meaning": "Centre",
+    "roman": "senteo",
+    "level": "medium",
+    "photoSha256": "37ddfe32b8f1011a1f60d2320e1093966d0577a71daffe4d613c180dabed29c6"
+  },
+  {
+    "id": "verified_132",
+    "cat": "transport",
+    "korean": "나가는 곳",
+    "meaning": "Way out",
+    "roman": "naganeun got",
+    "level": "medium",
+    "photoSha256": "1168cfbcab5a7c853d0bad3b8b359e77eb575b892bb40b8928ff3992b0eb3cf7"
+  },
+  {
+    "id": "verified_133",
+    "cat": "transport",
+    "korean": "역",
+    "meaning": "Station",
+    "roman": "yeok",
+    "level": "low",
+    "photoSha256": "a275a48c7fed590adc0fd57015e71a11668a20e237f9707b2e379f90d8907fee"
+  },
+  {
+    "id": "verified_134",
+    "cat": "safety",
+    "korean": "출입금지",
+    "meaning": "No entry",
+    "roman": "churipgeumji",
+    "level": "high",
+    "photoSha256": "2c674f010e99a5581a5463323eab542315f924ef564533c59ccbb15f57b026dd"
+  },
+  {
+    "id": "verified_135",
+    "cat": "stays",
+    "korean": "관람",
+    "meaning": "Viewing / visiting",
+    "roman": "gwallam",
+    "level": "medium",
+    "photoSha256": "150c28bbd646db31e476ea33e2d1e85fce069b76bef3338007a1489db6b6cbe2"
+  },
+  {
+    "id": "verified_136",
+    "cat": "public",
+    "korean": "보관",
+    "meaning": "Storage",
+    "roman": "bogwan",
+    "level": "medium",
+    "photoSha256": "791aafd9fac6b1ed1d1f54e889627004491bfd521b2a46d6ff32ec89335de2bb"
+  },
+  {
+    "id": "verified_137",
+    "cat": "stays",
+    "korean": "문화재",
+    "meaning": "Cultural heritage",
+    "roman": "munhwajae",
+    "level": "high",
+    "photoSha256": "55a755818489e815e574c008730d1bb839419480da053d4314cf419765fc44c8"
+  },
+  {
+    "id": "verified_138",
+    "cat": "stays",
+    "korean": "문화재",
+    "meaning": "Cultural heritage",
+    "roman": "munhwajae",
+    "level": "high",
+    "photoSha256": "19fca5f8f0393a86465ffa25b6732f464249e81a84a95f40d8c0a534fdaf61cf"
+  },
+  {
+    "id": "verified_139",
+    "cat": "transport",
+    "korean": "도로",
+    "meaning": "Road",
+    "roman": "doro",
+    "level": "low",
+    "photoSha256": "08c2cc238452ca7fb789b5ea13d141035c5b1edb768a6778252c639a3e5d1ce1"
+  },
+  {
+    "id": "verified_140",
+    "cat": "food",
+    "korean": "정식",
+    "meaning": "Set meal",
+    "roman": "jeongsik",
+    "level": "medium",
+    "photoSha256": "f008e0540343aa2ca6f0e6ba8b3eb9604549dd9a0c54fe829d2aad7eb214a931"
+  },
+  {
+    "id": "verified_141",
+    "cat": "stays",
+    "korean": "문화",
+    "meaning": "Culture",
+    "roman": "munhwa",
+    "level": "medium",
+    "photoSha256": "c743f44cfffc7eed4be89332fce859138bf32a8156bc94075116899cfa5e0df2"
+  },
+  {
+    "id": "verified_142",
+    "cat": "public",
+    "korean": "안내",
+    "meaning": "Information / guidance",
+    "roman": "annae",
+    "level": "medium",
+    "photoSha256": "d95fb4360fec45f95f2f2d19f86833b6bdac12e04d9884e06d06b04b624232b9"
+  },
+  {
+    "id": "verified_143",
+    "cat": "public",
+    "korean": "학교",
+    "meaning": "School",
+    "roman": "hakgyo",
+    "level": "low",
+    "photoSha256": "950198f4547649e72d742983b2955cacf4ca1d46acc9bd549eed524c016553b3"
+  },
+  {
+    "id": "verified_144",
+    "cat": "safety",
+    "korean": "금지",
+    "meaning": "Prohibited",
+    "roman": "geumji",
+    "level": "medium",
+    "photoSha256": "7eb9b3a7257d5d8251a1d72bed8655dfa4248760cb4f9fec7fb25eaf08b916c0"
+  },
+  {
+    "id": "verified_145",
+    "cat": "transport",
+    "korean": "역",
+    "meaning": "Station",
+    "roman": "yeok",
+    "level": "low",
+    "photoSha256": "b7cd71f58533714e795c22450a9407d14b3bec726703f08977e8e908d0dce0e8"
+  },
+  {
+    "id": "verified_146",
+    "cat": "food",
+    "korean": "메뉴",
+    "meaning": "Menu",
+    "roman": "menyu",
+    "level": "low",
+    "photoSha256": "d4c0650f13de6bfc0ae6b4c3a592626e0dc133147be7fcfbe1dd7308e5e1a6c1"
+  },
+  {
+    "id": "verified_147",
+    "cat": "safety",
+    "korean": "흡연",
+    "meaning": "Smoking",
+    "roman": "heubyeon",
+    "level": "medium",
+    "photoSha256": "b4d506ac73a0df717cd622370fc50d5324653bfaf3f7c9ef65f757210c077af9"
+  },
+  {
+    "id": "verified_148",
+    "cat": "stays",
+    "korean": "환영합니다",
+    "meaning": "Welcome",
+    "roman": "hwanyeonghamnida",
+    "level": "high",
+    "photoSha256": "53ecc638d05b85be16729893a03226b54446281b29c0de98a4cbbb549c984cca"
+  },
+  {
+    "id": "verified_149",
+    "cat": "safety",
+    "korean": "소방",
+    "meaning": "Fire services",
+    "roman": "sobang",
+    "level": "medium",
+    "photoSha256": "9442cfc33b7361b80034e14e770b8d8bc925d865100c12edd44e4251f46b4a13"
+  },
+  {
+    "id": "verified_150",
+    "cat": "safety",
+    "korean": "위험",
+    "meaning": "Danger",
+    "roman": "wiheom",
+    "level": "medium",
+    "photoSha256": "749a2d20ecc6bc280b42b41864438d8d8098dea059b0a30e918b66008af8e98a"
+  },
+  {
+    "id": "verified_151",
+    "cat": "safety",
+    "korean": "조심",
+    "meaning": "Be careful",
+    "roman": "josim",
+    "level": "medium",
+    "photoSha256": "ad33b172c41bedb50e146ce0593315959d5216995d9794da57908504151f7f1f"
+  },
+  {
+    "id": "verified_152",
+    "cat": "stays",
+    "korean": "공원",
+    "meaning": "Park",
+    "roman": "gongwon",
+    "level": "low",
+    "photoSha256": "4b1f76a070575ef025797c3a7dadd9ff3734c8bfaacffe0227ce69cf0d36351a"
+  },
+  {
+    "id": "verified_153",
+    "cat": "stays",
+    "korean": "환영합니다",
+    "meaning": "Welcome",
+    "roman": "hwanyeonghamnida",
+    "level": "high",
+    "photoSha256": "20b8faa6b675d996a6b1eddcb6c415fc92fc995da55284ee3469d1fc57ea41a7"
+  },
+  {
+    "id": "verified_154",
+    "cat": "stays",
+    "korean": "예약",
+    "meaning": "Reservation",
+    "roman": "yeyak",
+    "level": "medium",
+    "photoSha256": "a64e71a0088845f7261f05de1e26d947e7b5729c4fc923c29996257cf06ba448"
+  },
+  {
+    "id": "verified_155",
+    "cat": "safety",
+    "korean": "안전",
+    "meaning": "Safety",
+    "roman": "anjeon",
+    "level": "medium",
+    "photoSha256": "26393e2421f990491ea8bd87a94c51c4946b3f8f4e040026164ddf7a3c861bc8"
+  },
+  {
+    "id": "verified_156",
+    "cat": "public",
+    "korean": "센터",
+    "meaning": "Centre",
+    "roman": "senteo",
+    "level": "medium",
+    "photoSha256": "1ca559f8a0d574153c3356e7f4937cb38df07cd3f99299574b8f4de8fbff62bf"
+  },
+  {
+    "id": "verified_157",
+    "cat": "public",
+    "korean": "병원",
+    "meaning": "Hospital",
+    "roman": "byeongwon",
+    "level": "low",
+    "photoSha256": "174673cdb9dfa49bb0b9ca7cadaea0159fa9af0a30bfb451b452085ecbf76991"
+  },
+  {
+    "id": "verified_158",
+    "cat": "food",
+    "korean": "순대국",
+    "meaning": "Blood sausage soup",
+    "roman": "sundaeguk",
+    "level": "medium",
+    "photoSha256": "7ca4e1452610e886dc4eaf524f7b4cc7d8934d39c07d0b696c34d2355a71194b"
+  },
+  {
+    "id": "verified_159",
+    "cat": "shopping",
+    "korean": "판매",
+    "meaning": "Sale",
+    "roman": "panmae",
+    "level": "medium",
+    "photoSha256": "b0959e31dc658ad354d80fb5db3e6ff2b1f33061db8fbf6b5c2705018eb95602"
+  },
+  {
+    "id": "verified_160",
+    "cat": "public",
+    "korean": "쓰레기",
+    "meaning": "Rubbish",
+    "roman": "sseuregi",
+    "level": "medium",
+    "photoSha256": "2108f8a657263c165f52eacf1bd7265c4e28ac57ef73d59d91526f0633fe0800"
+  },
+  {
+    "id": "verified_161",
+    "cat": "shopping",
+    "korean": "약국",
+    "meaning": "Pharmacy",
+    "roman": "yakguk",
+    "level": "low",
+    "photoSha256": "3bcce36f3c6c0fbfc59931a604e40558e958bc110e2e2e070f577d7d43c2866b"
+  },
+  {
+    "id": "verified_162",
+    "cat": "food",
+    "korean": "삼겹살",
+    "meaning": "Pork belly",
+    "roman": "samgyeopsal",
+    "level": "medium",
+    "photoSha256": "256cca072058b75fd600b2fd2610a296589958f24b574c2025303acbeee11fa3"
+  },
+  {
+    "id": "verified_163",
+    "cat": "shopping",
+    "korean": "은행",
+    "meaning": "Bank",
+    "roman": "eunhaeng",
+    "level": "low",
+    "photoSha256": "01f16434e53f106b41636eec126f4844d90a7f1efdc9e07039e8747cfd9aa017"
+  },
+  {
+    "id": "verified_164",
+    "cat": "food",
+    "korean": "국수",
+    "meaning": "Noodles",
+    "roman": "guksu",
+    "level": "low",
+    "photoSha256": "e47eacd69ba01b9cf2c36819563448592ee153290f1aa6612cbf49aa51b3ef42"
+  },
+  {
+    "id": "verified_165",
+    "cat": "food",
+    "korean": "갈비탕",
+    "meaning": "Short rib soup",
+    "roman": "galbitang",
+    "level": "medium",
+    "photoSha256": "d853c1e73e8d500e106e2abff8848d1612733400482bea49561a4766feb37211"
+  },
+  {
+    "id": "verified_166",
+    "cat": "transport",
+    "korean": "부산",
+    "meaning": "Busan",
+    "roman": "busan",
+    "level": "low",
+    "photoSha256": "3dd1b6c0be3b8ab80ed56bc267abd0f14c6ac121705b43286dd315a1ff085695"
+  },
+  {
+    "id": "verified_167",
+    "cat": "safety",
+    "korean": "소화기",
+    "meaning": "Fire extinguisher",
+    "roman": "sohwagi",
+    "level": "high",
+    "photoSha256": "91f908a8fe0dbc58b01e0ed2cb91611d322bfcfae16dea37de908626a611d7fb"
+  },
+  {
+    "id": "verified_168",
+    "cat": "public",
+    "korean": "센터",
+    "meaning": "Centre",
+    "roman": "senteo",
+    "level": "medium",
+    "photoSha256": "586d56c3e98ca5817099fab630d60f8bec975b65f79607d897d6d27f6b994a38"
+  },
+  {
+    "id": "verified_169",
+    "cat": "food",
+    "korean": "커피",
+    "meaning": "Coffee",
+    "roman": "keopi",
+    "level": "low",
+    "photoSha256": "c3557776bac196029fa31360cb7fd48ae18df0ea4d3f947c13c5605cf4cc2afb"
+  },
+  {
+    "id": "verified_170",
+    "cat": "public",
+    "korean": "전화",
+    "meaning": "Telephone",
+    "roman": "jeonhwa",
+    "level": "low",
+    "photoSha256": "c61c1bc46931801b7dc03d55ab5e79b8ffef7fb5672f641dcef6930d85ee6140"
+  },
+  {
+    "id": "verified_171",
+    "cat": "stays",
+    "korean": "공원",
+    "meaning": "Park",
+    "roman": "gongwon",
+    "level": "low",
+    "photoSha256": "abb2d9a82ed23f0be16b03582e950d8b2962f8e6ac9213cefa38d53a0bd3da93"
+  },
+  {
+    "id": "verified_172",
+    "cat": "stays",
+    "korean": "범어사",
+    "meaning": "Beomeosa Temple",
+    "roman": "beomeosa",
+    "level": "high",
+    "photoSha256": "e8dd45459297190ff4ec01afd78f16ac69808a8e825c90c9404b2d10ffa9495f"
+  },
+  {
+    "id": "verified_173",
+    "cat": "stays",
+    "korean": "미술관",
+    "meaning": "Art museum",
+    "roman": "misulgwan",
+    "level": "medium",
+    "photoSha256": "05ff1ce824ec667abbe5b7c07279f9570708d6244ba643e707e3384644e92df4"
+  },
+  {
+    "id": "verified_174",
+    "cat": "public",
+    "korean": "국제금융센터",
+    "meaning": "International finance centre",
+    "roman": "gukjegeumyungsenteo",
+    "level": "high",
+    "photoSha256": "fd3c690fb193fbdd4f85b774279928a100d74d833d3781bd812e2c1c06599aa3"
+  },
+  {
+    "id": "verified_175",
+    "cat": "shopping",
+    "korean": "약국",
+    "meaning": "Pharmacy",
+    "roman": "yakguk",
+    "level": "low",
+    "photoSha256": "4a41f46187bd2ad4f07dfc30b63c778c04d9ff60b66a83f17f2c8ef7def71070"
+  },
+  {
+    "id": "verified_176",
+    "cat": "transport",
+    "korean": "부산",
+    "meaning": "Busan",
+    "roman": "busan",
+    "level": "low",
+    "photoSha256": "0844ae59f0b9bc254a36bf27d021e02b3363e7289d17c8cbeefce7f6788bd3ff"
+  },
+  {
+    "id": "verified_177",
+    "cat": "public",
+    "korean": "종합운동장",
+    "meaning": "Sports complex",
+    "roman": "jonghabundongjang",
+    "level": "high",
+    "photoSha256": "b50008fcfba3e2fab7a28b636f688bd965bf147c800c0303b8a7530f47f1630b"
+  },
+  {
+    "id": "verified_178",
+    "cat": "transport",
+    "korean": "서울",
+    "meaning": "Seoul",
+    "roman": "seoul",
+    "level": "low",
+    "photoSha256": "5e341a6e8a832a01ed7da9f854765565630cbc325ca552074619ee3cb93db7a2"
+  },
+  {
+    "id": "verified_179",
+    "cat": "transport",
+    "korean": "버스",
+    "meaning": "Bus",
+    "roman": "beoseu",
+    "level": "low",
+    "photoSha256": "2abc1f6ca48244ceab8dfd10855429424502d7ed6f08339c8cc2a3662e060aec"
+  },
+  {
+    "id": "verified_180",
+    "cat": "transport",
+    "korean": "부산",
+    "meaning": "Busan",
+    "roman": "busan",
+    "level": "low",
+    "photoSha256": "b9f0cfb7c5638af7aa53ef7eafb623fa75b9f172657114eccbd13eb82c8391ef"
+  },
+  {
+    "id": "verified_181",
+    "cat": "public",
+    "korean": "대학",
+    "meaning": "University",
+    "roman": "daehak",
+    "level": "medium",
+    "photoSha256": "27ca8f179d3e73e60660c9e7b509032f993d4d434169f4bc2702b82d7f24e015"
+  },
+  {
+    "id": "verified_182",
+    "cat": "transport",
+    "korean": "방면",
+    "meaning": "Towards",
+    "roman": "bangmyeon",
+    "level": "medium",
+    "photoSha256": "6715d3914bc7166c069653c8ecfc37c8504d89bee6978124027aa3a197d03192"
+  },
+  {
+    "id": "verified_183",
+    "cat": "stays",
+    "korean": "해수욕장",
+    "meaning": "Beach (swimming area)",
+    "roman": "haesuyokjang",
+    "level": "high",
+    "photoSha256": "e85ad0b515ee98f0f9f9d608fe427d60602650f60a26fdad5f320f9adb3ded0e"
+  },
+  {
+    "id": "verified_184",
+    "cat": "public",
+    "korean": "병원",
+    "meaning": "Hospital",
+    "roman": "byeongwon",
+    "level": "low",
+    "photoSha256": "be85fea2792af54a57ef9d96e536e36c15609daf33e84698663f295206af47aa"
+  },
+  {
+    "id": "verified_185",
+    "cat": "public",
+    "korean": "병원",
+    "meaning": "Hospital",
+    "roman": "byeongwon",
+    "level": "low",
+    "photoSha256": "94413514fa4c2e1edbb1420932d71c03ef3a66daf915ef888e0d086bb49a2376"
+  },
+  {
+    "id": "verified_186",
+    "cat": "safety",
+    "korean": "안전",
+    "meaning": "Safety",
+    "roman": "anjeon",
+    "level": "medium",
+    "photoSha256": "914dab883ea9092a67865c06929ddf37de87e1c6b1eeaef3f47f2ed229afd2d5"
+  },
+  {
+    "id": "verified_187",
+    "cat": "public",
+    "korean": "센터",
+    "meaning": "Centre",
+    "roman": "senteo",
+    "level": "medium",
+    "photoSha256": "8e9e4fc545db2d5e056ca8daf5f2ff72990ed877afbe63f4f289dd2e9c7bb740"
+  },
+  {
+    "id": "verified_188",
+    "cat": "public",
+    "korean": "안내",
+    "meaning": "Information / guidance",
+    "roman": "annae",
+    "level": "medium",
+    "photoSha256": "95285b20083b6dfbce1abf9b3032eebfdd3917a1dee8d4967443ed530c3a6431"
+  },
+  {
+    "id": "verified_189",
+    "cat": "transport",
+    "korean": "부산",
+    "meaning": "Busan",
+    "roman": "busan",
+    "level": "low",
+    "photoSha256": "07dcf069beac8d897a7f982d05ea02cf06be5d17287b72b64a20148639b7db9e"
+  },
+  {
+    "id": "verified_190",
+    "cat": "transport",
+    "korean": "버스",
+    "meaning": "Bus",
+    "roman": "beoseu",
+    "level": "low",
+    "photoSha256": "476a1adf1b3e32349eb67c889fa49c5149f945c38ee7869ca212a619bc4cb4d4"
+  },
+  {
+    "id": "verified_191",
+    "cat": "public",
+    "korean": "안내",
+    "meaning": "Information / guidance",
+    "roman": "annae",
+    "level": "medium",
+    "photoSha256": "8f01994bd7bc4b60bfb0963e07c8ef6d9607bef5734adffbecb0ba2d43e05988"
+  },
+  {
+    "id": "verified_192",
+    "cat": "transport",
+    "korean": "나가는 곳",
+    "meaning": "Way out",
+    "roman": "naganeun got",
+    "level": "medium",
+    "photoSha256": "b0aebaa938003c157a9d913c6dc79949a7ae18be65019571f6ae9cc796d0cecf"
+  },
+  {
+    "id": "verified_193",
+    "cat": "transport",
+    "korean": "역",
+    "meaning": "Station",
+    "roman": "yeok",
+    "level": "low",
+    "photoSha256": "cb87aad95b8ac5951823af75e2bc755f811930147964914caabc2aee9e671ffe"
+  },
+  {
+    "id": "verified_194",
+    "cat": "safety",
+    "korean": "소화기",
+    "meaning": "Fire extinguisher",
+    "roman": "sohwagi",
+    "level": "high",
+    "photoSha256": "db500ce2c1b192d45093453154b35f9a8e00d111fc49c9f764258e4e7c39cad9"
+  },
+  {
+    "id": "verified_195",
+    "cat": "transport",
+    "korean": "종합버스터미널",
+    "meaning": "Bus terminal",
+    "roman": "jonghabbeoseuteomineol",
+    "level": "high",
+    "photoSha256": "7b7780ccce2eaef4e9765d2a259f799d178424fd82fe020d1e6806440e172a63"
+  },
+  {
+    "id": "verified_196",
+    "cat": "public",
+    "korean": "병원",
+    "meaning": "Hospital",
+    "roman": "byeongwon",
+    "level": "low",
+    "photoSha256": "a2334577b0120912cb9397402ec3f08d1153e190e16e010ef6f02dbd28db7117"
+  },
+  {
+    "id": "verified_197",
+    "cat": "transport",
+    "korean": "역",
+    "meaning": "Station",
+    "roman": "yeok",
+    "level": "low",
+    "photoSha256": "c935a703cfdb273568fac20aa6ee0d74444af6fa3f130a93c3343954d0ac0b81"
+  },
+  {
+    "id": "verified_198",
+    "cat": "public",
+    "korean": "병원",
+    "meaning": "Hospital",
+    "roman": "byeongwon",
+    "level": "low",
+    "photoSha256": "72514bcc037a846775b314134375e3ee21b19bc6e235677550616c1e23230d04"
+  },
+  {
+    "id": "verified_199",
+    "cat": "transport",
+    "korean": "계단",
+    "meaning": "Stairs",
+    "roman": "gyedan",
+    "level": "low",
+    "photoSha256": "eb1c12750e4317083a4f7478b09952ab03aa9374d57f14f0d9d2ef9725334310"
+  },
+  {
+    "id": "verified_200",
+    "cat": "shopping",
+    "korean": "도장",
+    "meaning": "Personal seal",
+    "roman": "dojang",
+    "level": "medium",
+    "photoSha256": "eb242fc7d51583492c32a0e8057877e526e19896383c4e37981fa234d64023ed"
+  },
+  {
+    "id": "verified_201",
+    "cat": "food",
+    "korean": "물",
+    "meaning": "Water",
+    "roman": "mul",
+    "level": "low",
+    "photoSha256": "d7dcdf3309f277e0c94c4160bb7fc8055758b8f69e6b95ff3d72f9c422119545"
+  },
+  {
+    "id": "verified_202",
+    "cat": "public",
+    "korean": "구청",
+    "meaning": "District office",
+    "roman": "gucheong",
+    "level": "medium",
+    "photoSha256": "960c8a30dcdb9e57d7bb0008f4087b858a096cb400ddbf5220d5d1fda6e800c7"
+  },
+  {
+    "id": "verified_203",
+    "cat": "public",
+    "korean": "연구원",
+    "meaning": "Research institute",
+    "roman": "yeonguwon",
+    "level": "high",
+    "photoSha256": "0d575bfa74dcae3b51b6c9d271f8685d605e668e3c06f84625e672cf62b12a80"
+  },
+  {
+    "id": "verified_204",
+    "cat": "stays",
+    "korean": "관광",
+    "meaning": "Sightseeing",
+    "roman": "gwangwang",
+    "level": "medium",
+    "photoSha256": "4c97cc1ff9c776d28e39f926cfc3cc7c437df65a18be144ed8aa42dad4b4b4a4"
+  },
+  {
+    "id": "verified_205",
+    "cat": "food",
+    "korean": "포장",
+    "meaning": "Takeaway",
+    "roman": "pojang",
+    "level": "low",
+    "photoSha256": "4505b89ca33306b446b5c234c26941395aecf2767f4236df790a58b0b9cff4a9"
+  },
+  {
+    "id": "verified_206",
+    "cat": "food",
+    "korean": "식사",
+    "meaning": "Meal",
+    "roman": "siksa",
+    "level": "low",
+    "photoSha256": "8d8637923ec2177c46e2bd93d8bb4313bd8d9e936f6c3ec3646735a0ce7b92fc"
+  },
+  {
+    "id": "verified_207",
+    "cat": "safety",
+    "korean": "주의",
+    "meaning": "Caution",
+    "roman": "juui",
+    "level": "medium",
+    "photoSha256": "9eb2ebec35f9535ff500a474df507aca9931af8abe5ee6a37b4e333ae5afb7fc"
+  },
+  {
+    "id": "verified_208",
+    "cat": "public",
+    "korean": "오후",
+    "meaning": "Afternoon / PM",
+    "roman": "ohu",
+    "level": "low",
+    "photoSha256": "5613cb1a4784e7a0f9a9bd32e38c269a85b0b15255c1e4154d44b10b6c45af10"
+  },
+  {
+    "id": "verified_209",
+    "cat": "safety",
+    "korean": "금지",
+    "meaning": "Prohibited",
+    "roman": "geumji",
+    "level": "medium",
+    "photoSha256": "80d4c1ff974210bf6c4855d633916f966dbd65ce747902a6c331406d2c3566c3"
+  },
+  {
+    "id": "verified_210",
+    "cat": "food",
+    "korean": "빵",
+    "meaning": "Bread",
+    "roman": "ppang",
+    "level": "low",
+    "photoSha256": "ae0e8a29d4d93bdcf99b0de8e7bbe88d152e082d20dd8852c232002169102cbe"
+  },
+  {
+    "id": "verified_211",
+    "cat": "shopping",
+    "korean": "광고",
+    "meaning": "Advertisement",
+    "roman": "gwanggo",
+    "level": "medium",
+    "photoSha256": "3c642a7abf3624c147a31ee7ddb0fe16781edba83139c5ec194a3f780392bec4"
+  },
+  {
+    "id": "verified_212",
+    "cat": "transport",
+    "korean": "마산",
+    "meaning": "Masan",
+    "roman": "masan",
+    "level": "medium",
+    "photoSha256": "3c5394f88376e23f7e91eee2ed99c545cb477bb14ec0bf55f15a3a905e81e716"
+  },
+  {
+    "id": "verified_213",
+    "cat": "transport",
+    "korean": "도로",
+    "meaning": "Road",
+    "roman": "doro",
+    "level": "low",
+    "photoSha256": "e721384a0340171094d9d5f90126ff70365e6169250c0c99a2e9bfa468f55640"
+  },
+  {
+    "id": "verified_214",
+    "cat": "transport",
+    "korean": "장산",
+    "meaning": "Jangsan",
+    "roman": "jangsan",
+    "level": "medium",
+    "photoSha256": "a8863023d5b1ca81932bcb811dd865e0e9c3a206cca685834f529a94e2136324"
+  },
+  {
+    "id": "verified_215",
+    "cat": "transport",
+    "korean": "버스",
+    "meaning": "Bus",
+    "roman": "beoseu",
+    "level": "low",
+    "photoSha256": "f1d615839f89369b9730d99a87c87e134817d466c2ed41b960dde033388142d6"
+  },
+  {
+    "id": "verified_216",
+    "cat": "public",
+    "korean": "촬영",
+    "meaning": "Filming / photography",
+    "roman": "chwaryeong",
+    "level": "medium",
+    "photoSha256": "ce1824166b292035c422d7214de212af2bd57c0bdce4b41ea94746b367768318"
+  },
+  {
+    "id": "verified_217",
+    "cat": "transport",
+    "korean": "갈아타는 곳",
+    "meaning": "Transfer",
+    "roman": "garataneun got",
+    "level": "high",
+    "photoSha256": "a7a5d197599a8937bb109a2dc9e84bd015e2789b358d8e95cd6097f0866f107c"
+  },
+  {
+    "id": "verified_218",
+    "cat": "transport",
+    "korean": "부산",
+    "meaning": "Busan",
+    "roman": "busan",
+    "level": "low",
+    "photoSha256": "7a97e1384f5ff9ef8d67c0dbb05fc2364286e019996669c02292aad2c5d5f211"
+  },
+  {
+    "id": "verified_219",
+    "cat": "transport",
+    "korean": "안동",
+    "meaning": "Andong",
+    "roman": "andong",
+    "level": "medium",
+    "photoSha256": "e7bee8d65d1151c9f0826ba4d775230df26fb21996372a134efd0b7133eec0b3"
+  },
+  {
+    "id": "verified_220",
+    "cat": "stays",
+    "korean": "해수욕장",
+    "meaning": "Beach (swimming area)",
+    "roman": "haesuyokjang",
+    "level": "high",
+    "photoSha256": "69af6c6520c0fc520886615a2069a25aab96fb49711049135f0fdff2808bb780"
+  },
+  {
+    "id": "verified_221",
+    "cat": "transport",
+    "korean": "신해운대",
+    "meaning": "Sinhaeundae",
+    "roman": "sinhaeundae",
+    "level": "high",
+    "photoSha256": "75dc82b4ce5fb43bdd1cf2700a0570944229e5c2bcc1554353ab10140207d9bd"
+  },
+  {
+    "id": "verified_222",
+    "cat": "transport",
+    "korean": "지게골",
+    "meaning": "Jigegol",
+    "roman": "jigegol",
+    "level": "medium",
+    "photoSha256": "8b3a586c5cb00fe28a6384b41ac53e03c244bbe47236063c3d572ee7a07e15de"
+  },
+  {
+    "id": "verified_223",
+    "cat": "public",
+    "korean": "이용안내",
+    "meaning": "Usage instructions",
+    "roman": "iyongannae",
+    "level": "high",
+    "photoSha256": "54e825c4f3f3f90b7fffda57de89516a34d07aefb1f3de901289601d2e2f7ffd"
+  },
+  {
+    "id": "verified_224",
+    "cat": "transport",
+    "korean": "타는 곳",
+    "meaning": "Boarding area",
+    "roman": "taneun got",
+    "level": "medium",
+    "photoSha256": "dc8c260d70adfca747aad6ef4d15c5eb6de934b3b45920f0e86580129dced367"
+  },
+  {
+    "id": "verified_225",
+    "cat": "transport",
+    "korean": "갈아타는 곳",
+    "meaning": "Transfer",
+    "roman": "garataneun got",
+    "level": "high",
+    "photoSha256": "986cdc145ea33ea38da49c97b4e6b06c19e7e4ecb6b8de7708bc61af35d4e6df"
+  },
+  {
+    "id": "verified_226",
+    "cat": "public",
+    "korean": "센터",
+    "meaning": "Centre",
+    "roman": "senteo",
+    "level": "medium",
+    "photoSha256": "35a89bd7ff27588723151b10b83a862e28b8f3e28cfb2964c61906ea95ebf2cf"
+  },
+  {
+    "id": "verified_227",
+    "cat": "transport",
+    "korean": "에스컬레이터",
+    "meaning": "Escalator",
+    "roman": "eseukalleiteo",
+    "level": "high",
+    "photoSha256": "c727f12108cd58453198c21e67c26409316e60eca6fcd3d486f35aa32c7cf54e"
+  },
+  {
+    "id": "verified_228",
+    "cat": "public",
+    "korean": "안내",
+    "meaning": "Information / guidance",
+    "roman": "annae",
+    "level": "medium",
+    "photoSha256": "37cc05f75ac0a3335bca89ae0eadcedcf555cd2f495031b11a5f28f2c2e80884"
+  },
+  {
+    "id": "verified_229",
+    "cat": "public",
+    "korean": "센터",
+    "meaning": "Centre",
+    "roman": "senteo",
+    "level": "medium",
+    "photoSha256": "7dd5c652aee042a0e1ae54c399531d774cbee12823c9c991d2b6f86d8454e565"
+  },
+  {
+    "id": "verified_230",
+    "cat": "transport",
+    "korean": "안산",
+    "meaning": "Ansan",
+    "roman": "ansan",
+    "level": "medium",
+    "photoSha256": "666ccd06099f5515c70e987927122fac51429962e691813965949b47705c53eb"
+  },
+  {
+    "id": "verified_231",
+    "cat": "transport",
+    "korean": "강동",
+    "meaning": "Gangdong",
+    "roman": "gangdong",
+    "level": "medium",
+    "photoSha256": "9f73c63535f8af98a3e6b7f13439d812a3a638912ca497bb511aa88add4c3fd5"
+  },
+  {
+    "id": "verified_232",
+    "cat": "public",
+    "korean": "입구",
+    "meaning": "Entrance",
+    "roman": "ipgu",
+    "level": "low",
+    "photoSha256": "81123c89d7fa9104e16092acc7219173bb465f96051c7a932aec9f09759122a6"
+  },
+  {
+    "id": "verified_233",
+    "cat": "public",
+    "korean": "시청",
+    "meaning": "City hall",
+    "roman": "sicheong",
+    "level": "medium",
+    "photoSha256": "d80eb414f0c46a7b13d154d9ba2a5c7a6fc4b68ec4006e9177c327e9f79b7d24"
+  },
+  {
+    "id": "verified_234",
+    "cat": "safety",
+    "korean": "비상",
+    "meaning": "Emergency",
+    "roman": "bisang",
+    "level": "high",
+    "photoSha256": "b1250980ac56d602370187c9f11cfef461f071bcacceede3c469db0631336edd"
+  },
+  {
+    "id": "verified_235",
+    "cat": "public",
+    "korean": "시청",
+    "meaning": "City hall",
+    "roman": "sicheong",
+    "level": "medium",
+    "photoSha256": "f11a9179c3a28f601378c0128b82a87641e645bf198d1398e22e6ca799f675e8"
+  },
+  {
+    "id": "verified_236",
+    "cat": "shopping",
+    "korean": "시장",
+    "meaning": "Market",
+    "roman": "sijang",
+    "level": "low",
+    "photoSha256": "bf50b7551c1e92b9a525996ed45f57fda862055c0dcc6197270d8ca47c74fffe"
+  },
+  {
+    "id": "verified_237",
+    "cat": "transport",
+    "korean": "공항",
+    "meaning": "Airport",
+    "roman": "gonghang",
+    "level": "low",
+    "photoSha256": "45575c764b691d6599e23e32c5ed83ac64767e2465fa0f87ae060bdb3db3ceb6"
+  },
+  {
+    "id": "verified_238",
+    "cat": "transport",
+    "korean": "서울",
+    "meaning": "Seoul",
+    "roman": "seoul",
+    "level": "low",
+    "photoSha256": "5776e2155e258260451561a847583f8de63107dc5f4ca67834dcb958db91cf0d"
+  },
+  {
+    "id": "verified_239",
+    "cat": "transport",
+    "korean": "고속버스",
+    "meaning": "Express bus",
+    "roman": "gosokbeoseu",
+    "level": "high",
+    "photoSha256": "832eaa2d08736a907f0638d85ffbe22a113ea26c68f8fd32be461b63d15c07c0"
+  },
+  {
+    "id": "verified_240",
+    "cat": "transport",
+    "korean": "쌍문",
+    "meaning": "Ssangmun",
+    "roman": "ssangmun",
+    "level": "medium",
+    "photoSha256": "57f470521321cb5c94e3143c4b1e0e2be50c1b2bf8b63a84a79db1934c2426f5"
+  },
+  {
+    "id": "verified_241",
+    "cat": "transport",
+    "korean": "타는 곳",
+    "meaning": "Boarding area",
+    "roman": "taneun got",
+    "level": "medium",
+    "photoSha256": "a25b26c1d7278d97a29f530ab924684cf08471e0fd3c774f11c702de83d7e191"
+  },
+  {
+    "id": "verified_242",
+    "cat": "transport",
+    "korean": "갈아타는 곳",
+    "meaning": "Transfer",
+    "roman": "garataneun got",
+    "level": "high",
+    "photoSha256": "038cd7c1a948f1e5ff04c99e4bb32f9252122c28f701cac45d67af7031c31bf6"
+  },
+  {
+    "id": "verified_243",
+    "cat": "transport",
+    "korean": "타는 곳",
+    "meaning": "Boarding area",
+    "roman": "taneun got",
+    "level": "medium",
+    "photoSha256": "ac95eaa32f3841f8c6ff77ae8206a7654d0fa1461d9842901137a2491b960ca3"
+  },
+  {
+    "id": "verified_244",
+    "cat": "transport",
+    "korean": "노선",
+    "meaning": "Route",
+    "roman": "noseon",
+    "level": "medium",
+    "photoSha256": "e6556c52b0e9bcdc171ba500741e65b5b026eb9a3279175179aa62a52c142498"
+  },
+  {
+    "id": "verified_245",
+    "cat": "public",
+    "korean": "출입구",
+    "meaning": "Entrance / exit",
+    "roman": "churipgu",
+    "level": "medium",
+    "photoSha256": "ec23aaabf157a79874732a8869ceb6bb42dbfec6683f49d1bdc83c255f892c26"
+  },
+  {
+    "id": "verified_246",
+    "cat": "transport",
+    "korean": "왕십리",
+    "meaning": "Wangsimni",
+    "roman": "wangsimni",
+    "level": "high",
+    "photoSha256": "4b1d397b0a16ecf9ab458329d67e82afa1b5eb86b8c4ddf5846bcdd3911c5190"
+  },
+  {
+    "id": "verified_247",
+    "cat": "public",
+    "korean": "구청",
+    "meaning": "District office",
+    "roman": "gucheong",
+    "level": "medium",
+    "photoSha256": "03773d74a134c20e4404a6394448f3484418b4f739c8ee343dc4704ba96de679"
+  },
+  {
+    "id": "verified_248",
+    "cat": "transport",
+    "korean": "승차권",
+    "meaning": "Travel ticket",
+    "roman": "seungchagwon",
+    "level": "high",
+    "photoSha256": "a1c07e7305572a86cd58f8bb7407063039e88bc68cdc6f040e7265d6d0690c13"
+  },
+  {
+    "id": "verified_249",
+    "cat": "transport",
+    "korean": "공항",
+    "meaning": "Airport",
+    "roman": "gonghang",
+    "level": "low",
+    "photoSha256": "ad595ed094b4c74f529d1ea063f6c4ac41052465ce169b4c1afd8da60cb7716e"
+  }
+]

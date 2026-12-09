@@ -2,7 +2,7 @@
 
 2026-10-20. 91행은 테스트 요구 묶음이며 JUnit 메서드 수와 다르다. `자동 확인`도 기록한 범위에만 적용한다. 실기기/청취/원어민 검수를 에뮬레이터 결과로 대체하지 않는다.
 
-실행 명령·수치·산출물은 `../../ANDROID_PROGRESS.md`를 함께 본다. 테스트 소스는 core/adapters/app의 src/test 및 src/androidTest에 있다.
+실행 명령·수치·산출물은 [Android 구현 진행 기록](../../docs/ANDROID_PROGRESS.md)을 함께 본다. 테스트 소스는 core/adapters/app의 src/test 및 src/androidTest에 있다.
 
 | 명세 ID | 상태 | 실행 근거와 남은 범위 |
 | --- | --- | --- |

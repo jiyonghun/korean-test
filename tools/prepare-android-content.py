@@ -10,7 +10,7 @@ def prepare():
     sources={p['file']:p for p in json.loads((ROOT/'assets/photos/sources.json').read_text())}
     quiz=json.loads((ROOT/'assets/quiz/situation-quiz.json').read_text())['questions']
     manifest=json.loads((ROOT/'assets/audio/manifest.json').read_text())
-    assert len(cards)==180 and len(quiz)==50 and len(manifest['entries'])==123
+    assert len(cards)==180 and len(quiz)==50
     out=ROOT/'android/app/build/generated/signContent/assets';out.mkdir(parents=True,exist_ok=True)
     hashes=set()
     for c in cards:
@@ -26,6 +26,10 @@ def prepare():
         assert re.fullmatch(r'assets/audio/[a-f0-9]{24}\.mp3',e['file'])
         b=(ROOT/e['file']).read_bytes();assert hashlib.sha256(b).hexdigest()==e['sha256']
         audio[e['text']]=e['file'];dest=out/e['file'];dest.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(ROOT/e['file'],dest)
+    listed_audio={e['file'] for e in manifest['entries']}
+    for generated_audio in (out/'assets/audio').glob('*.mp3'):
+        if generated_audio.relative_to(out).as_posix() not in listed_audio:
+            generated_audio.unlink()
     locales={}
     for locale in SUPPORTED_LOCALES:
         pack=ROOT/f'content/locales/{locale}.json'
@@ -52,5 +56,5 @@ def prepare():
     (xml/'locales_config.xml').write_text('<locale-config xmlns:android="http://schemas.android.com/apk/res/android">'+''.join(f'<locale android:name="{locale}"/>' for locale in locales)+'</locale-config>')
     bundle={'cards':cards,'questions':quiz,'audio':audio,'locales':locales,'attribution':{k:manifest.get(k) for k in ['source','generated_by','voice_name','model']}}
     (out/'catalog.json').write_text(json.dumps(bundle,ensure_ascii=False,separators=(',',':')))
-    print('PASS: 180 photos, 50 quizzes, 123 MP3, en/ja packs; no regeneration')
+    print(f'PASS: 180 photos, 50 quizzes, {len(audio)} audio files, en/ja packs; no regeneration')
 if __name__=='__main__':prepare()

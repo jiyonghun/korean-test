@@ -2,9 +2,9 @@ name: Android 검증
 on:
   workflow_dispatch:
   push:
-    paths: ['android/**', 'content/**', 'tools/**', 'assets/**', '*.mjs', 'design*.html', '.github/workflows/android.yml']
+    paths: ['android/**', 'content/**', 'tools/**', 'assets/**', 'web/**', 'package*.json', 'design*.html', '.github/workflows/android.yml']
   pull_request:
-    paths: ['android/**', 'content/**', 'tools/**', 'assets/**', '*.mjs', 'design*.html', '.github/workflows/android.yml']
+    paths: ['android/**', 'content/**', 'tools/**', 'assets/**', 'web/**', 'package*.json', 'design*.html', '.github/workflows/android.yml']
 jobs:
   verify:
     runs-on: ubuntu-latest

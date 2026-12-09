@@ -7,6 +7,7 @@ assets/generated-signs/verified_*.jpg
 assets/generated-signs/generated.jsonl
 assets/audio/.generation.lock
 assets/audio/*.tmp
+assets/audio/*.mp3
 *.log
 .env
 .env.*
@@ -20,3 +21,12 @@ android/local.properties
 android/*.jks
 android/*.keystore
 __pycache__/
+
+# Local QA output and the separately prepared public snapshot
+/qa-audit-*/
+/qa-fix-*/
+/qa-fixes-*/
+/qa-fresh-*/
+/qa-report-*/
+/android/.idea/
+/.local-public-prep/

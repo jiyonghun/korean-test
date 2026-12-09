@@ -68,20 +68,6 @@
     "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
-    "file": "assets/photos/photo-05.jpg",
-    "title": "신길역 환승통로.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:%EC%8B%A0%EA%B8%B8%EC%97%AD_%ED%99%98%EC%8A%B9%ED%86%B5%EB%A1%9C.jpg",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/c/cd/%EC%8B%A0%EA%B8%B8%EC%97%AD_%ED%99%98%EC%8A%B9%ED%86%B5%EB%A1%9C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 640,
-    "height": 480,
-    "sha256": "c17d024df89713981ba4fe6b392b9e02836a4c7908caaae5851d96a65816883d",
-    "author": "서울도시철도공사",
-    "license": "CC BY-SA 2.0 kr",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en",
-    "description": "신길역 환승통로 중간의 화장실 안내판. 각각의 화장실은 1호선과 5호선 대합실에 설치되어 있다. 이것으로 신길역 환승통로의 길이를 짐작할 수 있을 것이다.",
-    "changes": "Uncropped Wikimedia thumbnail; target rectangle is a separate UI overlay, not added lettering."
-  },
-  {
     "file": "assets/photos/photo-06.jpg",
     "title": "커피 — AI-generated Korean street scene",
     "source": "assets/generated-signs/prompts.json#verified_6",
@@ -99,20 +85,6 @@
     "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
   },
   {
-    "file": "assets/photos/photo-07.jpg",
-    "title": "20200806 164450 things places in south korea IMG 9606.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:20200806_164450_things_places_in_south_korea_IMG_9606.jpg",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/e/e8/20200806_164450_things_places_in_south_korea_IMG_9606.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 1280,
-    "height": 960,
-    "sha256": "18882f4e7078d4d935b2456bd77fb562b8ed11ba757a1054029eade0440c16da",
-    "author": "Choi Kwang-mo",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "description": "Unidentified places in South Korea",
-    "changes": "Uncropped Wikimedia thumbnail; target rectangle is a separate UI overlay, not added lettering."
-  },
-  {
     "file": "assets/photos/photo-08.jpg",
     "title": "세탁소 — AI-generated Korean street scene",
     "source": "assets/generated-signs/prompts.json#verified_8",
@@ -128,48 +100,6 @@
     "contentOrigin": "ai-generated",
     "reviewed_at": "2026-10-20",
     "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
-  },
-  {
-    "file": "assets/photos/photo-09.jpg",
-    "title": "20200806 164456 things places in south korea IMG 9608.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:20200806_164456_things_places_in_south_korea_IMG_9608.jpg",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/1/11/20200806_164456_things_places_in_south_korea_IMG_9608.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 1280,
-    "height": 960,
-    "sha256": "b1f6b2b31347843d2c61ba4fdc3898bf52b81dc20813fadbfeac75679a320342",
-    "author": "Choi Kwang-mo",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "description": "Unidentified places in South Korea",
-    "changes": "Uncropped Wikimedia thumbnail; target rectangle is a separate UI overlay, not added lettering."
-  },
-  {
-    "file": "assets/photos/photo-10.jpg",
-    "title": "20200806 164500 things places in south korea IMG 9609.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:20200806_164500_things_places_in_south_korea_IMG_9609.jpg",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/f/f1/20200806_164500_things_places_in_south_korea_IMG_9609.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 1280,
-    "height": 960,
-    "sha256": "bbaa37dce0f41f8e3250be6f29a45096ac58a823925287e26cd2ac775b34892c",
-    "author": "Choi Kwang-mo",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "description": "Unidentified places in South Korea",
-    "changes": "Uncropped Wikimedia thumbnail; target rectangle is a separate UI overlay, not added lettering."
-  },
-  {
-    "file": "assets/photos/photo-11.jpg",
-    "title": "20200806 164520 things places in south korea IMG 9610.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:20200806_164520_things_places_in_south_korea_IMG_9610.jpg",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/e/e3/20200806_164520_things_places_in_south_korea_IMG_9610.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 1280,
-    "height": 1707,
-    "sha256": "d345f777c812597ef19b813d151f772582e089e360cedf18e0bc4d6d4f2cd364",
-    "author": "Choi Kwang-mo",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "description": "Unidentified places in South Korea",
-    "changes": "Uncropped Wikimedia thumbnail; target rectangle is a separate UI overlay, not added lettering."
   },
   {
     "file": "assets/photos/photo-12.jpg",
@@ -272,20 +202,6 @@
     "contentOrigin": "ai-generated",
     "reviewed_at": "2026-10-20",
     "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
-  },
-  {
-    "file": "assets/photos/photo-18.jpg",
-    "title": "20200806 165010 things places in south korea IMG 9622.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:20200806_165010_things_places_in_south_korea_IMG_9622.jpg",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/0/01/20200806_165010_things_places_in_south_korea_IMG_9622.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 1280,
-    "height": 960,
-    "sha256": "2ee61ff1bf8d5e89b956dcf364ff1d950db566b98502cc4bf1167d7c29d5cc40",
-    "author": "Choi Kwang-mo",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "description": "Unidentified places in South Korea",
-    "changes": "Uncropped Wikimedia thumbnail; target rectangle is a separate UI overlay, not added lettering."
   },
   {
     "file": "assets/photos/photo-19.jpg",
@@ -405,20 +321,6 @@
     "contentOrigin": "ai-generated",
     "reviewed_at": "2026-10-20",
     "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
-  },
-  {
-    "file": "assets/photos/photo-26.jpg",
-    "title": "Korean Sign - Railway Crossing and Stop.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Korean_Sign_-_Railway_Crossing_and_Stop.jpg",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/7/73/Korean_Sign_-_Railway_Crossing_and_Stop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 1280,
-    "height": 960,
-    "sha256": "30898847c286edeb4e109ec302a5715728c25360078160a293725a7f0647d344",
-    "author": "P.Ctnt",
-    "license": "Public domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "description": "Korea Sign - Railway Crossing and Stop",
-    "changes": "Uncropped Wikimedia thumbnail; target rectangle is a separate UI overlay, not added lettering."
   },
   {
     "file": "assets/photos/photo-27.jpg",
@@ -606,20 +508,6 @@
     "contentOrigin": "ai-generated",
     "reviewed_at": "2026-10-20",
     "review_method": "Local OCR plus visual inspection of sign lettering and quiz evidence"
-  },
-  {
-    "file": "assets/photos/photo-38.jpg",
-    "title": "JW Marriott Seoul Hotel Information sign on CCTV.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:JW_Marriott_Seoul_Hotel_Information_sign_on_CCTV.jpg",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/a/af/JW_Marriott_Seoul_Hotel_Information_sign_on_CCTV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 1280,
-    "height": 960,
-    "sha256": "7689c80cd8def8ea1dc14e4bc1e1c39096de16606a71eb06e7239c356b56f4cf",
-    "author": "Ominae",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "description": "An information sign on the presence of CCTV cameras in JW Marriott Seoul in English and Korean.",
-    "changes": "Uncropped Wikimedia thumbnail; target rectangle is a separate UI overlay, not added lettering."
   },
   {
     "file": "assets/photos/photo-100.jpg",

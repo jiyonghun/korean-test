@@ -3,14 +3,14 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node design-check.cjs && node readability-check.mjs && node --test typecast-audio.test.mjs situation-quiz.test.mjs speed-reading.test.mjs i18n.test.mjs generated-signs.test.mjs progress-transfer.test.mjs",
-    "audio:generate": "node --env-file-if-exists=.env generate-typecast-audio.mjs",
-    "assets:embed": "node embed-photo-data.mjs && node embed-audio-data.mjs && node embed-study-ui.mjs && node embed-library-ui.mjs && node embed-situation-quiz.mjs && node embed-speed-reading.mjs && node embed-i18n.mjs && node embed-progress-transfer.mjs && node build-mobile-preview.mjs",
-    "preview": "node preview-server.mjs",
-    "audio:plan": "node generate-typecast-audio.mjs --plan",
-    "audio:check": "node --env-file-if-exists=.env generate-typecast-audio.mjs --check",
-    "quiz:embed": "node embed-situation-quiz.mjs && node embed-i18n.mjs && node build-mobile-preview.mjs",
-    "language:embed": "node embed-i18n.mjs"
+    "test": "node web/design-check.cjs && node web/readability-check.mjs && node --test web/typecast-audio.test.mjs web/situation-quiz.test.mjs web/speed-reading.test.mjs web/i18n.test.mjs web/generated-signs.test.mjs web/progress-transfer.test.mjs",
+    "audio:generate": "node --env-file-if-exists=.env web/generate-typecast-audio.mjs",
+    "assets:embed": "node web/embed-photo-data.mjs && node web/embed-audio-data.mjs && node web/embed-study-ui.mjs && node web/embed-library-ui.mjs && node web/embed-situation-quiz.mjs && node web/embed-speed-reading.mjs && node web/embed-i18n.mjs && node web/embed-progress-transfer.mjs && node web/build-mobile-preview.mjs",
+    "preview": "node web/preview-server.mjs",
+    "audio:plan": "node web/generate-typecast-audio.mjs --plan",
+    "audio:check": "node --env-file-if-exists=.env web/generate-typecast-audio.mjs --check",
+    "quiz:embed": "node web/embed-situation-quiz.mjs && node web/embed-i18n.mjs && node web/build-mobile-preview.mjs",
+    "language:embed": "node web/embed-i18n.mjs"
   },
   "dependencies": {
     "@neosapience/typecast-js": "^0.4.15"

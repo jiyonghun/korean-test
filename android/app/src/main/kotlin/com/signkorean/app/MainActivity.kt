@@ -55,7 +55,7 @@ class MainActivity : AppCompatActivity() {
                         arrayOf("application/json", "text/plain", "application/octet-stream")
                     )
                 },
-                { save.launch(exportFileName(java.time.LocalDate.now())) },
+                { save.launch(exportFileName(vm.today())) },
             )
         }
     }

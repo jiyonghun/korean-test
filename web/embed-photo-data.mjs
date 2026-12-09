@@ -1,0 +1,26 @@
+// Rebuild the HTML photograph index from reviewed local assets.
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import vm from 'node:vm';
+import {createHash} from 'node:crypto';
+const root=path.dirname(import.meta.dirname);
+const sources=JSON.parse(await fs.readFile(path.join(root,'assets/photos/sources.json'),'utf8'));
+const target=path.join(root,'design.html');
+const html=await fs.readFile(target,'utf8');
+const groups=vm.runInNewContext(html.match(/const realGroups=(\[[\s\S]*?\n\]);/)[1],Object.create(null),{timeout:1000});
+const extra=JSON.parse(await fs.readFile(path.join(root,'assets/photos/extra-cards.json'),'utf8'));
+if(extra.length!==150)throw Error('Expected exactly 150 additional reviewed questions.');
+groups.push(...extra);
+const levelRules=vm.runInNewContext('('+html.match(/const levelOverrides=({[^\n]*});/)[1]+')',Object.create(null),{timeout:1000});
+const selected=groups.map(g=>sources.find(p=>p.file.endsWith(`photo-${String(g[0]).padStart(2,'0')}.jpg`)));
+if(selected.some(p=>!p))throw Error('A reviewed photograph is missing.');
+if(new Set(selected.map(p=>p.file)).size!==selected.length)throw Error('Photograph reused across questions.');
+const entries=await Promise.all(selected.map(async p=>{const bytes=await fs.readFile(path.join(root,p.file));const hash=createHash('sha256').update(bytes).digest('hex');if(p.sha256!==hash)throw Error('Photograph changed; re-review target rectangle.');if(!p.width||!p.height)throw Error('Image dimensions missing.');return {...p,data:p.file}}));
+if(new Set(entries.map(p=>p.sha256)).size!==entries.length)throw Error('Duplicate image bytes under different filenames.');
+const cards=groups.map(([num,cat,location,word,box,signText,assignedLevel])=>{const[korean,meaning,roman]=word.split('|');const[x,y,w,h]=box;if(word.includes(';')||!signText.replaceAll(' ','').includes(korean.replaceAll(' ','')))throw Error('Word must match the reviewed sign.');if(!box.every(Number.isFinite)||x<0||y<0||w<=0||h<=0||x+w>1||y+h>1)throw Error('Invalid target bounds.');return{id:'verified_'+num,cat,korean,meaning,roman,level:assignedLevel||levelRules[korean]||(korean.length<=2?'low':korean.length<=3?'medium':'high'),photo:selected.find(p=>p.file.endsWith(`photo-${String(num).padStart(2,'0')}.jpg`)).file,location,box,signText,reviewed_at:selected.find(p=>p.file.endsWith(`photo-${String(num).padStart(2,'0')}.jpg`)).reviewed_at||([174,238,239].includes(num)?'2026-10-15':'2026-10-07'),review_method:selected.find(p=>p.file.endsWith(`photo-${String(num).padStart(2,'0')}.jpg`)).review_method||'Visual inspection of original photograph and boxed word'}});
+await fs.writeFile(path.join(root,'assets/photos/cards.json'),JSON.stringify(cards,null,2)+'\n');
+const block='<!-- PHOTO_DATA_START -->\n<script id="photo-data" type="application/json">'+JSON.stringify(entries).replaceAll('<','\\u003c')+'</script>\n<script id="extra-card-data" type="application/json">'+JSON.stringify(extra).replaceAll('<','\\u003c')+'</script>\n<!-- PHOTO_DATA_END -->';
+const marker=/<!-- PHOTO_DATA_START -->[\s\S]*?<!-- PHOTO_DATA_END -->/;
+if(!marker.test(html))throw Error('Photo payload marker missing');
+await fs.writeFile(target,html.replace(marker,()=>block));
+console.log('Indexed',entries.length,'unique reviewed photographs and target rectangles.');

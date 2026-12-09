@@ -1,6 +1,6 @@
 # Sign Korean Android
 
-Kotlin 네이티브 앱. 현재 HTML의 전체 카드/퀴즈 흐름, 영어·일본어 UI, 오프라인 자산, 웹 기록 이전을 구현한다. 한국어 학습 단어와 발음 자료는 유지하지만 한국어 UI는 지원 언어에서 제외한다. 현재 검증 범위와 미완료 외부 검수는 저장소 루트 `ANDROID_PROGRESS.md`를 확인한다.
+Kotlin 네이티브 앱. 간판 카드와 상황 퀴즈, 영어·일본어 UI, 오프라인 이미지, 웹 기록 이전을 지원한다. 검증 범위와 남은 외부 검수는 [Android 구현 진행 기록](../docs/ANDROID_PROGRESS.md)을 참고한다.
 
 ## 준비
 
@@ -18,7 +18,7 @@ Kotlin 네이티브 앱. 현재 HTML의 전체 카드/퀴즈 흐름, 영어·일
 
 저장소 루트에서 `./android/verify.sh --connected`로 기존 웹 회귀·콘텐츠·구조 검사와 위 검증을 함께 실행할 수 있다. 연결 기기가 없으면 --connected를 생략한다. APK는 `app/build/outputs/apk/debug/app-debug.apk`에 생성한다.
 
-UI/콘텐츠 유지 원본은 `content/locales/*.json`, 기존 이미지·MP3는 `assets/photos`/`assets/audio`다. 빌드가 검증한 뒤 자산/언어 리소스를 생성한다. 생성된 대용량 파일을 직접 수정하거나 Git에 넣지 않는다. Typecast/Gemini API 호출·음성 재생성은 없다.
+UI 원본은 `content/locales/*.json`, 이미지는 `assets/photos`에 있다. 빌드는 이 데이터를 검증하고 앱 자산과 언어 리소스를 생성한다. 현재 음성 목록은 비어 있다. 빌드는 Typecast나 Gemini에 접속하지 않는다.
 
 ## 기록 이전
 
